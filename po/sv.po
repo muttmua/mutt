@@ -1,19 +1,19 @@
 # Swedish messages for Mutt.
 # Copyright (C) Johan Svedberg 2004-2007 <johan@svedberg.com>
-# Daniel Nylander <po@danielnylander.se>, 2025.
+# Daniel Nylander <po@danielnylander.se>, 2025-2026.
 msgid ""
 msgstr ""
-"Project-Id-Version: Mutt 2.3.0\n"
+"Project-Id-Version: Mutt 2.4.3\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/muttmua/mutt/-/issues\n"
 "POT-Creation-Date: 2026-06-12 10:08+0800\n"
-"PO-Revision-Date: 2026-01-09 07:04+0100\n"
+"PO-Revision-Date: 2026-12-04 08:01+0100\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: OpenAI Codex\n"
 
 #: account.c:181
 #, c-format
@@ -148,7 +148,7 @@ msgstr "Fel uppstod vid körning av \"%s\"!"
 
 #: attach.c:148
 msgid "Failure to open file to parse headers."
-msgstr "Misslyckades med att öpppna fil för att tolka huvuden."
+msgstr "Misslyckades med att öppna filen för att tolka rubrikerna."
 
 #: attach.c:180
 msgid "Failure to open file to strip headers."
@@ -508,7 +508,7 @@ msgstr "(s)kapa ny eller (v)älj befintlig GPG-nyckel? "
 #.
 #: autocrypt/autocrypt_gpgme.c:246
 msgid "cs"
-msgstr "cs"
+msgstr "sv"
 
 #. L10N:
 #. During autocrypt account creation, if selecting an existing key fails
@@ -611,18 +611,18 @@ msgstr "Mask"
 msgid ""
 "Reverse sort by (d)ate, (a)lpha, si(z)e, (c)ount, (u)nread, or do(n)'t sort? "
 msgstr ""
-"Omvänd sortering efter (d)atum, (a)lfabetisk, sto(r)lek, a(n)tal, (o)lästa, "
-"eller sortera (i)nte? "
+"Omvänd sortering efter (d)atum, (a)lfabetisk ordning, storle(k), a(n)tal, "
+"(o)lästa eller sortera (i)nte? "
 
 #: browser.c:216
 msgid "Sort by (d)ate, (a)lpha, si(z)e, (c)ount, (u)nread, or do(n)'t sort? "
 msgstr ""
-"Sortera efter (d)atum, (a)lfabetisk ordning, (s)torlek, a(n)tal, (o)lästa "
+"Sortera efter (d)atum, (a)lfabetisk ordning, storle(k), a(n)tal, (o)lästa "
 "eller sortera (i)nte? "
 
 #: browser.c:217
 msgid "dazcun"
-msgstr "dazcun"
+msgstr "daknoi"
 
 #: browser.c:565 browser.c:1106 browser.c:1332
 #, c-format
@@ -915,17 +915,18 @@ msgstr "Meddelanden kunde inte skrivas ut"
 #: commands.c:677
 msgid "Rev-Sort Date/Frm/Recv/Subj/tO/Thread/Unsort/siZe/sCore/sPam/Label?: "
 msgstr ""
-"Omv-Sortera Datum/Från/Mott/Ämne/tiLl/Tråd/Osortera/sTorlek/poänG/sPam/"
-"Etikett?: "
+"Omv-Sortera "
+"Datum/Från/Mott/ämNe/tIll/tRåd/Osortera/Storlek/poänG/sPam/Etikett?: "
 
 #: commands.c:678
 msgid "Sort Date/Frm/Recv/Subj/tO/Thread/Unsort/siZe/sCore/sPam/Label?: "
 msgstr ""
-"Sortera Datum/Frå/Mott/ämNe/Till/tRåd/Osortera/Storlek/poänG/sPam/Etikett?: "
+"Sortera Datum/Från/Mott/ämNe/tIll/tRåd/Osortera/Storlek/poänG/sPam/Etikett?:"
+" "
 
 #: commands.c:679
 msgid "dfrsotuzcpl"
-msgstr "dfrsotuzcpl"
+msgstr "dfmnirosgpe"
 
 #: commands.c:740
 msgid "Shell command: "
@@ -1186,7 +1187,7 @@ msgstr "Autocrypt: (k)ryptera, (t)öm, (a)utomatisk? "
 #.
 #: compose.c:260
 msgid "eca"
-msgstr "eca"
+msgstr "kta"
 
 #: compose.c:294
 msgid "Not supported"
@@ -2185,7 +2186,7 @@ msgstr ""
 #. This comment also applies to the five following letter sequences.
 #: crypt-gpgme.c:5339
 msgid "sapfco"
-msgstr "sapfco"
+msgstr "smpfto"
 
 #: crypt-gpgme.c:5344
 msgid "PGP (s)ign, sign (a)s, s/(m)ime, (c)lear, or (o)ppenc mode off? "
@@ -2194,7 +2195,7 @@ msgstr ""
 
 #: crypt-gpgme.c:5345
 msgid "samfco"
-msgstr "samfco"
+msgstr "smifto"
 
 #: crypt-gpgme.c:5357
 msgid ""
@@ -2206,7 +2207,7 @@ msgstr ""
 
 #: crypt-gpgme.c:5358
 msgid "esabpfco"
-msgstr "esabpfco"
+msgstr "ksmbpfto"
 
 #: crypt-gpgme.c:5363
 msgid ""
@@ -2218,7 +2219,7 @@ msgstr ""
 
 #: crypt-gpgme.c:5364
 msgid "esabmfco"
-msgstr "esabmfco"
+msgstr "ksmbifto"
 
 #: crypt-gpgme.c:5375
 msgid "S/MIME (e)ncrypt, (s)ign, sign (a)s, (b)oth, (p)gp or (c)lear? "
@@ -2227,7 +2228,7 @@ msgstr ""
 
 #: crypt-gpgme.c:5376
 msgid "esabpfc"
-msgstr "ksobpr"
+msgstr "ksmbpft"
 
 #: crypt-gpgme.c:5381
 msgid "PGP (e)ncrypt, (s)ign, sign (a)s, (b)oth, s/(m)ime or (c)lear? "
@@ -2236,7 +2237,7 @@ msgstr ""
 
 #: crypt-gpgme.c:5382
 msgid "esabmfc"
-msgstr "ksobmr"
+msgstr "ksmbift"
 
 #: crypt-gpgme.c:5540
 msgid "Failed to verify sender"
@@ -2309,7 +2310,7 @@ msgstr "Felhistorik"
 #: curs_lib.c:788
 #, c-format
 msgid "%1$s %2$s/%3$s (%4$d%%)"
-msgstr ""
+msgstr "%1$s %2$s/%3$s (%4$d%%)"
 
 #. L10N:
 #. * This is a progress status message, printed as longer-running actions
@@ -2328,7 +2329,7 @@ msgstr ""
 #: curs_lib.c:811
 #, c-format
 msgid "%1$s %2$s (%3$d%%)"
-msgstr ""
+msgstr "%1$s %2$s (%3$d%%)"
 
 #: curs_lib.c:1039 mutt_socket.c:705 mutt_ssl.c:605
 msgid "unknown error"
@@ -2671,7 +2672,6 @@ msgid "Cannot undelete message"
 msgstr "Kan inte återställa meddelandet"
 
 #: edit.c:42
-#, fuzzy
 #| msgid ""
 #| "~~\t\tinsert a line beginning with a single ~\n"
 #| "~b addresses\tadd addresses to the Bcc: field\n"
@@ -2697,14 +2697,13 @@ msgstr ""
 "~b adresser\tlägg till adresser i fältet Bcc:\n"
 "~c adresser\tlägg till adresser i fältet Cc:\n"
 "~f meddelanden\tinkludera meddelanden\n"
-"~F meddelanden\tsamma som ~f, men inkluderar även rubriker\n"
-"~h\t\tredigera meddelandets rubrik\n"
+"~F meddelanden\tsamma som ~f, men även rubriker\n"
+"~h\t\tredigera meddelanderubriken\n"
 "~m meddelanden\tinkludera och citera meddelanden\n"
-"~M meddelanden\tsamma som ~m, men inkluderar rubriker\n"
+"~M meddelanden\tsamma som ~m, men även rubriker\n"
 "~p\t\tskriv ut meddelandet\n"
 
 #: edit.c:53
-#, fuzzy
 #| msgid ""
 #| "~q\t\twrite file and quit editor\n"
 #| "~r file\t\tread a file into the editor\n"
@@ -2726,15 +2725,15 @@ msgid ""
 "~?              this message\n"
 ".               on a line by itself ends input\n"
 msgstr ""
-"~q\t\tskriv fil och avsluta redigerare\n"
-"~r fil\tläs in en fil till redigeraren\n"
-"~t adresser\tlägg till adresser till To:-fältet\n"
+"~q\t\tskriv filen och avsluta redigeraren\n"
+"~r fil\t\tläs in en fil i redigeraren\n"
+"~t adresser\tlägg till adresser i fältet Till:\n"
 "~u\t\thämta föregående rad\n"
-"~v\t\tredigera meddelande med $visual-redigeraren\n"
-"~w fil\tskriv meddelande till fil\n"
-"~x\t\tavbryt ändringar och avsluta redigerare\n"
+"~v\t\tredigera meddelandet med redigeraren i $visual\n"
+"~w fil\t\tskriv meddelandet till en fil\n"
+"~x\t\tavbryt ändringarna och avsluta redigeraren\n"
 "~?\t\tdet här meddelandet\n"
-".\t\tensam på en rad avslutar inmatning\n"
+".\t\tensam punkt på en rad avslutar inmatningen\n"
 
 #: edit.c:192
 #, c-format
@@ -3284,7 +3283,7 @@ msgstr "Avbryt hämtning och stäng postlådan?"
 
 #: imap/message.c:114 mx.c:1468
 msgid "Integer overflow -- can't allocate memory."
-msgstr "Heltalsöverflödning -- kan inte allokera minne."
+msgstr "Heltalsöverflöde -- kan inte allokera minne."
 
 #. L10N:
 #. Comparing the cached data with the IMAP server's data
@@ -3386,7 +3385,7 @@ msgstr "gamla bilagor: ingen disposition"
 
 #: init.c:1497
 msgid "unattachments: invalid disposition"
-msgstr "gamla bilagor: ogiltigt disposition"
+msgstr "gamla bilagor: ogiltig disposition"
 
 #: init.c:1626
 msgid "alias: no address"
@@ -3725,7 +3724,7 @@ msgstr "Tecken = %s, Oktal = %o, Decimal = %d"
 
 #: lib.c:131
 msgid "Integer overflow -- can't allocate memory!"
-msgstr "Heltalsöverflödning -- kan inte allokera minne!"
+msgstr "Heltalsöverflöde -- kan inte allokera minne!"
 
 #: lib.c:138 lib.c:153 lib.c:185 safe_asprintf.c:42
 msgid "Out of memory!"
@@ -3927,14 +3926,12 @@ msgid ""
 msgstr ""
 "  -Q <variabel>\tundersök värdet på en konfigurationsvariabel\n"
 "  -R\t\töppna postlåda i skrivskyddat läge\n"
-"  -s <ämne>\tange ett ämne (måste vara inom citationstecken om det "
-"innehåller blanksteg)\n"
+"  -s <ämne>\tange ett ämne (måste vara inom citationstecken om det innehåller blanksteg)\n"
 "  -v\t\tvisa version och definitioner vid kompileringen\n"
-"  -x\t\tsimulera mailx's sändläge\n"
-"  -y\t\tvälj en postlåda specifierad i din \"mailboxes\"-lista\n"
+"  -x\t\tsimulera mailx:s sändläge\n"
+"  -y\t\tvälj en postlåda som anges i listan \"mailboxes\"\n"
 "  -z\t\tavsluta omedelbart om det inte finns några meddelanden i postlådan\n"
-"  -Z\t\töppna den första mappen med ett nytt meddelande, avsluta omedelbart "
-"om inget finns\n"
+"  -Z\t\töppna den första mappen med ett nytt meddelande, avsluta omedelbart om inget finns\n"
 "  -h\t\tden här hjälptexten"
 
 #: main.c:260
@@ -4135,7 +4132,7 @@ msgstr "MuttLisp: oavslutad bakvänd apostrof: %s"
 #: mutt_lisp.c:123
 #, c-format
 msgid "MuttLisp: unclosed list: %s"
-msgstr "MuttLisp: ostängd lista: %s"
+msgstr "MuttLisp: oavslutad lista: %s"
 
 #. L10N:
 #. An error printed for the 'if' function if the condition is missing.
@@ -4365,7 +4362,7 @@ msgstr "SSL-certifikatskontroll (certifikat %d av %d i kedjan)"
 #.
 #: mutt_ssl.c:1289
 msgid "roas"
-msgstr "roas"
+msgstr "veah"
 
 #: mutt_ssl.c:1293
 msgid "(r)eject, accept (o)nce, (a)ccept always, (s)kip"
@@ -4427,7 +4424,7 @@ msgstr "Fel vid initiering av gnutls certifikatdata"
 
 #: mutt_ssl_gnutls.c:761 mutt_ssl_gnutls.c:896
 msgid "Error processing certificate data"
-msgstr "Fel vid bearbeting av certifikatdata"
+msgstr "Fel vid bearbetning av certifikatdata"
 
 #: mutt_ssl_gnutls.c:1023
 msgid "WARNING: Server certificate is not yet valid"
@@ -4461,7 +4458,7 @@ msgstr "Varning: Servercertifikatet signerades med en osäker algoritm"
 #.
 #: mutt_ssl_gnutls.c:1053
 msgid "roa"
-msgstr "roa"
+msgstr "vea"
 
 #. L10N:
 #. * These two letters correspond to the choices in the string:
@@ -4471,7 +4468,7 @@ msgstr "roa"
 #.
 #: mutt_ssl_gnutls.c:1064
 msgid "ro"
-msgstr "ro"
+msgstr "va"
 
 #: mutt_ssl_gnutls.c:1181 mutt_ssl_gnutls.c:1219
 msgid "Unable to get certificate from peer"
@@ -4509,7 +4506,7 @@ msgstr "Tunnelfel vid förbindelsen till %s: %s"
 #: muttlib.c:1224
 #, c-format
 msgid "%d%%"
-msgstr ""
+msgstr "%d%%"
 
 #. L10N:
 #. Means "The path you specified as the destination file is a directory."
@@ -4845,10 +4842,9 @@ msgstr "meddelanden adresserade till kända sändlistor"
 #. Pattern Completion Menu description for ~L
 #.
 #: pattern.c:160
-#, fuzzy
 #| msgid "messages whose From/Sender/To/CC matches EXPR"
 msgid "messages whose From/Sender/To/CC/BCC matches EXPR"
-msgstr "meddelanden vars Från/Avsändare/Till/CC matchar UTTR"
+msgstr "meddelanden vars Från/Avsändare/Till/CC/BCC matchar UTTRYCK"
 
 #. L10N:
 #. Pattern Completion Menu description for ~m
@@ -5086,7 +5082,7 @@ msgstr "saknat mönster: %s"
 #: pattern.c:1242
 #, c-format
 msgid "mismatched brackets: %s"
-msgstr "missmatchande hakparenteser: %s"
+msgstr "obalanserade hakparenteser: %s"
 
 #: pattern.c:1302
 #, c-format
@@ -5105,7 +5101,7 @@ msgstr "saknar parameter"
 #: pattern.c:1353
 #, c-format
 msgid "mismatched parenthesis: %s"
-msgstr "missmatchande parentes: %s"
+msgstr "obalanserad parentes: %s"
 
 #: pattern.c:1889 pattern.c:2057
 msgid "Compiling search pattern..."
@@ -5278,7 +5274,7 @@ msgstr "(i)nfogat"
 #. This comment also applies to the five following letter sequences.
 #: pgp.c:1882
 msgid "safcoi"
-msgstr "safcoi"
+msgstr "smftoi"
 
 #: pgp.c:1887
 msgid "PGP (s)ign, sign (a)s, (c)lear, or (o)ppenc mode off? "
@@ -5286,7 +5282,7 @@ msgstr "PGP (s)ignera, signera so(m), (t)öm eller (o)ppenc-läge avstängt? "
 
 #: pgp.c:1888
 msgid "safco"
-msgstr "safco"
+msgstr "smfto"
 
 #: pgp.c:1905
 #, c-format
@@ -5299,7 +5295,7 @@ msgstr ""
 
 #: pgp.c:1908
 msgid "esabfcoi"
-msgstr "esabfcoi"
+msgstr "ksmbftoi"
 
 #: pgp.c:1913
 msgid "PGP (e)ncrypt, (s)ign, sign (a)s, (b)oth, (c)lear, or (o)ppenc mode? "
@@ -5308,7 +5304,7 @@ msgstr ""
 
 #: pgp.c:1914
 msgid "esabfco"
-msgstr "esabfco"
+msgstr "ksmbfto"
 
 #: pgp.c:1927
 #, c-format
@@ -5318,7 +5314,7 @@ msgstr ""
 
 #: pgp.c:1930
 msgid "esabfci"
-msgstr "esabfci"
+msgstr "ksmbfti"
 
 #: pgp.c:1935
 msgid "PGP (e)ncrypt, (s)ign, sign (a)s, (b)oth, or (c)lear? "
@@ -5326,7 +5322,7 @@ msgstr "PGP (k)ryptera, (s)ignera, signera so(m), (b)åda eller (t)öm? "
 
 #: pgp.c:1936
 msgid "esabfc"
-msgstr "esabfc"
+msgstr "ksmbft"
 
 #: pgpinvoke.c:329
 msgid "Fetching PGP key..."
@@ -5886,7 +5882,7 @@ msgstr ""
 #.
 #: send.c:1295
 msgid "rms"
-msgstr "rms"
+msgstr "fph"
 
 #. L10N:
 #. This is the prompt to enter an "alternate (m)ailbox" when the
@@ -6242,7 +6238,7 @@ msgstr ""
 #. This comment also applies to the two following letter sequences.
 #: smime.c:2210
 msgid "swafco"
-msgstr "swafco"
+msgstr "semfto"
 
 #: smime.c:2219
 msgid ""
@@ -6254,7 +6250,7 @@ msgstr ""
 
 #: smime.c:2220
 msgid "eswabfco"
-msgstr "eswabfco"
+msgstr "ksembfto"
 
 #: smime.c:2228
 msgid ""
@@ -6265,7 +6261,7 @@ msgstr ""
 
 #: smime.c:2229
 msgid "eswabfc"
-msgstr "ksmobr"
+msgstr "ksembft"
 
 #: smime.c:2250
 msgid "Choose algorithm family: 1: DES, 2: RC2, 3: AES, or (c)lear? "
@@ -7990,37 +7986,33 @@ msgstr "komprimera/expandera alla trådar"
 #. index menu: <open-thread>
 #.
 #: OPS:1200
-#, fuzzy
 #| msgid "collapse/uncollapse current thread"
 msgid "uncollapse current thread"
-msgstr "komprimera/expandera aktuell tråd"
+msgstr "expandera aktuell tråd"
 
 #. L10N: Help screen description for OP_MAIN_OPEN_ALL_THREADS
 #. index menu: <open-all-threads>
 #.
 #: OPS:1205
-#, fuzzy
 #| msgid "collapse/uncollapse all threads"
 msgid "uncollapse all threads"
-msgstr "komprimera/expandera alla trådar"
+msgstr "expandera alla trådar"
 
 #. L10N: Help screen description for OP_MAIN_CLOSE_THREAD
 #. index menu: <close-thread>
 #.
 #: OPS:1210
-#, fuzzy
 #| msgid "collapse/uncollapse current thread"
 msgid "collapse current thread"
-msgstr "komprimera/expandera aktuell tråd"
+msgstr "komprimera aktuell tråd"
 
 #. L10N: Help screen description for OP_MAIN_CLOSE_ALL_THREADS
 #. index menu: <close-all-threads>
 #.
 #: OPS:1215
-#, fuzzy
 #| msgid "collapse/uncollapse all threads"
 msgid "collapse all threads"
-msgstr "komprimera/expandera alla trådar"
+msgstr "komprimera alla trådar"
 
 #. L10N: Help screen description for OP_DESCEND_DIRECTORY
 #. browser menu: <descend-directory>
