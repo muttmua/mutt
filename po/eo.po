@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Mutt 1.8.0\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/muttmua/mutt/-/issues\n"
-"POT-Creation-Date: 2026-06-12 10:08+0800\n"
+"POT-Creation-Date: 2026-12-04 19:10+0800\n"
 "PO-Revision-Date: 2021-08-20 16:44+0100\n"
 "Last-Translator: Benno Schulenberg <benno@vertaalt.nl>\n"
 "Language-Team: Esperanto <translation-team-eo@lists.sourceforge.net>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "X-Generator: Lokalize 1.0\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: account.c:181
+#: account.c:216
 #, c-format
 msgid "Username at %s: "
 msgstr "Uzantonomo ĉe %s: "
@@ -29,7 +29,7 @@ msgstr "Uzantonomo ĉe %s: "
 #. Prompt for an account password when connecting.
 #. %s@%s is user@host
 #.
-#: account.c:225
+#: account.c:261
 #, c-format
 msgid "Password for %s@%s: "
 msgstr "Pasvorto por %s@%s: "
@@ -39,15 +39,15 @@ msgstr "Pasvorto por %s@%s: "
 #. $*_oauth_refresh_command defined. So the message does not mean "None of
 #. your $*_oauth_refresh_command's are defined."
 #.
-#: account.c:319
+#: account.c:357
 msgid "mutt_account_getoauthbearer: No OAUTH refresh command defined"
 msgstr "mutt_account_getoauthbearer: Nenia OAUTH-refresh-komando difinita"
 
-#: account.c:325
+#: account.c:363
 msgid "mutt_account_getoauthbearer: Unable to run refresh command"
 msgstr "mutt_account_getoauthbearer: Ne povis ruli refresh-komandon"
 
-#: account.c:340
+#: account.c:378
 msgid "mutt_account_getoauthbearer: Command returned empty string"
 msgstr "mutt_account_getoauthbearer: Komando redonis malplenan signoĉenon"
 
@@ -71,9 +71,9 @@ msgstr "Elekto"
 
 #. L10N: localized names of RFC 2369 list operations
 #: addrbook.c:41 autocrypt/autocrypt_acct_menu.c:62 background.c:175
-#: background.c:367 browser.c:49 compose.c:143 crypt-gpgme.c:4566
-#: curs_main.c:574 history.c:78 listmenu.c:61 mutt_ssl.c:1308
-#: mutt_ssl_gnutls.c:1070 pager.c:2162 pattern.c:2174 pgpkey.c:526
+#: background.c:367 browser.c:49 compose.c:143 crypt-gpgme.c:4602
+#: curs_main.c:574 history.c:78 listmenu.c:61 mutt_ssl.c:1356
+#: mutt_ssl_gnutls.c:1070 pager.c:2164 pattern.c:2174 pgpkey.c:547
 #: postpone.c:45 query.c:54 recvattach.c:63 smime.c:463
 msgid "Help"
 msgstr "Helpo"
@@ -134,56 +134,56 @@ msgstr "Eraro dum legado de adresaro-dosiero"
 msgid "Alias added."
 msgstr "Adreso aldonita."
 
-#: attach.c:121 attach.c:253
+#: attach.c:122 attach.c:254
 msgid "Can't match nametemplate, continue?"
 msgstr "Nomŝablono ne estas plenumebla.  Ĉu daŭrigi?"
 
-#: attach.c:131
+#: attach.c:132
 #, c-format
 msgid "Mailcap compose entry requires %%s"
 msgstr "\"compose\" en Mailcap-dosiero postulas %%s"
 
-#: attach.c:139 attach.c:271 background.c:335 commands.c:343 compose.c:1852
-#: compress.c:413 curs_lib.c:303 curs_lib.c:1088 sendlib.c:1509 sendlib.c:1547
-#: sendlib.c:1611
+#: attach.c:140 attach.c:272 background.c:335 commands.c:344 compose.c:1856
+#: compress.c:413 curs_lib.c:303 curs_lib.c:1088 sendlib.c:1535 sendlib.c:1573
+#: sendlib.c:1637
 #, c-format
 msgid "Error running \"%s\"!"
 msgstr "Eraro dum ruligo de \"%s\"!"
 
-#: attach.c:148
+#: attach.c:149
 msgid "Failure to open file to parse headers."
 msgstr "Malsukcesis malfermi dosieron por analizi ĉapaĵojn."
 
-#: attach.c:180
+#: attach.c:181
 msgid "Failure to open file to strip headers."
 msgstr "Malsukcesis malfermi dosieron por forigi ĉapaĵojn."
 
-#: attach.c:189
+#: attach.c:190
 msgid "Failure to rename file."
 msgstr "Malsukcesis renomi dosieron."
 
-#: attach.c:201
+#: attach.c:202
 #, c-format
 msgid "No mailcap compose entry for %s, creating empty file."
 msgstr ""
 "En la Mailcap-dosiero mankas \"compose\" por %s; malplena dosiero estas "
 "kreita."
 
-#: attach.c:263
+#: attach.c:264
 #, c-format
 msgid "Mailcap Edit entry requires %%s"
 msgstr "\"edit\" en Mailcap-dosiero postulas %%s"
 
-#: attach.c:284
+#: attach.c:285
 #, c-format
 msgid "No mailcap edit entry for %s"
 msgstr "En la Mailcap-dosiero mankas \"edit\" por %s"
 
-#: attach.c:382
+#: attach.c:383
 msgid "No matching mailcap entry found.  Viewing as text."
 msgstr "Neniu Mailcap-regulo kongruas.  Traktas kiel tekston."
 
-#: attach.c:395
+#: attach.c:396
 msgid "MIME type not defined.  Cannot view attachment."
 msgstr "MIME-speco ne difinita.  Ne eblas vidigi parton."
 
@@ -211,8 +211,8 @@ msgstr "---Parto: %s: %s"
 msgid "---Attachment: %s"
 msgstr "---Parto: %s"
 
-#: attach.c:636 attach.c:1007 attach.c:1064 handler.c:1374 pgpkey.c:578
-#: pgpkey.c:764
+#: attach.c:636 attach.c:1007 attach.c:1064 handler.c:1374 pgpkey.c:599
+#: pgpkey.c:785
 msgid "Can't create filter"
 msgstr "Ne eblas krei filtrilon"
 
@@ -229,7 +229,7 @@ msgstr "Mi ne scias presi tion!"
 #. for some reason (e.g. autocrypt, header cache, bcache), but it
 #. doesn't exist.  The prompt is asking whether to create the directory
 #.
-#: autocrypt/autocrypt.c:54 main.c:978 recvattach.c:668
+#: autocrypt/autocrypt.c:54 main.c:975 recvattach.c:668
 #, c-format
 msgid "%s does not exist. Create it?"
 msgstr "%s ne ekzistas.  Ĉu krei ĝin?"
@@ -238,7 +238,7 @@ msgstr "%s ne ekzistas.  Ĉu krei ĝin?"
 #. mkdir() on the directory %s failed.  The second %s is the
 #. error message returned by libc
 #.
-#: autocrypt/autocrypt.c:63 main.c:982 recvattach.c:674
+#: autocrypt/autocrypt.c:63 main.c:979 recvattach.c:674
 #, c-format
 msgid "Can't create %s: %s."
 msgstr "Ne eblas krei %s: %s."
@@ -632,7 +632,7 @@ msgstr ""
 msgid "dazcun"
 msgstr "dagnls"
 
-#: browser.c:565 browser.c:1106 browser.c:1332
+#: browser.c:565 browser.c:1106 browser.c:1333
 #, c-format
 msgid "%s is not a directory."
 msgstr "%s ne estas dosierujo."
@@ -656,7 +656,7 @@ msgstr "Dosierujo [%s], Dosieromasko: %s"
 msgid "Can't attach a directory!"
 msgstr "Ne eblas aldoni dosierujon!"
 
-#: browser.c:982 browser.c:1402 browser.c:1472
+#: browser.c:982 browser.c:1403 browser.c:1473
 msgid "No files match the file mask"
 msgstr "Neniu dosiero kongruas kun la dosieromasko"
 
@@ -672,48 +672,48 @@ msgstr "Renomado funkcias nur ĉe IMAP-poŝtfakoj"
 msgid "Delete is only supported for IMAP mailboxes"
 msgstr "Forviŝado funkcias nur ĉe IMAP-poŝtfakoj"
 
-#: browser.c:1230
+#: browser.c:1231
 msgid "Cannot delete root folder"
 msgstr "Ne eblas forviŝi radikan poŝtujon"
 
-#: browser.c:1233
+#: browser.c:1234
 #, c-format
 msgid "Really delete mailbox \"%s\"?"
 msgstr "Ĉu vere forviŝi la poŝtfakon \"%s\"?"
 
-#: browser.c:1249
+#: browser.c:1250
 msgid "Mailbox deleted."
 msgstr "Poŝtfako forviŝita."
 
-#: browser.c:1255
+#: browser.c:1256
 msgid "Mailbox deletion failed."
 msgstr "Forviŝo de poŝtfako malsukcesis."
 
-#: browser.c:1258
+#: browser.c:1259
 msgid "Mailbox not deleted."
 msgstr "Poŝtfako ne forviŝita."
 
-#: browser.c:1279
+#: browser.c:1280
 msgid "Chdir to: "
 msgstr "Iri al la dosierujo: "
 
-#: browser.c:1320 browser.c:1396
+#: browser.c:1321 browser.c:1397
 msgid "Error scanning directory."
 msgstr "Eraro dum legado de dosierujo."
 
-#: browser.c:1344
+#: browser.c:1345
 msgid "File Mask: "
 msgstr "Dosieromasko: "
 
-#: browser.c:1461
+#: browser.c:1462
 msgid "New file name: "
 msgstr "Nova dosieronomo: "
 
-#: browser.c:1497
+#: browser.c:1498
 msgid "Can't view a directory"
 msgstr "Ne eblas rigardi dosierujon"
 
-#: browser.c:1513
+#: browser.c:1514
 msgid "Error trying to view file"
 msgstr "Eraro dum vidigo de dosiero"
 
@@ -781,7 +781,7 @@ msgstr "implicitaj koloroj ne funkcias"
 msgid "Verify signature?"
 msgstr "Ĉu kontroli subskribon?"
 
-#: commands.c:215 mbox.c:944
+#: commands.c:215 mbox.c:947
 msgid "Could not create temporary file!"
 msgstr "Ne eblis krei dumtempan dosieron!"
 
@@ -789,7 +789,7 @@ msgstr "Ne eblis krei dumtempan dosieron!"
 msgid "Cannot create display filter"
 msgstr "Ne eblas krei vidig-filtrilon"
 
-#: commands.c:255
+#: commands.c:256
 msgid "Could not copy message"
 msgstr "Ne eblis kopii mesaĝon"
 
@@ -800,118 +800,118 @@ msgstr "Ne eblis kopii mesaĝon"
 #. will still display what it was able to generate, but will also
 #. display this message in the message line.
 #.
-#: commands.c:274
+#: commands.c:275
 msgid "There was an error displaying all or part of the message"
 msgstr "Eraro dum vidigo de tuta mesaĝo aŭ parto de ĝi"
 
-#: commands.c:306
+#: commands.c:307
 msgid "S/MIME signature successfully verified."
 msgstr "S/MIME-subskribo estis sukcese kontrolita."
 
-#: commands.c:308
+#: commands.c:309
 msgid "S/MIME certificate owner does not match sender."
 msgstr "Posedanto de S/MIME-atestilo ne kongruas kun sendinto."
 
-#: commands.c:311 commands.c:322
+#: commands.c:312 commands.c:323
 msgid "Warning: Part of this message has not been signed."
 msgstr "Averto: Parto de ĉi tiu mesaĝo ne estis subskribita."
 
-#: commands.c:313
+#: commands.c:314
 msgid "S/MIME signature could NOT be verified."
 msgstr "S/MIME-subskribo NE povis esti kontrolita."
 
-#: commands.c:320
+#: commands.c:321
 msgid "PGP signature successfully verified."
 msgstr "PGP-subskribo estas sukcese kontrolita."
 
-#: commands.c:324
+#: commands.c:325
 msgid "PGP signature could NOT be verified."
 msgstr "PGP-subskribo NE povis esti kontrolita."
 
-#: commands.c:353
+#: commands.c:354
 msgid "Command: "
 msgstr "Komando: "
 
-#: commands.c:380 commands.c:390 recvcmd.c:190 recvcmd.c:203
+#: commands.c:381 commands.c:391 recvcmd.c:190 recvcmd.c:203
 msgid "Warning: message contains no From: header"
 msgstr "Averto: mesaĝo malhavas 'From:'-ĉapaĵon"
 
-#: commands.c:398 recvcmd.c:213
+#: commands.c:399 recvcmd.c:213
 msgid "Bounce message to: "
 msgstr "Redirekti mesaĝon al: "
 
-#: commands.c:400 recvcmd.c:215
+#: commands.c:401 recvcmd.c:215
 msgid "Bounce tagged messages to: "
 msgstr "Redirekti markitajn mesaĝojn al: "
 
-#: commands.c:408 recvcmd.c:224
+#: commands.c:409 recvcmd.c:224
 msgid "Error parsing address!"
 msgstr "Eraro dum analizo de adreso!"
 
-#: commands.c:416 recvcmd.c:232
+#: commands.c:417 recvcmd.c:232
 #, c-format
 msgid "Bad IDN: '%s'"
 msgstr "Malbona IDN: '%s'"
 
-#: commands.c:427 recvcmd.c:246
+#: commands.c:428 recvcmd.c:246
 #, c-format
 msgid "Bounce message to %s"
 msgstr "Redirekti mesaĝon al %s"
 
-#: commands.c:427 recvcmd.c:246
+#: commands.c:428 recvcmd.c:246
 #, c-format
 msgid "Bounce messages to %s"
 msgstr "Redirekti mesaĝojn al %s"
 
-#: commands.c:443 recvcmd.c:262
+#: commands.c:444 recvcmd.c:262
 msgid "Message not bounced."
 msgstr "Mesaĝo ne redirektita."
 
-#: commands.c:443 recvcmd.c:262
+#: commands.c:444 recvcmd.c:262
 msgid "Messages not bounced."
 msgstr "Mesaĝoj ne redirektitaj."
 
-#: commands.c:453 recvcmd.c:281
+#: commands.c:454 recvcmd.c:281
 msgid "Message bounced."
 msgstr "Mesaĝo redirektita."
 
-#: commands.c:453 recvcmd.c:281
+#: commands.c:454 recvcmd.c:281
 msgid "Messages bounced."
 msgstr "Mesaĝoj redirektitaj."
 
-#: commands.c:537 commands.c:573 commands.c:592
+#: commands.c:538 commands.c:574 commands.c:593
 msgid "Can't create filter process"
 msgstr "Ne eblas krei filtrilprocezon"
 
-#: commands.c:623
+#: commands.c:624
 msgid "Pipe to command: "
 msgstr "Filtri per komando: "
 
-#: commands.c:646
+#: commands.c:647
 msgid "No printing command has been defined."
 msgstr "Neniu pres-komando estas difinita."
 
-#: commands.c:651
+#: commands.c:652
 msgid "Print message?"
 msgstr "Ĉu presi mesaĝon?"
 
-#: commands.c:651
+#: commands.c:652
 msgid "Print tagged messages?"
 msgstr "Ĉu presi markitajn mesaĝojn?"
 
-#: commands.c:660
+#: commands.c:661
 msgid "Message printed"
 msgstr "Mesaĝo presita"
 
-#: commands.c:660
+#: commands.c:661
 msgid "Messages printed"
 msgstr "Mesaĝoj presitaj"
 
-#: commands.c:662
+#: commands.c:663
 msgid "Message could not be printed"
 msgstr "Ne eblis presi mesaĝon"
 
-#: commands.c:663
+#: commands.c:664
 msgid "Messages could not be printed"
 msgstr "Ne eblis presi mesaĝojn"
 
@@ -920,59 +920,59 @@ msgstr "Ne eblis presi mesaĝojn"
 #. * string.  Note that mutt now supports multiline prompts, so
 #. * it's okay for the translation to take up to three lines.
 #.
-#: commands.c:677
+#: commands.c:678
 msgid "Rev-Sort Date/Frm/Recv/Subj/tO/Thread/Unsort/siZe/sCore/sPam/Label?: "
 msgstr ""
 "Inverse laŭ Dato/dE/Ricev/Temo/Al/Faden/Neorde/Grando/Poent/spaM/Etikedo?: "
 
-#: commands.c:678
+#: commands.c:679
 msgid "Sort Date/Frm/Recv/Subj/tO/Thread/Unsort/siZe/sCore/sPam/Label?: "
 msgstr ""
 "Ordigo laŭ Dato/dE/Ricev/Temo/Al/Faden/Neorde/Grando/Poent/spaM/Etikedo?: "
 
-#: commands.c:679
+#: commands.c:680
 msgid "dfrsotuzcpl"
 msgstr "dertafngpme"
 
-#: commands.c:740
+#: commands.c:741
 msgid "Shell command: "
 msgstr "Ŝelkomando: "
 
-#: commands.c:888
+#: commands.c:889
 #, c-format
 msgid "Decode-save%s to mailbox"
 msgstr "Malkodita skribi%s al poŝtfako"
 
-#: commands.c:889
+#: commands.c:890
 #, c-format
 msgid "Decode-copy%s to mailbox"
 msgstr "Malkodita kopii%s al poŝtfako"
 
-#: commands.c:890
+#: commands.c:891
 #, c-format
 msgid "Decrypt-save%s to mailbox"
 msgstr "Malĉifrita skribi%s al poŝtfako"
 
-#: commands.c:891
+#: commands.c:892
 #, c-format
 msgid "Decrypt-copy%s to mailbox"
 msgstr "Malĉifrita kopii%s al poŝtfako"
 
-#: commands.c:892
+#: commands.c:893
 #, c-format
 msgid "Save%s to mailbox"
 msgstr "Skribi%s al poŝtfako"
 
-#: commands.c:892
+#: commands.c:893
 #, c-format
 msgid "Copy%s to mailbox"
 msgstr "Kopii%s al poŝtfako"
 
-#: commands.c:893
+#: commands.c:894
 msgid " tagged"
 msgstr " markitajn"
 
-#: commands.c:961
+#: commands.c:962
 #, c-format
 msgid "Copying to %s..."
 msgstr "Kopias al %s..."
@@ -980,65 +980,65 @@ msgstr "Kopias al %s..."
 #. L10N:
 #. Progress meter message when saving tagged messages
 #.
-#: commands.c:1005
+#: commands.c:1006
 msgid "Saving tagged messages..."
 msgstr "Skribas markitajn mesaĝojn..."
 
 #. L10N:
 #. Progress meter message when copying tagged messages
 #.
-#: commands.c:1009
+#: commands.c:1010
 msgid "Copying tagged messages..."
 msgstr "Kopias markitajn mesaĝojn..."
 
 #. L10N:
 #. Message when an index/pager save operation fails for some reason.
 #.
-#: commands.c:1049
+#: commands.c:1050
 msgid "Error saving message"
 msgstr "Eraro dum skribado de mesaĝo"
 
 #. L10N:
 #. Message when an index tagged save operation fails for some reason.
 #.
-#: commands.c:1054
+#: commands.c:1055
 msgid "Error saving tagged messages"
 msgstr "Eraro dum skribado de markitaj mesaĝoj"
 
 #. L10N:
 #. Message when an index/pager copy operation fails for some reason.
 #.
-#: commands.c:1062
+#: commands.c:1063
 msgid "Error copying message"
 msgstr "Eraro dum kopiado de mesaĝo"
 
 #. L10N:
 #. Message when an index tagged copy operation fails for some reason.
 #.
-#: commands.c:1067
+#: commands.c:1068
 msgid "Error copying tagged messages"
 msgstr "Eraro dum kopiado de markitaj mesaĝoj"
 
-#: commands.c:1140
+#: commands.c:1141
 #, c-format
 msgid "Convert to %s upon sending?"
 msgstr "Ĉu konverti al %s ĉe sendado?"
 
-#: commands.c:1150
+#: commands.c:1151
 #, c-format
 msgid "Content-Type changed to %s."
 msgstr "Content-Type ŝanĝita al %s."
 
-#: commands.c:1155
+#: commands.c:1156
 #, c-format
 msgid "Character set changed to %s; %s."
 msgstr "Signaro ŝanĝita al %s; %s."
 
-#: commands.c:1157
+#: commands.c:1158
 msgid "not converting"
 msgstr "ne konvertiĝas"
 
-#: commands.c:1157
+#: commands.c:1158
 msgid "converting"
 msgstr "konvertiĝas"
 
@@ -1100,7 +1100,7 @@ msgstr "Sekureco: "
 #. * Since it shares the row with "Encrypt with:", it should not be longer
 #. * than 15-20 character cells.
 #.
-#: compose.c:123 crypt-gpgme.c:5407 pgp.c:1963 smime.c:2323
+#: compose.c:123 crypt-gpgme.c:5443 pgp.c:1963 smime.c:2323
 msgid "Sign as: "
 msgstr "Subskribi kiel: "
 
@@ -1305,7 +1305,7 @@ msgstr "Ĉi tiu estas la lasta elemento."
 msgid "You are on the first entry."
 msgstr "Ĉi tiu estas la unua elemento."
 
-#: compose.c:1215 send.c:2484
+#: compose.c:1215 send.c:2492
 #, c-format
 msgid "Bad IDN in \"%s\": '%s'"
 msgstr "Malbona IDN en \"%s\": '%s'"
@@ -1360,35 +1360,35 @@ msgstr "Nevalida kodado."
 msgid "Save a copy of this message?"
 msgstr "Ĉu skribi kopion de ĉi tiu mesaĝo?"
 
-#: compose.c:1603
+#: compose.c:1607
 msgid "Send attachment with name: "
 msgstr "Sendi parton kun nomo: "
 
-#: compose.c:1622
+#: compose.c:1626
 msgid "Rename to: "
 msgstr "Renomi al: "
 
 #. L10N:
 #. "stat" is a system call. Do "man 2 stat" for more information.
-#: compose.c:1629 editmsg.c:98 editmsg.c:122 editmsg.c:137 sendlib.c:940
+#: compose.c:1633 editmsg.c:98 editmsg.c:122 editmsg.c:137 sendlib.c:940
 #, c-format
 msgid "Can't stat %s: %s"
 msgstr "Ne eblas ekzameni la dosieron %s: %s"
 
-#: compose.c:1656
+#: compose.c:1660
 msgid "New file: "
 msgstr "Nova dosiero: "
 
-#: compose.c:1669
+#: compose.c:1673
 msgid "Content-Type is of the form base/sub"
 msgstr "Content-Type havas la formon bazo/subspeco"
 
-#: compose.c:1675
+#: compose.c:1679
 #, c-format
 msgid "Unknown Content-Type %s"
 msgstr "Nekonata Content-Type %s"
 
-#: compose.c:1683
+#: compose.c:1687
 #, c-format
 msgid "Can't create file %s"
 msgstr "Ne eblas krei dosieron %s"
@@ -1397,48 +1397,48 @@ msgstr "Ne eblas krei dosieron %s"
 #. This phrase is a modified quote originally from Cool Hand
 #. Luke, intended to be somewhat humorous.
 #.
-#: compose.c:1695
+#: compose.c:1699
 msgid "What we have here is a failure to make an attachment"
 msgstr "Malsukcesis krei kunsendaĵon"
 
-#: compose.c:1734
+#: compose.c:1738
 msgid "$send_multipart_alternative_filter is not set"
 msgstr "$send_multipart_alternative_filter ne estas difinita"
 
-#: compose.c:1809
+#: compose.c:1813
 msgid "Postpone this message?"
 msgstr "Ĉu prokrasti ĉi tiun mesaĝon?"
 
-#: compose.c:1870
+#: compose.c:1874
 msgid "Write message to mailbox"
 msgstr "Skribi mesaĝon al poŝtfako"
 
-#: compose.c:1873
+#: compose.c:1877
 #, c-format
 msgid "Writing message to %s ..."
 msgstr "Skribas mesaĝon al %s..."
 
-#: compose.c:1880
+#: compose.c:1884
 msgid "Message written."
 msgstr "Mesaĝo skribita."
 
-#: compose.c:1893
+#: compose.c:1897
 msgid "No PGP backend configured"
 msgstr "PGP-modulo ne estas agordita"
 
-#: compose.c:1901 compose.c:1974
+#: compose.c:1905 compose.c:1978
 msgid "S/MIME already selected. Clear & continue ? "
 msgstr "S/MIME jam elektita.  Ĉu nuligi kaj daŭrigi? "
 
-#: compose.c:1929
+#: compose.c:1933
 msgid "No S/MIME backend configured"
 msgstr "S/MIME-modulo ne estas agordita"
 
-#: compose.c:1938
+#: compose.c:1942
 msgid "PGP already selected. Clear & continue ? "
 msgstr "PGP jam elektita.  Ĉu nuligi kaj daŭrigi? "
 
-#: compress.c:450 compress.c:520 compress.c:675 compress.c:864 mbox.c:919
+#: compress.c:450 compress.c:520 compress.c:675 compress.c:864 mbox.c:922
 msgid "Unable to lock mailbox!"
 msgstr "Ne eblis ŝlosi poŝtfakon!"
 
@@ -1494,7 +1494,7 @@ msgstr "Ne eblas sinkronigi densigitan dosieron sen 'close-hook'"
 msgid "Compressing %s"
 msgstr "Densigo de %s"
 
-#: copy.c:706
+#: copy.c:705
 msgid "No decryption engine available for message"
 msgstr "Nenia malĉifroproceduro estas disponata por mesaĝo"
 
@@ -1528,7 +1528,7 @@ msgstr "Enteksta PGP ne eblas kun format=flowed. Ĉu refali al PGP/MIME?"
 msgid "Mail not sent: inline PGP can't be used with format=flowed."
 msgstr "Mesaĝo ne sendita: enteksta PGP ne eblas kun format=flowed."
 
-#: crypt.c:208 cryptglue.c:124 pgpkey.c:570 pgpkey.c:757
+#: crypt.c:208 cryptglue.c:124 pgpkey.c:591 pgpkey.c:778
 msgid "Invoking PGP..."
 msgstr "Alvokas PGP..."
 
@@ -1536,7 +1536,7 @@ msgstr "Alvokas PGP..."
 msgid "Message can't be sent inline.  Revert to using PGP/MIME?"
 msgstr "Ne eblas sendi mesaĝon entekste.  Ĉu refali al PGP/MIME?"
 
-#: crypt.c:220 send.c:2414
+#: crypt.c:220 send.c:2422
 msgid "Mail not sent."
 msgstr "Mesaĝo ne sendita."
 
@@ -1552,7 +1552,7 @@ msgstr "Provas eltiri PGP-ŝlosilojn...\n"
 msgid "Trying to extract S/MIME certificates...\n"
 msgstr "Provas eltiri S/MIME-atestilojn...\n"
 
-#: crypt.c:1096
+#: crypt.c:1095
 #, c-format
 msgid ""
 "[-- Error: Unknown multipart/signed protocol %s! --]\n"
@@ -1561,7 +1561,7 @@ msgstr ""
 "[-- Eraro: nekonata multipart/signed-protokolo %s! --]\n"
 "\n"
 
-#: crypt.c:1130
+#: crypt.c:1129
 msgid ""
 "[-- Error: Missing or bad-format multipart/signed signature! --]\n"
 "\n"
@@ -1569,7 +1569,7 @@ msgstr ""
 "[-- Eraro: Mankanta aŭ misa multipart/signed-subskribo! --]\n"
 "\n"
 
-#: crypt.c:1171
+#: crypt.c:1174
 #, c-format
 msgid ""
 "[-- Warning: We can't verify %s/%s signatures. --]\n"
@@ -1578,7 +1578,7 @@ msgstr ""
 "[-- Averto: ne eblas kontroli %s/%s-subskribojn. --]\n"
 "\n"
 
-#: crypt.c:1184
+#: crypt.c:1188
 msgid ""
 "[-- The following data is signed --]\n"
 "\n"
@@ -1586,7 +1586,7 @@ msgstr ""
 "[-- La sekvaj datenoj estas subskribitaj --]\n"
 "\n"
 
-#: crypt.c:1191
+#: crypt.c:1195
 msgid ""
 "[-- Warning: Can't find any signatures. --]\n"
 "\n"
@@ -1594,7 +1594,7 @@ msgstr ""
 "[-- Averto: ne eblas trovi subskribon. --]\n"
 "\n"
 
-#: crypt.c:1197
+#: crypt.c:1201
 msgid ""
 "\n"
 "[-- End of signed data --]\n"
@@ -1620,7 +1620,7 @@ msgstr "eraro en funkciigo de CMS-protokolo: %s\n"
 msgid "error creating gpgme data object: %s\n"
 msgstr "eraro en kreado de gpgme-datenobjekto: %s\n"
 
-#: crypt-gpgme.c:697 crypt-gpgme.c:721 crypt-gpgme.c:1823 crypt-gpgme.c:2603
+#: crypt-gpgme.c:697 crypt-gpgme.c:721 crypt-gpgme.c:1819 crypt-gpgme.c:2599
 #, c-format
 msgid "error allocating data object: %s\n"
 msgstr "eraro en asignado por datenobjekto: %s\n"
@@ -1635,7 +1635,7 @@ msgstr "eraro en rebobenado de datenobjekto: %s\n"
 msgid "error reading data object: %s\n"
 msgstr "eraro en legado de datenobjekto: %s\n"
 
-#: crypt-gpgme.c:789 crypt-gpgme.c:4214 pgpkey.c:564 pgpkey.c:745
+#: crypt-gpgme.c:789 crypt-gpgme.c:4240 pgpkey.c:585 pgpkey.c:766
 msgid "Can't create temporary file"
 msgstr "Ne eblas krei dumtempan dosieron"
 
@@ -1724,11 +1724,11 @@ msgstr "AVERTO: PKA-registro ne kongruas kun adreso de subskribinto: "
 msgid "PKA verified signer's address is: "
 msgstr "PKA-kontrolita adreso de subskribinto estas: "
 
-#: crypt-gpgme.c:1536 crypt-gpgme.c:3904
+#: crypt-gpgme.c:1554 crypt-gpgme.c:3930
 msgid "Fingerprint: "
 msgstr "Fingrospuro: "
 
-#: crypt-gpgme.c:1596
+#: crypt-gpgme.c:1605
 msgid ""
 "WARNING: We have NO indication whether the key belongs to the person named "
 "as shown above\n"
@@ -1736,79 +1736,79 @@ msgstr ""
 "AVERTO: Ni havas NENIAN indikon, ĉu la ŝlosilo apartenas al la persono "
 "nomita supre\n"
 
-#: crypt-gpgme.c:1603
+#: crypt-gpgme.c:1612
 msgid "WARNING: The key does NOT BELONG to the person named as shown above\n"
 msgstr "AVERTO: La ŝlosilo NE APARTENAS al la persono nomita supre\n"
 
-#: crypt-gpgme.c:1607
+#: crypt-gpgme.c:1616
 msgid ""
 "WARNING: It is NOT certain that the key belongs to the person named as shown "
 "above\n"
 msgstr ""
 "AVERTO: NE estas certe ke la ŝlosilo apartenas al la persono nomita supre\n"
 
-#: crypt-gpgme.c:1637 crypt-gpgme.c:1642 crypt-gpgme.c:3899
+#: crypt-gpgme.c:1644 crypt-gpgme.c:3925
 msgid "aka: "
 msgstr "alinome: "
 
 #. L10N: You will see this message in place of "KeyID "
 #. if the S/MIME key has no ID. This is quite an error.
 #.
-#: crypt-gpgme.c:1656
+#: crypt-gpgme.c:1658
 msgid "no signature fingerprint available"
 msgstr "nenia subskribo-fingrospuro estas disponata"
 
-#: crypt-gpgme.c:1659
+#: crypt-gpgme.c:1661
 msgid "KeyID "
 msgstr "Ŝlosil-ID "
 
-#: crypt-gpgme.c:1669 crypt-gpgme.c:1674
+#: crypt-gpgme.c:1671
 msgid "created: "
 msgstr "kreita: "
 
-#: crypt-gpgme.c:1747
+#: crypt-gpgme.c:1744
 #, c-format
 msgid "Error getting key information for KeyID %s: %s\n"
 msgstr "Eraro en akirado de ŝlosilinformo por ŝlosil-ID %s: %s\n"
 
-#: crypt-gpgme.c:1754 crypt-gpgme.c:1769
+#: crypt-gpgme.c:1751 crypt-gpgme.c:1766
 msgid "Good signature from:"
 msgstr "Bona subskribo de:"
 
-#: crypt-gpgme.c:1761
+#: crypt-gpgme.c:1758
 msgid "*BAD* signature from:"
 msgstr "*MALBONA* subskribo de:"
 
-#: crypt-gpgme.c:1777
+#: crypt-gpgme.c:1773
 msgid "Problem signature from:"
 msgstr "Problema subskribo de:"
 
 #. L10N:
 #. This is trying to match the width of the
 #. "Problem signature from:" translation just above.
-#: crypt-gpgme.c:1784
+#: crypt-gpgme.c:1780
 msgid "               expires: "
 msgstr "         senvalidiĝas: "
 
-#: crypt-gpgme.c:1831 crypt-gpgme.c:2061 crypt-gpgme.c:2915
+#: crypt-gpgme.c:1827 crypt-gpgme.c:2057 crypt-gpgme.c:2911
 msgid "[-- Begin signature information --]\n"
 msgstr "[-- Komenco de subskribinformo --]\n"
 
-#: crypt-gpgme.c:1843
+#: crypt-gpgme.c:1839
 #, c-format
 msgid "Error: verification failed: %s\n"
 msgstr "Eraro: kontrolado fiaskis: %s\n"
 
-#: crypt-gpgme.c:1897
+#: crypt-gpgme.c:1893
 #, c-format
 msgid "*** Begin Notation (signature by: %s) ***\n"
 msgstr "*** Komenco de notacio (subskribo de: %s) ***\n"
 
-#: crypt-gpgme.c:1919
+#: crypt-gpgme.c:1915
 msgid "*** End Notation ***\n"
 msgstr "*** Fino de notacio ***\n"
 
-#: crypt-gpgme.c:1927 crypt-gpgme.c:2074 crypt-gpgme.c:2928
+#: crypt-gpgme.c:1923 crypt-gpgme.c:2070 crypt-gpgme.c:2924
 msgid ""
 "[-- End signature information --]\n"
 "\n"
@@ -1816,38 +1816,38 @@ msgstr ""
 "[-- Fino de subskribo-informoj --]\n"
 "\n"
 
-#: crypt-gpgme.c:2032
+#: crypt-gpgme.c:2028
 #, c-format
 msgid ""
 "[-- Error: decryption failed: %s --]\n"
 "\n"
 msgstr "[-- Eraro: malĉifrado fiaskis: %s --]\n"
 
-#: crypt-gpgme.c:2611
+#: crypt-gpgme.c:2607
 #, c-format
 msgid "error importing key: %s\n"
 msgstr "eraro dum importo de ŝlosilo: %s\n"
 
-#: crypt-gpgme.c:2890
+#: crypt-gpgme.c:2886
 #, c-format
 msgid "Error: decryption/verification failed: %s\n"
 msgstr "Eraro: malĉifrado/kontrolado fiaskis: %s\n"
 
-#: crypt-gpgme.c:2936
+#: crypt-gpgme.c:2932
 msgid "Error: copy data failed\n"
 msgstr "Eraro: datenkopiado fiaskis\n"
 
-#: crypt-gpgme.c:2957 pgp.c:608
+#: crypt-gpgme.c:2953 pgp.c:608
 msgid ""
 "[-- BEGIN PGP MESSAGE --]\n"
 "\n"
 msgstr "[-- KOMENCO DE PGP-MESAĜO --]\n"
 
-#: crypt-gpgme.c:2959 pgp.c:610
+#: crypt-gpgme.c:2955 pgp.c:610
 msgid "[-- BEGIN PGP PUBLIC KEY BLOCK --]\n"
 msgstr "[-- KOMENCO DE PUBLIKA PGP-ŜLOSILO --]\n"
 
-#: crypt-gpgme.c:2962 pgp.c:612
+#: crypt-gpgme.c:2958 pgp.c:612
 msgid ""
 "[-- BEGIN PGP SIGNED MESSAGE --]\n"
 "\n"
@@ -1855,19 +1855,19 @@ msgstr ""
 "[-- KOMENCO DE PGP-SUBSKRIBITA MESAĜO --]\n"
 "\n"
 
-#: crypt-gpgme.c:2991 pgp.c:667
+#: crypt-gpgme.c:2987 pgp.c:667
 msgid "[-- END PGP MESSAGE --]\n"
 msgstr "[-- FINO DE PGP-MESAĜO --]\n"
 
-#: crypt-gpgme.c:2993 pgp.c:680
+#: crypt-gpgme.c:2989 pgp.c:680
 msgid "[-- END PGP PUBLIC KEY BLOCK --]\n"
 msgstr "[-- FINO DE PUBLIKA PGP-ŜLOSILO --]\n"
 
-#: crypt-gpgme.c:2995 pgp.c:682
+#: crypt-gpgme.c:2991 pgp.c:682
 msgid "[-- END PGP SIGNED MESSAGE --]\n"
 msgstr "[-- FINO DE PGP-SUBSKRIBITA MESAĜO --]\n"
 
-#: crypt-gpgme.c:3019 pgp.c:716
+#: crypt-gpgme.c:3015 pgp.c:716
 msgid ""
 "[-- Error: could not find beginning of PGP message! --]\n"
 "\n"
@@ -1875,11 +1875,11 @@ msgstr ""
 "[-- Eraro: ne eblas trovi komencon de PGP-mesaĝo! --]\n"
 "\n"
 
-#: crypt-gpgme.c:3053 crypt-gpgme.c:3159 pgp.c:1160
+#: crypt-gpgme.c:3049 crypt-gpgme.c:3155 pgp.c:1160
 msgid "[-- Error: could not create temporary file! --]\n"
 msgstr "[-- Eraro: ne eblas krei dumtempan dosieron! --]\n"
 
-#: crypt-gpgme.c:3067
+#: crypt-gpgme.c:3063
 msgid ""
 "[-- The following data is PGP/MIME signed and encrypted --]\n"
 "\n"
@@ -1887,7 +1887,7 @@ msgstr ""
 "[-- La sekvaj datenoj estas PGP/MIME-subskribitaj kaj -ĉifritaj --]\n"
 "\n"
 
-#: crypt-gpgme.c:3068 pgp.c:1176
+#: crypt-gpgme.c:3064 pgp.c:1176
 msgid ""
 "[-- The following data is PGP/MIME encrypted --]\n"
 "\n"
@@ -1895,19 +1895,19 @@ msgstr ""
 "[-- La sekvaj datenoj estas PGP/MIME-ĉifritaj --]\n"
 "\n"
 
-#: crypt-gpgme.c:3113
+#: crypt-gpgme.c:3109
 msgid "[-- End of PGP/MIME signed and encrypted data --]\n"
 msgstr "[-- Fino de PGP/MIME-subskribitaj kaj -ĉifritaj datenoj --]\n"
 
-#: crypt-gpgme.c:3114 pgp.c:1219
+#: crypt-gpgme.c:3110 pgp.c:1219
 msgid "[-- End of PGP/MIME encrypted data --]\n"
 msgstr "[-- Fino de PGP/MIME-ĉifritaj datenoj --]\n"
 
-#: crypt-gpgme.c:3119 pgp.c:677 pgp.c:1224
+#: crypt-gpgme.c:3115 pgp.c:677 pgp.c:1224
 msgid "PGP message successfully decrypted."
 msgstr "PGP-mesaĝo estis sukcese malĉifrita."
 
-#: crypt-gpgme.c:3173
+#: crypt-gpgme.c:3169
 msgid ""
 "[-- The following data is S/MIME signed --]\n"
 "\n"
@@ -1915,7 +1915,7 @@ msgstr ""
 "[-- La sekvaj datenoj estas S/MIME-subskribitaj --]\n"
 "\n"
 
-#: crypt-gpgme.c:3174
+#: crypt-gpgme.c:3170
 msgid ""
 "[-- The following data is S/MIME encrypted --]\n"
 "\n"
@@ -1923,23 +1923,23 @@ msgstr ""
 "[-- La sekvaj datenoj estas S/MIME-ĉifritaj --]\n"
 "\n"
 
-#: crypt-gpgme.c:3227
+#: crypt-gpgme.c:3223
 msgid "[-- End of S/MIME signed data --]\n"
 msgstr "[-- Fino de S/MIME-subskribitaj datenoj --]\n"
 
-#: crypt-gpgme.c:3228
+#: crypt-gpgme.c:3224
 msgid "[-- End of S/MIME encrypted data --]\n"
 msgstr "[-- Fino de S/MIME-ĉifritaj datenoj --]\n"
 
-#: crypt-gpgme.c:3817
+#: crypt-gpgme.c:3843
 msgid "[Can't display this user ID (unknown encoding)]"
 msgstr "[Ne eblas montri ĉi tiun ID (nekonata kodado)]"
 
-#: crypt-gpgme.c:3819
+#: crypt-gpgme.c:3845
 msgid "[Can't display this user ID (invalid encoding)]"
 msgstr "[Ne eblas montri ĉi tiun ID (nevalida kodado)]"
 
-#: crypt-gpgme.c:3824
+#: crypt-gpgme.c:3850
 msgid "[Can't display this user ID (invalid DN)]"
 msgstr "[Ne eblas montri ĉi tiun ID (nevalida DN)]"
 
@@ -1947,144 +1947,144 @@ msgstr "[Ne eblas montri ĉi tiun ID (nevalida DN)]"
 #. * The following are the headers for the "verify key" output from the
 #. * GPGME key selection menu (bound to "c" in the key selection menu).
 #. * They will be automatically aligned.
-#: crypt-gpgme.c:3898
+#: crypt-gpgme.c:3924
 msgid "Name: "
 msgstr "Nomo: "
 
-#: crypt-gpgme.c:3900
+#: crypt-gpgme.c:3926
 msgid "Valid From: "
 msgstr "Valida de: "
 
-#: crypt-gpgme.c:3901
+#: crypt-gpgme.c:3927
 msgid "Valid To: "
 msgstr "Valida ĝis: "
 
-#: crypt-gpgme.c:3902
+#: crypt-gpgme.c:3928
 msgid "Key Type: "
 msgstr "Ŝlosilspeco: "
 
-#: crypt-gpgme.c:3903
+#: crypt-gpgme.c:3929
 msgid "Key Usage: "
 msgstr "Ŝlosiluzado: "
 
-#: crypt-gpgme.c:3905
+#: crypt-gpgme.c:3931
 msgid "Serial-No: "
 msgstr "Seri-numero: "
 
-#: crypt-gpgme.c:3906
+#: crypt-gpgme.c:3932
 msgid "Issued By: "
 msgstr "Eldonita de: "
 
-#: crypt-gpgme.c:3907
+#: crypt-gpgme.c:3933
 msgid "Subkey: "
 msgstr "Subŝlosilo: "
 
 #. L10N: comes after the Name or aka if the key is invalid
 #. L10N: describes a subkey
-#: crypt-gpgme.c:3958 crypt-gpgme.c:4113
+#: crypt-gpgme.c:3984 crypt-gpgme.c:4139
 msgid "[Invalid]"
 msgstr "[Nevalida]"
 
 #. L10N: This is printed after "Key Type: " and looks like this:
 #. *       PGP, 2048 bit RSA
-#: crypt-gpgme.c:4010 crypt-gpgme.c:4169
+#: crypt-gpgme.c:4036 crypt-gpgme.c:4195
 #, c-format
 msgid "%s, %lu bit %s\n"
 msgstr "%s, %lu-bita %s\n"
 
 #. L10N: value in Key Usage: field
-#: crypt-gpgme.c:4019 crypt-gpgme.c:4177
+#: crypt-gpgme.c:4045 crypt-gpgme.c:4203
 msgid "encryption"
 msgstr "ĉifrado"
 
-#: crypt-gpgme.c:4020 crypt-gpgme.c:4026 crypt-gpgme.c:4032 crypt-gpgme.c:4178
-#: crypt-gpgme.c:4183 crypt-gpgme.c:4188
+#: crypt-gpgme.c:4046 crypt-gpgme.c:4052 crypt-gpgme.c:4058 crypt-gpgme.c:4204
+#: crypt-gpgme.c:4209 crypt-gpgme.c:4214
 msgid ", "
 msgstr ", "
 
 #. L10N: value in Key Usage: field
-#: crypt-gpgme.c:4025 crypt-gpgme.c:4182
+#: crypt-gpgme.c:4051 crypt-gpgme.c:4208
 msgid "signing"
 msgstr "subskribo"
 
 #. L10N: value in Key Usage: field
-#: crypt-gpgme.c:4031 crypt-gpgme.c:4187
+#: crypt-gpgme.c:4057 crypt-gpgme.c:4213
 msgid "certification"
 msgstr "atestado"
 
 #. L10N: describes a subkey
-#: crypt-gpgme.c:4107
+#: crypt-gpgme.c:4133
 msgid "[Revoked]"
 msgstr "[Revokite]"
 
 #. L10N: describes a subkey
-#: crypt-gpgme.c:4119
+#: crypt-gpgme.c:4145
 msgid "[Expired]"
 msgstr "[Eksvalidiĝinte]"
 
 #. L10N: describes a subkey
-#: crypt-gpgme.c:4125
+#: crypt-gpgme.c:4151
 msgid "[Disabled]"
 msgstr "[Malŝaltita]"
 
-#: crypt-gpgme.c:4217
+#: crypt-gpgme.c:4243
 msgid "Collecting data..."
 msgstr "Kolektas datenojn..."
 
-#: crypt-gpgme.c:4235
+#: crypt-gpgme.c:4261
 #, c-format
 msgid "Error finding issuer key: %s\n"
 msgstr "Eraro dum trovado de eldoninto-ŝlosilo: %s\n"
 
-#: crypt-gpgme.c:4245
+#: crypt-gpgme.c:4271
 msgid "Error: certification chain too long - stopping here\n"
 msgstr "Eraro: atestado-ĉeno tro longas -- haltas ĉi tie\n"
 
-#: crypt-gpgme.c:4256 pgpkey.c:590
+#: crypt-gpgme.c:4282 pgpkey.c:611
 #, c-format
 msgid "Key ID: 0x%s"
 msgstr "Key ID: 0x%s"
 
-#: crypt-gpgme.c:4374 crypt-gpgme.c:4427
+#: crypt-gpgme.c:4400 crypt-gpgme.c:4453
 #, c-format
 msgid "gpgme_op_keylist_start failed: %s"
 msgstr "gpgme_op_keylist_start() malsukcesis: %s"
 
-#: crypt-gpgme.c:4414 crypt-gpgme.c:4458 crypt-gpgme.c:5168
+#: crypt-gpgme.c:4440 crypt-gpgme.c:4491 crypt-gpgme.c:5204
 #, c-format
 msgid "gpgme_op_keylist_next failed: %s"
 msgstr "gpgme_op_keylist_next() malsukcesis: %s"
 
-#: crypt-gpgme.c:4529
+#: crypt-gpgme.c:4562
 msgid "All matching keys are marked expired/revoked."
 msgstr "Ĉiuj kongruaj ŝlosiloj estas eksvalidiĝintaj/revokitaj."
 
-#: crypt-gpgme.c:4558 mutt_ssl.c:1306 mutt_ssl_gnutls.c:1068 pgpkey.c:519
+#: crypt-gpgme.c:4594 mutt_ssl.c:1354 mutt_ssl_gnutls.c:1068 pgpkey.c:540
 #: smime.c:458
 msgid "Exit  "
 msgstr "Eliri  "
 
-#: crypt-gpgme.c:4560 pgpkey.c:521 smime.c:460
+#: crypt-gpgme.c:4596 pgpkey.c:542 smime.c:460
 msgid "Select  "
 msgstr "Elekti  "
 
-#: crypt-gpgme.c:4563 pgpkey.c:524
+#: crypt-gpgme.c:4599 pgpkey.c:545
 msgid "Check key  "
 msgstr "Kontroli ŝlosilon  "
 
-#: crypt-gpgme.c:4580
+#: crypt-gpgme.c:4616
 msgid "PGP and S/MIME keys matching"
 msgstr "PGP- kaj S/MIME-ŝlosiloj kongruaj"
 
-#: crypt-gpgme.c:4582
+#: crypt-gpgme.c:4618
 msgid "PGP keys matching"
 msgstr "PGP-ŝlosiloj kongruaj"
 
-#: crypt-gpgme.c:4584
+#: crypt-gpgme.c:4620
 msgid "S/MIME keys matching"
 msgstr "S/MIME-ŝlosiloj kongruaj"
 
-#: crypt-gpgme.c:4586
+#: crypt-gpgme.c:4622
 msgid "keys matching"
 msgstr "ŝlosiloj kongruaj"
 
@@ -2092,54 +2092,54 @@ msgstr "ŝlosiloj kongruaj"
 #. %1$s is one of the previous four entries.
 #. %2$s is an address.
 #. e.g. "S/MIME keys matching <me@mutt.org>."
-#: crypt-gpgme.c:4593
+#: crypt-gpgme.c:4629
 #, c-format
 msgid "%s <%s>."
 msgstr "%s <%s>."
 
 #. L10N:
 #. e.g. 'S/MIME keys matching "Michael Elkins".'
-#: crypt-gpgme.c:4597
+#: crypt-gpgme.c:4633
 #, c-format
 msgid "%s \"%s\"."
 msgstr "%s \"%s\"."
 
-#: crypt-gpgme.c:4624 pgpkey.c:611
+#: crypt-gpgme.c:4660 pgpkey.c:632
 msgid "This key can't be used: expired/disabled/revoked."
 msgstr "Ĉi tiu ŝlosilo ne estas uzebla: eksvalidiĝinta/malŝaltita/revokita."
 
-#: crypt-gpgme.c:4638 pgpkey.c:623 smime.c:491
+#: crypt-gpgme.c:4674 pgpkey.c:644 smime.c:491
 msgid "ID is expired/disabled/revoked."
 msgstr "ID estas eksvalidiĝinta/malŝaltita/revokita."
 
-#: crypt-gpgme.c:4646 pgpkey.c:627 smime.c:494
+#: crypt-gpgme.c:4682 pgpkey.c:648 smime.c:494
 msgid "ID has undefined validity."
 msgstr "ID havas nedifinitan validecon."
 
-#: crypt-gpgme.c:4649 pgpkey.c:630
+#: crypt-gpgme.c:4685 pgpkey.c:651
 msgid "ID is not valid."
 msgstr "ID ne estas valida."
 
-#: crypt-gpgme.c:4652 pgpkey.c:633
+#: crypt-gpgme.c:4688 pgpkey.c:654
 msgid "ID is only marginally valid."
 msgstr "ID estas nur iomete valida."
 
-#: crypt-gpgme.c:4661 pgpkey.c:637 smime.c:501
+#: crypt-gpgme.c:4697 pgpkey.c:658 smime.c:501
 #, c-format
 msgid "%s Do you really want to use the key?"
 msgstr "%s Ĉu vi vere volas uzi la ŝlosilon?"
 
-#: crypt-gpgme.c:4728 crypt-gpgme.c:4844 pgpkey.c:844 pgpkey.c:971
+#: crypt-gpgme.c:4764 crypt-gpgme.c:4880 pgpkey.c:865 pgpkey.c:992
 #, c-format
 msgid "Looking for keys matching \"%s\"..."
 msgstr "Serĉas ŝlosilojn kiuj kongruas kun \"%s\"..."
 
-#: crypt-gpgme.c:5001 pgp.c:1422
+#: crypt-gpgme.c:5037 pgp.c:1422
 #, c-format
 msgid "Use keyID = \"%s\" for %s?"
 msgstr "Ĉu uzi keyID = \"%s\" por %s?"
 
-#: crypt-gpgme.c:5054 pgp.c:1471 smime.c:826 smime.c:904
+#: crypt-gpgme.c:5090 pgp.c:1471 smime.c:826 smime.c:904
 #, c-format
 msgid "Enter keyID for %s: "
 msgstr "Donu keyID por %s: "
@@ -2148,15 +2148,15 @@ msgstr "Donu keyID por %s: "
 #. mutt_gpgme_select_secret_key() tries to list all secret keys to choose
 #. from.  This error is displayed if no results were found.
 #.
-#: crypt-gpgme.c:5177
+#: crypt-gpgme.c:5213
 msgid "No secret keys found"
 msgstr "Neniu sekreta ŝlosilo trovita"
 
-#: crypt-gpgme.c:5211 pgpkey.c:734
+#: crypt-gpgme.c:5247 pgpkey.c:755
 msgid "Please enter the key ID: "
 msgstr "Bonvolu doni la ŝlosilidentigilon: "
 
-#: crypt-gpgme.c:5224
+#: crypt-gpgme.c:5260
 #, c-format
 msgid "Error exporting key: %s\n"
 msgstr "Eraro dum eksportado de ŝlosilo: %s\n"
@@ -2165,20 +2165,20 @@ msgstr "Eraro dum eksportado de ŝlosilo: %s\n"
 #. MIME description for exported (attached) keys.
 #. You can translate this entry to a non-ASCII string (it will be encoded),
 #. but it may be safer to keep it untranslated.
-#: crypt-gpgme.c:5244
+#: crypt-gpgme.c:5280
 #, c-format
 msgid "PGP Key 0x%s."
 msgstr "PGP-ŝlosilo 0x%s."
 
-#: crypt-gpgme.c:5286
+#: crypt-gpgme.c:5322
 msgid "GPGME: OpenPGP protocol not available"
 msgstr "GPGME: OpenPGP-protokolo ne disponeblas"
 
-#: crypt-gpgme.c:5294
+#: crypt-gpgme.c:5330
 msgid "GPGME: CMS protocol not available"
 msgstr "GPGME: CMS-protokolo ne disponeblas"
 
-#: crypt-gpgme.c:5334
+#: crypt-gpgme.c:5370
 msgid "S/MIME (s)ign, sign (a)s, (p)gp, (c)lear, or (o)ppenc mode off? "
 msgstr ""
 "S/MIME (s)ubskribi, subskribi (k)iel, (p)gp, (f)orgesi, aŭ ne (o)ppenc-"
@@ -2188,21 +2188,21 @@ msgstr ""
 #. 'clear'.  Please use a corresponding letter in your language.
 #. Alternatively, you may duplicate the letter 'c' is translated to.
 #. This comment also applies to the five following letter sequences.
-#: crypt-gpgme.c:5339
+#: crypt-gpgme.c:5375
 msgid "sapfco"
 msgstr "skpffo"
 
-#: crypt-gpgme.c:5344
+#: crypt-gpgme.c:5380
 msgid "PGP (s)ign, sign (a)s, s/(m)ime, (c)lear, or (o)ppenc mode off? "
 msgstr ""
 "PGP (s)ubskribi, subskribi (k)iel, s/(m)ime, (f)orgesi, aŭ ne (o)ppenc-"
 "moduso? "
 
-#: crypt-gpgme.c:5345
+#: crypt-gpgme.c:5381
 msgid "samfco"
 msgstr "skmffo"
 
-#: crypt-gpgme.c:5357
+#: crypt-gpgme.c:5393
 msgid ""
 "S/MIME (e)ncrypt, (s)ign, sign (a)s, (b)oth, (p)gp, (c)lear, or (o)ppenc "
 "mode? "
@@ -2210,11 +2210,11 @@ msgstr ""
 "S/MIME ĉ(i)fri, (s)ubskribi, (k)iel, (a)mbaŭ, (p)gp, (f)or, aŭ (o)ppenc-"
 "moduso? "
 
-#: crypt-gpgme.c:5358
+#: crypt-gpgme.c:5394
 msgid "esabpfco"
 msgstr "iskapffo"
 
-#: crypt-gpgme.c:5363
+#: crypt-gpgme.c:5399
 msgid ""
 "PGP (e)ncrypt, (s)ign, sign (a)s, (b)oth, s/(m)ime, (c)lear, or (o)ppenc "
 "mode? "
@@ -2222,35 +2222,35 @@ msgstr ""
 "PGP ĉ(i)fri, (s)ubskribi, (k)iel, (a)mbaŭ, s/(m)ime, (f)or, aŭ (o)ppenc-"
 "moduso? "
 
-#: crypt-gpgme.c:5364
+#: crypt-gpgme.c:5400
 msgid "esabmfco"
 msgstr "iskamffo"
 
-#: crypt-gpgme.c:5375
+#: crypt-gpgme.c:5411
 msgid "S/MIME (e)ncrypt, (s)ign, sign (a)s, (b)oth, (p)gp or (c)lear? "
 msgstr ""
 "S/MIME ĉ(i)fri, (s)ubskribi, subskribi (k)iel, (a)mbaŭ, \"(p)gp\", aŭ "
 "(f)orgesi? "
 
-#: crypt-gpgme.c:5376
+#: crypt-gpgme.c:5412
 msgid "esabpfc"
 msgstr "iskapff"
 
-#: crypt-gpgme.c:5381
+#: crypt-gpgme.c:5417
 msgid "PGP (e)ncrypt, (s)ign, sign (a)s, (b)oth, s/(m)ime or (c)lear? "
 msgstr ""
 "PGP ĉ(i)fri, (s)ubskribi, subskribi (k)iel, (a)mbaŭ, \"s/(m)ime\", aŭ "
 "(f)orgesi? "
 
-#: crypt-gpgme.c:5382
+#: crypt-gpgme.c:5418
 msgid "esabmfc"
 msgstr "iskamff"
 
-#: crypt-gpgme.c:5540
+#: crypt-gpgme.c:5576
 msgid "Failed to verify sender"
 msgstr "Malsukcesis kontroli sendinton"
 
-#: crypt-gpgme.c:5543
+#: crypt-gpgme.c:5579
 msgid "Failed to figure out sender"
 msgstr "Malsukcesis eltrovi sendinton"
 
@@ -2339,7 +2339,7 @@ msgstr ""
 msgid "%1$s %2$s (%3$d%%)"
 msgstr ""
 
-#: curs_lib.c:1039 mutt_socket.c:705 mutt_ssl.c:605
+#: curs_lib.c:1039 mutt_socket.c:707 mutt_ssl.c:622
 msgid "unknown error"
 msgstr "nekonata eraro"
 
@@ -2454,7 +2454,7 @@ msgid "Invalid message number."
 msgstr "Nevalida mesaĝnumero."
 
 #. L10N: CHECK_ACL
-#: curs_main.c:1008 curs_main.c:2268 pager.c:2814
+#: curs_main.c:1008 curs_main.c:2268 pager.c:2816
 msgid "Cannot delete message(s)"
 msgstr "Ne eblas forviŝi mesaĝo(j)n"
 
@@ -2480,7 +2480,7 @@ msgstr "Limigi al mesaĝoj laŭ la ŝablono: "
 msgid "To view all messages, limit to \"all\"."
 msgstr "Por vidi ĉiujn mesaĝojn, limigu al \"all\"."
 
-#: curs_main.c:1087 pager.c:2268
+#: curs_main.c:1087 pager.c:2270
 msgid "Quit Mutt?"
 msgstr "Ĉu eliri el Mutt?"
 
@@ -2489,7 +2489,7 @@ msgid "Tag messages matching: "
 msgstr "Marki mesaĝojn laŭ la ŝablono: "
 
 #. L10N: CHECK_ACL
-#: curs_main.c:1201 curs_main.c:2624 pager.c:3067
+#: curs_main.c:1201 curs_main.c:2624 pager.c:3069
 msgid "Cannot undelete message(s)"
 msgstr "Ne eblas malforviŝi mesaĝo(j)n"
 
@@ -2572,11 +2572,11 @@ msgstr "Malestas malforviŝitaj mesaĝoj."
 msgid "You are on the first message."
 msgstr "Vi estas ĉe la unua mesaĝo."
 
-#: curs_main.c:1797 menu.c:922 pager.c:2387 pattern.c:2102
+#: curs_main.c:1797 menu.c:922 pager.c:2389 pattern.c:2102
 msgid "Search wrapped to top."
 msgstr "Serĉo rekomencis ĉe la komenco."
 
-#: curs_main.c:1806 pager.c:2409 pattern.c:2113
+#: curs_main.c:1806 pager.c:2411 pattern.c:2113
 msgid "Search wrapped to bottom."
 msgstr "Serĉo rekomencis ĉe la fino."
 
@@ -2602,7 +2602,7 @@ msgid "Cannot flag message"
 msgstr "Ne eblas flagi mesaĝon"
 
 #. L10N: CHECK_ACL
-#: curs_main.c:1915 pager.c:3030
+#: curs_main.c:1915 pager.c:3032
 msgid "Cannot toggle new"
 msgstr "Ne eblas (mal)ŝalti \"nova\""
 
@@ -2619,7 +2619,7 @@ msgid "Thread contains unread messages."
 msgstr "Fadeno enhavas nelegitajn mesaĝojn."
 
 #. L10N: CHECK_ACL
-#: curs_main.c:2224 pager.c:2781
+#: curs_main.c:2224 pager.c:2783
 msgid "Cannot delete message"
 msgstr "Ne eblas forviŝi mesaĝon"
 
@@ -2630,7 +2630,7 @@ msgstr "Ne eblas redakti mesaĝon"
 
 #. L10N: This is displayed when the x-label on one or more
 #. * messages is edited.
-#: curs_main.c:2342 pager.c:3118
+#: curs_main.c:2342 pager.c:3120
 #, c-format
 msgid "%d labels changed."
 msgstr "%d etikedoj ŝanĝiĝis."
@@ -2638,7 +2638,7 @@ msgstr "%d etikedoj ŝanĝiĝis."
 #. L10N: This is displayed when editing an x-label, but no messages
 #. * were updated.  Possibly due to canceling at the prompt or if the new
 #. * label is the same as the old label.
-#: curs_main.c:2349 pager.c:3122
+#: curs_main.c:2349 pager.c:3124
 msgid "No labels changed."
 msgstr "Neniu etikedo ŝanĝiĝis."
 
@@ -2675,7 +2675,7 @@ msgid "No message ID to macro."
 msgstr "Mesaĝa ID mankas en indekso."
 
 #. L10N: CHECK_ACL
-#: curs_main.c:2594 pager.c:3050
+#: curs_main.c:2594 pager.c:3052
 msgid "Cannot undelete message"
 msgstr "Ne eblas malforviŝi mesaĝon"
 
@@ -2727,7 +2727,7 @@ msgstr ""
 msgid ""
 "~q              write file and quit editor\n"
 "~r file         read a file into the editor\n"
-"~t users        add users to the To: field\n"
+"~t users        add addresses to the To: field\n"
 "~u              recall the previous line\n"
 "~v              edit message with the $visual editor\n"
 "~w file         write message to file\n"
@@ -2939,7 +2939,7 @@ msgstr "(uzu '%s' por vidigi ĉi tiun parton)"
 msgid "(need 'view-attachments' bound to key!)"
 msgstr "(bezonas klavodifinon por 'view-attachments'!)"
 
-#: headers.c:211
+#: headers.c:216
 #, c-format
 msgid "%s: unable to attach file"
 msgstr "%s: ne eblas aldoni dosieron"
@@ -3021,7 +3021,7 @@ msgstr "unhook: nekonata speco de hook: %s"
 msgid "unhook: Can't delete a %s from within a %s."
 msgstr "unhook: Ne eblas forviŝi %s de en %s."
 
-#: imap/auth.c:115 pop_auth.c:652 smtp.c:642
+#: imap/auth.c:115 pop_auth.c:652 smtp.c:644
 msgid "No authenticators available"
 msgstr "Nenia rajtiĝilo disponeblas"
 
@@ -3065,7 +3065,7 @@ msgstr "Saluto malsukcesis."
 #. %s is the authentication type, such as XOAUTH2 or OAUTHBEARER
 #.
 #: imap/auth_oauth.c:39 imap/auth_sasl.c:108 imap/auth_sasl_gnu.c:54
-#: pop_auth.c:234 pop_auth.c:452 smtp.c:680 smtp.c:775 smtp.c:881
+#: pop_auth.c:234 pop_auth.c:452 smtp.c:682 smtp.c:777 smtp.c:883
 #, c-format
 msgid "Authenticating (%s)..."
 msgstr "Rajtiĝas (%s)..."
@@ -3082,7 +3082,7 @@ msgstr "%s-rajtiĝo malsukcesis."
 msgid "SASL authentication failed."
 msgstr "SASL-rajtiĝo malsukcesis."
 
-#: imap/browse.c:60 imap/imap.c:804
+#: imap/browse.c:60 imap/imap.c:800
 #, c-format
 msgid "%s is an invalid IMAP path"
 msgstr "%s ne estas valida IMAP-vojo"
@@ -3150,24 +3150,24 @@ msgstr "Poŝtfako %s@%s fermita"
 msgid "CREATE failed: %s"
 msgstr "CREATE malsukcesis: %s"
 
-#: imap/imap.c:199
+#: imap/imap.c:198
 #, c-format
 msgid "Closing connection to %s..."
 msgstr "Fermas la konekton al %s..."
 
-#: imap/imap.c:348
+#: imap/imap.c:347
 msgid "This IMAP server is ancient. Mutt does not work with it."
 msgstr "Ĉi tiu IMAP-servilo estas antikva.  Mutt ne funkcias kun ĝi."
 
-#: imap/imap.c:498 pop_lib.c:296 smtp.c:524
+#: imap/imap.c:497 pop_lib.c:296 smtp.c:526
 msgid "Secure connection with TLS?"
 msgstr "Ĉu sekura konekto per TLS?"
 
-#: imap/imap.c:508 pop_lib.c:316 smtp.c:536
+#: imap/imap.c:507 pop_lib.c:316 smtp.c:538
 msgid "Could not negotiate TLS connection"
 msgstr "Ne eblis negoci TLS-konekton"
 
-#: imap/imap.c:524 imap/imap.c:542 pop_lib.c:337
+#: imap/imap.c:523 imap/imap.c:541 pop_lib.c:337
 msgid "Encrypted connection unavailable"
 msgstr "Ĉifrata konekto ne disponeblas"
 
@@ -3175,7 +3175,7 @@ msgstr "Ĉifrata konekto ne disponeblas"
 #. Message displayed when IMAP connection is lost and Mutt
 #. tries to reconnect.
 #.
-#: imap/imap.c:592 imap/imap.c:622
+#: imap/imap.c:591 imap/imap.c:621
 msgid "Trying to reconnect..."
 msgstr "Klopodas rekonekti..."
 
@@ -3184,7 +3184,7 @@ msgstr "Klopodas rekonekti..."
 #. tries to reconnect but fails.  Mutt will try imap_reconnect_tries times
 #. and sleep imap_reconnect_sleep seconds between each retry.
 #.
-#: imap/imap.c:611
+#: imap/imap.c:610
 #, fuzzy, c-format
 #| msgid "Reconnect failed.  Mailbox closed."
 msgid "Reconnect failed. Sleeping %d seconds."
@@ -3194,91 +3194,91 @@ msgstr "Rekonekto malsukcesis. Poŝtfako fermita."
 #. Message when Mutt tries to reconnect to an IMAP mailbox but is
 #. unable to.
 #.
-#: imap/imap.c:719
+#: imap/imap.c:715
 msgid "Reconnect failed.  Mailbox closed."
 msgstr "Rekonekto malsukcesis. Poŝtfako fermita."
 
 #. L10N:
 #. Message when Mutt reconnects to an IMAP mailbox after a fatal error.
 #.
-#: imap/imap.c:730
+#: imap/imap.c:726
 msgid "Reconnect succeeded."
 msgstr "Rekonekto sukcesis."
 
-#: imap/imap.c:837
+#: imap/imap.c:833
 #, c-format
 msgid "Selecting %s..."
 msgstr "Elektas %s..."
 
-#: imap/imap.c:1019
+#: imap/imap.c:1014
 msgid "Error opening mailbox"
 msgstr "Eraro dum malfermado de poŝtfako"
 
-#: imap/imap.c:1076 imap/imap.c:2618 imap/message.c:1583 muttlib.c:2056
+#: imap/imap.c:1071 imap/imap.c:2583 imap/message.c:1581 muttlib.c:2069
 #, c-format
 msgid "Create %s?"
 msgstr "Ĉu krei %s?"
 
-#: imap/imap.c:1507
+#: imap/imap.c:1502
 msgid "Expunge failed"
 msgstr "Forviŝo malsukcesis"
 
-#: imap/imap.c:1520
+#: imap/imap.c:1515
 #, c-format
 msgid "Marking %d messages deleted..."
 msgstr "Markas %d mesaĝojn kiel forviŝitajn..."
 
-#: imap/imap.c:1577
+#: imap/imap.c:1547
 #, c-format
 msgid "Saving changed messages... [%d/%d]"
 msgstr "Skribas ŝanĝitajn mesaĝojn... [%d/%d]"
 
-#: imap/imap.c:1658
+#: imap/imap.c:1623
 msgid "Error saving flags. Close anyway?"
 msgstr "Eraro dum skribado de flagoj.  Ĉu tamen fermi?"
 
-#: imap/imap.c:1666
+#: imap/imap.c:1631
 msgid "Error saving flags"
 msgstr "Eraro dum skribado de flagoj"
 
-#: imap/imap.c:1690
+#: imap/imap.c:1655
 msgid "Expunging messages from server..."
 msgstr "Forviŝas mesaĝojn de la servilo..."
 
-#: imap/imap.c:1696
+#: imap/imap.c:1661
 msgid "imap_sync_mailbox: EXPUNGE failed"
 msgstr "imap_sync_mailbox: EXPUNGE malsukcesis"
 
-#: imap/imap.c:2239
+#: imap/imap.c:2203
 #, c-format
 msgid "Header search without header name: %s"
 msgstr "Ĉaposerĉo sen ĉaponomo: %s"
 
-#: imap/imap.c:2314
+#: imap/imap.c:2279
 msgid "Bad mailbox name"
 msgstr "Malbona nomo por poŝtfako"
 
-#: imap/imap.c:2333
+#: imap/imap.c:2298
 #, c-format
 msgid "Subscribing to %s..."
 msgstr "Abonas %s..."
 
-#: imap/imap.c:2335
+#: imap/imap.c:2300
 #, c-format
 msgid "Unsubscribing from %s..."
 msgstr "Malabonas %s..."
 
-#: imap/imap.c:2345
+#: imap/imap.c:2310
 #, c-format
 msgid "Subscribed to %s"
 msgstr "Abonas %s"
 
-#: imap/imap.c:2347
+#: imap/imap.c:2312
 #, c-format
 msgid "Unsubscribed from %s"
 msgstr "Malabonis %s"
 
-#: imap/imap.c:2603 imap/message.c:1547
+#: imap/imap.c:2568 imap/message.c:1545
 #, c-format
 msgid "Copying %d messages to %s..."
 msgstr "Kopias %d mesaĝojn al %s..."
@@ -3310,41 +3310,41 @@ msgstr "Prenas flago-aktualigojn..."
 #. a quick sanity check.  If that fails, Mutt reopens the mailbox
 #. using a normal download.
 #.
-#: imap/message.c:822
+#: imap/message.c:820
 msgid "QRESYNC failed.  Reopening mailbox."
 msgstr "QRESYNC malsukcesis. Remalfermas poŝtfakon."
 
-#: imap/message.c:877
+#: imap/message.c:875
 msgid "Unable to fetch headers from this IMAP server version."
 msgstr "Ne eblas preni ĉapojn de ĉi tiu versio de IMAP-servilo."
 
-#: imap/message.c:890
+#: imap/message.c:888
 #, c-format
 msgid "Could not create temporary file %s"
 msgstr "Ne eblis krei dumtempan dosieron %s"
 
-#: imap/message.c:898 pop.c:310
+#: imap/message.c:896 pop.c:310
 msgid "Fetching message headers..."
 msgstr "Prenas mesaĝoĉapojn..."
 
-#: imap/message.c:1114 imap/message.c:1193 pop.c:623
+#: imap/message.c:1112 imap/message.c:1191 pop.c:631
 msgid "Fetching message..."
 msgstr "Prenas mesaĝon..."
 
-#: imap/message.c:1178 pop.c:618
+#: imap/message.c:1176 pop.c:626
 msgid "The message index is incorrect. Try reopening the mailbox."
 msgstr "La mesaĝindekso estas malĝusta.  Provu remalfermi la poŝtfakon."
 
-#: imap/message.c:1362
+#: imap/message.c:1360
 msgid "Uploading message..."
 msgstr "Alŝutas mesaĝon..."
 
-#: imap/message.c:1551
+#: imap/message.c:1549
 #, c-format
 msgid "Copying message %d to %s..."
 msgstr "Kopias mesaĝon %d al %s..."
 
-#: imap/util.c:502
+#: imap/util.c:523
 msgid "Continue?"
 msgstr "Ĉu daŭrigi?"
 
@@ -3562,7 +3562,7 @@ msgstr "nesufiĉe da argumentoj"
 #. %d is the date and time of the message
 #. %n is the author's real name (or address if missing)
 #.
-#: init.h:409
+#: init.h:410
 #, c-format
 msgid "On %d, %n wrote:"
 msgstr "Je %d, %n skribis:"
@@ -3570,14 +3570,14 @@ msgstr "Je %d, %n skribis:"
 #. L10N:
 #. $compose_format default value
 #.
-#: init.h:688
+#: init.h:689
 msgid "-- Mutt: Compose  [Approx. msg size: %l   Atts: %a]%>-"
 msgstr "-- Mutt: Verki  [Proks. mes-grando: %l   Partoj: %a]%>-"
 
 #. L10N:
 #. $forward_attribution_intro default value
 #.
-#: init.h:1330
+#: init.h:1331
 #, c-format
 msgid "----- Forwarded message from %f -----"
 msgstr "----- Plusendita mesaĝo de %f -----"
@@ -3585,7 +3585,7 @@ msgstr "----- Plusendita mesaĝo de %f -----"
 #. L10N:
 #. $forward_attribution_trailer default value
 #.
-#: init.h:1341
+#: init.h:1342
 msgid "----- End forwarded message -----"
 msgstr "----- Fino de plusendita mesaĝo -----"
 
@@ -3611,7 +3611,7 @@ msgstr "----- Fino de plusendita mesaĝo -----"
 #. can interfere with testing, so be sure to test with $header_cache
 #. unset.
 #.
-#: init.h:3305
+#: init.h:3327
 msgid "^(re)(\\[[0-9]+\\])*:[ \t]*"
 msgstr ""
 
@@ -3620,7 +3620,7 @@ msgstr ""
 #. See the documentation for this option for more information about all the
 #. expandos used.
 #.
-#: init.h:4526
+#: init.h:4548
 msgid ""
 "-%r-Mutt: %f [Msgs:%?M?%M/?%m%?n? New:%n?%?o? Old:%o?%?d? Del:%d?%?F? Flag:"
 "%F?%?t? Tag:%t?%?p? Post:%p?%?b? Inc:%b?%?B? Back:%B?%?l? %l?]---(%s/%?T?%T/?"
@@ -3653,7 +3653,7 @@ msgstr ""
 #. it will follow up with "AIL", printing "MAIL".  Otherwise it will
 #. follow up with "ail", printing "Mail".
 #.
-#: init.h:4765
+#: init.h:4787
 msgid "M%?n?AIL&ail?"
 msgstr ""
 
@@ -3663,7 +3663,7 @@ msgstr ""
 #. See the L10N comments about $ts_icon_format for more information about the
 #. expandos and the "if" "then" "else" format used.
 #.
-#: init.h:4785
+#: init.h:4807
 msgid "Mutt with %?m?%m messages&no messages?%?n? [%n NEW]?"
 msgstr "Mutt kun %?m?%m mesaĝoj&neniu mesaĝo?%?n? [%n NOVA]?"
 
@@ -3948,24 +3948,24 @@ msgstr ""
 msgid "Error initializing terminal."
 msgstr "Eraro dum startigo de la terminalo."
 
-#: main.c:774
+#: main.c:771
 #, c-format
 msgid "Debugging at level %d.\n"
 msgstr "Sencimigo ĉe la nivelo %d.\n"
 
-#: main.c:776
+#: main.c:773
 msgid "DEBUG was not defined during compilation.  Ignored.\n"
 msgstr "DEBUG ne estis difinita por la tradukado.  Ignoriĝas.\n"
 
-#: main.c:1023
+#: main.c:1020
 msgid "Failed to parse mailto: link\n"
 msgstr "Malsukcesis analizi \"mailto\"-ligon\n"
 
-#: main.c:1038 main.c:1326
+#: main.c:1035 main.c:1325
 msgid "No recipients specified.\n"
 msgstr "Nenia ricevonto specifita.\n"
 
-#: main.c:1068
+#: main.c:1065
 msgid "Cannot use -E flag with stdin\n"
 msgstr "Ne eblas uzi opcio '-E' kun ĉefenigujo\n"
 
@@ -3973,78 +3973,78 @@ msgstr "Ne eblas uzi opcio '-E' kun ĉefenigujo\n"
 #. Error when using -H command line argument, but reading the draft
 #. file fails for some reason.
 #.
-#: main.c:1175
+#: main.c:1174
 msgid "Cannot parse draft file\n"
 msgstr "Ne povas analizi malnetodosieron\n"
 
-#: main.c:1246
+#: main.c:1245
 #, c-format
 msgid "%s: unable to attach file.\n"
 msgstr "%s: ne eblas aldoni dosieron.\n"
 
-#: main.c:1343
+#: main.c:1342
 msgid "No mailbox with new mail."
 msgstr "Mankas poŝtfako kun nova poŝto."
 
-#: main.c:1357
+#: main.c:1356
 msgid "No incoming mailboxes defined."
 msgstr "Neniu enir-poŝtfako estas difinita."
 
-#: main.c:1385
+#: main.c:1384
 msgid "Mailbox is empty."
 msgstr "Poŝtfako estas malplena."
 
-#: mbox.c:130 mbox.c:294 mh.c:1298 mx.c:656
+#: mbox.c:130 mbox.c:297 mh.c:1268 mx.c:656
 #, c-format
 msgid "Reading %s..."
 msgstr "Legiĝas %s..."
 
-#: mbox.c:168 mbox.c:226 mbox.c:443
+#: mbox.c:171 mbox.c:229 mbox.c:446
 msgid "Mailbox is corrupt!"
 msgstr "Poŝtfako estas fuŝita!"
 
-#: mbox.c:525
+#: mbox.c:528
 #, c-format
 msgid "Couldn't lock %s\n"
 msgstr "Ne eblis ŝlosi %s\n"
 
-#: mbox.c:571 mbox.c:586
+#: mbox.c:574 mbox.c:589
 msgid "Can't write message"
 msgstr "Ne eblas skribi mesaĝon"
 
-#: mbox.c:827
+#: mbox.c:830
 msgid "Mailbox was corrupted!"
 msgstr "Poŝtfako fuŝiĝis!"
 
-#: mbox.c:910 mbox.c:1166
+#: mbox.c:913 mbox.c:1169
 msgid "Fatal error!  Could not reopen mailbox!"
 msgstr "Fatala eraro!  Ne eblis remalfermi poŝtfakon!"
 
-#: mbox.c:962
+#: mbox.c:965
 msgid "sync: mbox modified, but no modified messages! (report this bug)"
 msgstr ""
 "sync: mbox modifita, sed mankas modifitaj mesaĝoj! (Raportu ĉi tiun cimon.)"
 
 #. L10N: Displayed before/as a mailbox is being synced
-#: mbox.c:985 mh.c:2007 mx.c:762
+#: mbox.c:988 mh.c:1971 mx.c:762
 #, c-format
 msgid "Writing %s..."
 msgstr "Skribiĝas %s..."
 
-#: mbox.c:1116
+#: mbox.c:1119
 msgid "Committing changes..."
 msgstr "Skribiĝas ŝanĝoj..."
 
-#: mbox.c:1150
+#: mbox.c:1153
 #, c-format
 msgid "Write failed!  Saved partial mailbox to %s"
 msgstr "Skribo malsukcesis!  Skribis partan poŝtfakon al %s"
 
-#: mbox.c:1225
+#: mbox.c:1228
 msgid "Could not reopen mailbox!"
 msgstr "Ne eblis remalfermi poŝtfakon!"
 
-#: mbox.c:1254
+#: mbox.c:1257
 msgid "Reopening mailbox..."
 msgstr "Remalfermas poŝtfakon..."
 
@@ -4077,15 +4077,15 @@ msgstr "Ĉi tiu estas la unua paĝo."
 msgid "You are on the last page."
 msgstr "Ĉi tiu estas la lasta paĝo."
 
-#: menu.c:896 pager.c:2432 pattern.c:2034
+#: menu.c:896 pager.c:2434 pattern.c:2034
 msgid "Search for: "
 msgstr "Serĉi pri: "
 
-#: menu.c:896 pager.c:2432 pattern.c:2034
+#: menu.c:896 pager.c:2434 pattern.c:2034
 msgid "Reverse search for: "
 msgstr "Inversa serĉo pri: "
 
-#: menu.c:940 pager.c:2384 pager.c:2406 pager.c:2527 pattern.c:2156
+#: menu.c:940 pager.c:2386 pager.c:2408 pager.c:2529 pattern.c:2156
 msgid "Not found."
 msgstr "Ne trovita."
 
@@ -4105,16 +4105,16 @@ msgstr "Saltado ne funkcias ĉe dialogoj."
 msgid "Tagging is not supported."
 msgstr "Markado ne funkcias."
 
-#: mh.c:1278
+#: mh.c:1248
 #, c-format
 msgid "Scanning %s..."
 msgstr "Traserĉas %s..."
 
-#: mh.c:1622 mh.c:1719
+#: mh.c:1592 mh.c:1689
 msgid "Could not flush message to disk"
 msgstr "Ne eblis elbufrigi mesaĝon al disko"
 
-#: mh.c:1673
+#: mh.c:1643
 msgid "_maildir_commit_message(): unable to set time on file"
 msgstr "_maildir_commit_message(): ne eblas ŝanĝi tempon de dosiero"
 
@@ -4169,7 +4169,9 @@ msgid "Error setting SASL external security strength"
 msgstr "Eraro dum agordo de SASL-sekureco-forto"
 
 #: mutt_sasl.c:266
-msgid "Error setting SASL external user name"
+#, fuzzy
+#| msgid "Error setting SASL external user name"
+msgid "Error setting SASL external username"
 msgstr "Eraro dum agordo de ekstera uzantonomo de SASL"
 
 #: mutt_socket.c:187
@@ -4177,49 +4179,49 @@ msgstr "Eraro dum agordo de ekstera uzantonomo de SASL"
 msgid "Connection to %s closed"
 msgstr "Konekto al %s fermita"
 
-#: mutt_socket.c:338
+#: mutt_socket.c:340
 msgid "SSL is unavailable."
 msgstr "SSL ne disponeblas."
 
-#: mutt_socket.c:370
+#: mutt_socket.c:372
 msgid "Preconnect command failed."
 msgstr "Antaŭkonekta komando malsukcesis."
 
-#: mutt_socket.c:490 mutt_socket.c:513
+#: mutt_socket.c:492 mutt_socket.c:515
 #, c-format
 msgid "Error talking to %s (%s)"
 msgstr "Eraro dum komunikado kun %s (%s)"
 
-#: mutt_socket.c:597 mutt_socket.c:656
+#: mutt_socket.c:599 mutt_socket.c:658
 #, c-format
 msgid "Bad IDN \"%s\"."
 msgstr "Malbona IDN \"%s\"."
 
-#: mutt_socket.c:605 mutt_socket.c:664
+#: mutt_socket.c:607 mutt_socket.c:666
 #, c-format
 msgid "Looking up %s..."
 msgstr "Serĉas pri %s..."
 
-#: mutt_socket.c:615 mutt_socket.c:674
+#: mutt_socket.c:617 mutt_socket.c:676
 #, c-format
 msgid "Could not find the host \"%s\""
 msgstr "Ne eblis trovi la servilon \"%s\""
 
-#: mutt_socket.c:621 mutt_socket.c:680
+#: mutt_socket.c:623 mutt_socket.c:682
 #, c-format
 msgid "Connecting to %s..."
 msgstr "Konektiĝas al %s..."
 
-#: mutt_socket.c:704
+#: mutt_socket.c:706
 #, c-format
 msgid "Could not connect to %s (%s)."
 msgstr "Ne eblis konektiĝi al %s (%s)."
 
-#: mutt_ssl.c:227
+#: mutt_ssl.c:244
 msgid "Unable to create SSL context"
 msgstr "Malsukcesis krei SSL-kuntekston"
 
-#: mutt_ssl.c:277
+#: mutt_ssl.c:294
 msgid "Warning: error enabling ssl_verify_partial_chains"
 msgstr "Averto: eraro dum funkciigo de ssl_verify_partial_chains"
 
@@ -4228,40 +4230,40 @@ msgstr "Averto: eraro dum funkciigo de ssl_verify_partial_chains"
 #. confirming STARTTLS.  This warns the user that something
 #. weird is going on.
 #.
-#: mutt_ssl.c:332 mutt_ssl_gnutls.c:231
+#: mutt_ssl.c:349 mutt_ssl_gnutls.c:231
 msgid "Warning: clearing unexpected server data before TLS negotiation"
 msgstr "Averto: forigas neatenditajn datenojn de servilo antaŭ TLS-negoco"
 
-#: mutt_ssl.c:397
+#: mutt_ssl.c:414
 msgid "Failed to find enough entropy on your system"
 msgstr "Ne trovis sufiĉe da entropio en via sistemo"
 
-#: mutt_ssl.c:426
+#: mutt_ssl.c:443
 #, c-format
 msgid "Filling entropy pool: %s...\n"
 msgstr "Plenigas entropiujon: %s...\n"
 
-#: mutt_ssl.c:434
+#: mutt_ssl.c:451
 #, c-format
 msgid "%s has insecure permissions!"
 msgstr "%s havas malsekurajn permesojn!"
 
-#: mutt_ssl.c:450
+#: mutt_ssl.c:467
 msgid "SSL disabled due to the lack of entropy"
 msgstr "SSL malŝaltita pro manko de entropio"
 
 #. L10N: This is a warning when trying to set the host name for
 #. * TLS Server Name Indication (SNI).  This allows the server to present
 #. * the correct certificate if it supports multiple hosts.
-#: mutt_ssl.c:588 mutt_ssl_gnutls.c:472
+#: mutt_ssl.c:605 mutt_ssl_gnutls.c:472
 msgid "Warning: unable to set TLS SNI host name"
 msgstr "Averto: ne povas difini TLS-SNI-retnomon"
 
-#: mutt_ssl.c:599
+#: mutt_ssl.c:616
 msgid "I/O error"
 msgstr "eraro ĉe legado aŭ skribado"
 
-#: mutt_ssl.c:608
+#: mutt_ssl.c:625
 #, c-format
 msgid "SSL failed: %s"
 msgstr "SSL malsukcesis: %s"
@@ -4270,89 +4272,89 @@ msgstr "SSL malsukcesis: %s"
 #. %1$s is version (e.g. "TLSv1.2")
 #. %2$s is cipher_version (e.g. "TLSv1/SSLv3")
 #. %3$s is cipher_name (e.g. "ECDHE-RSA-AES128-GCM-SHA256")
-#: mutt_ssl.c:618
+#: mutt_ssl.c:635
 #, c-format
 msgid "%s connection using %s (%s)"
 msgstr "%s-konekto per %s (%s)"
 
-#: mutt_ssl.c:744
-msgid "Unknown"
-msgstr "Nekonata"
-
-#: mutt_ssl.c:757 mutt_ssl_gnutls.c:660
+#: mutt_ssl.c:795 mutt_ssl_gnutls.c:660
 #, c-format
 msgid "[unable to calculate]"
 msgstr "[ne eblas kalkuli]"
 
-#: mutt_ssl.c:775 mutt_ssl_gnutls.c:683
+#: mutt_ssl.c:813 mutt_ssl_gnutls.c:683
 msgid "[invalid date]"
 msgstr "[nevalida dato]"
 
-#: mutt_ssl.c:844
+#: mutt_ssl.c:887
 msgid "Server certificate is not yet valid"
 msgstr "Atestilo de servilo ankoraŭ ne validas"
 
-#: mutt_ssl.c:854
+#: mutt_ssl.c:898
 msgid "Server certificate has expired"
 msgstr "Atestilo de servilo estas eksvalidiĝinta"
 
-#: mutt_ssl.c:1001 mutt_ssl.c:1046
+#: mutt_ssl.c:1046 mutt_ssl.c:1087
 #, c-format
 msgid "certificate owner does not match hostname %s"
 msgstr "posedanto de atestilo ne kongruas kun komputilretnomo %s"
 
-#: mutt_ssl.c:1012
+#: mutt_ssl.c:1057
 msgid "cannot get certificate subject"
 msgstr "ne eblas akiri atestilan temon"
 
-#: mutt_ssl.c:1022 mutt_ssl.c:1031
+#: mutt_ssl.c:1065
 msgid "cannot get certificate common name"
 msgstr "ne eblas akiri atestilan normalan nomon"
 
-#: mutt_ssl.c:1151
+#: mutt_ssl.c:1192
 #, c-format
 msgid "Certificate host check failed: %s"
 msgstr "Malsukcesis kontrolo de gastiganta atestilo: %s"
 
-#: mutt_ssl.c:1212 mutt_ssl_gnutls.c:882
+#: mutt_ssl.c:1253 mutt_ssl_gnutls.c:882
 #, fuzzy
 #| msgid "Warning: Couldn't save certificate"
 msgid "Untrusted server certificate"
 msgstr "Averto: Ne eblis skribi atestilon"
 
-#: mutt_ssl.c:1221 mutt_ssl_gnutls.c:937
+#: mutt_ssl.c:1263 mutt_ssl_gnutls.c:937
 msgid "This certificate belongs to:"
 msgstr "Ĉi tiu atestilo apartenas al:"
 
-#: mutt_ssl.c:1230 mutt_ssl_gnutls.c:979
+#: mutt_ssl.c:1269 mutt_ssl.c:1280
+msgid "Unknown"
+msgstr "Nekonata"
+
+#: mutt_ssl.c:1274 mutt_ssl_gnutls.c:979
 msgid "This certificate was issued by:"
 msgstr "Ĉi tiu atestilo estis eldonita de:"
 
-#: mutt_ssl.c:1239 mutt_ssl_gnutls.c:992
+#: mutt_ssl.c:1287 mutt_ssl_gnutls.c:992
 msgid "This certificate is valid"
 msgstr "Ĉi tiu atestilo estas valida"
 
-#: mutt_ssl.c:1240 mutt_ssl_gnutls.c:995
+#: mutt_ssl.c:1288 mutt_ssl_gnutls.c:995
 #, c-format
 msgid "   from %s"
 msgstr "     de %s"
 
-#: mutt_ssl.c:1243 mutt_ssl_gnutls.c:1000
+#: mutt_ssl.c:1291 mutt_ssl_gnutls.c:1000
 #, c-format
 msgid "     to %s"
 msgstr "     al %s"
 
-#: mutt_ssl.c:1250 mutt_ssl_gnutls.c:1007
+#: mutt_ssl.c:1298 mutt_ssl_gnutls.c:1007
 #, c-format
 msgid "SHA1 Fingerprint: %s"
 msgstr "SHA1-fingrospuro: %s"
 
-#: mutt_ssl.c:1256 mutt_ssl.c:1259 mutt_ssl_gnutls.c:1013
+#: mutt_ssl.c:1304 mutt_ssl.c:1307 mutt_ssl_gnutls.c:1013
 #: mutt_ssl_gnutls.c:1016
 msgid "SHA256 Fingerprint: "
 msgstr "SHA256-fingrospuro: "
 
-#: mutt_ssl.c:1263 mutt_ssl_gnutls.c:1037
+#: mutt_ssl.c:1311 mutt_ssl_gnutls.c:1037
 #, c-format
 msgid "SSL Certificate check (certificate %d of %d in chain)"
 msgstr "Kontrolo de SSL-atestilo (%d de %d en ĉeno)"
@@ -4363,31 +4365,31 @@ msgstr "Kontrolo de SSL-atestilo (%d de %d en ĉeno)"
 #. * These prompts are the interactive certificate confirmation prompts for
 #. * an OpenSSL connection.
 #.
-#: mutt_ssl.c:1289
+#: mutt_ssl.c:1337
 msgid "roas"
 msgstr "muap"
 
-#: mutt_ssl.c:1293
+#: mutt_ssl.c:1341
 msgid "(r)eject, accept (o)nce, (a)ccept always, (s)kip"
 msgstr "(m)alakcepti, akcepti (u)nufoje, (a)kcepti ĉiam, (p)rokrasti"
 
-#: mutt_ssl.c:1295 mutt_ssl_gnutls.c:1046
+#: mutt_ssl.c:1343 mutt_ssl_gnutls.c:1046
 msgid "(r)eject, accept (o)nce, (a)ccept always"
 msgstr "(m)alakcepti, akcepti (u)nufoje, (a)kcepti ĉiam"
 
-#: mutt_ssl.c:1300
+#: mutt_ssl.c:1348
 msgid "(r)eject, accept (o)nce, (s)kip"
 msgstr "(m)alakcepti, akcepti (u)nufoje, (p)rokrasti"
 
-#: mutt_ssl.c:1302 mutt_ssl_gnutls.c:1057
+#: mutt_ssl.c:1350 mutt_ssl_gnutls.c:1057
 msgid "(r)eject, accept (o)nce"
 msgstr "(m)alakcepti, akcepti (u)nufoje"
 
-#: mutt_ssl.c:1340 mutt_ssl_gnutls.c:1120
+#: mutt_ssl.c:1388 mutt_ssl_gnutls.c:1120
 msgid "Warning: Couldn't save certificate"
 msgstr "Averto: Ne eblis skribi atestilon"
 
-#: mutt_ssl.c:1345 mutt_ssl_gnutls.c:1125
+#: mutt_ssl.c:1393 mutt_ssl_gnutls.c:1125
 msgid "Certificate saved"
 msgstr "Atestilo skribita"
 
@@ -4399,7 +4401,7 @@ msgstr "Atestilo skribita"
 #. When using a $ssl_client_cert, GNUTLS may prompt for the password
 #. to decrypt the cert.  %s is the hostname.
 #.
-#: mutt_ssl.c:1406 mutt_ssl_gnutls.c:1284
+#: mutt_ssl.c:1454 mutt_ssl_gnutls.c:1284
 #, c-format
 msgid "Password for %s client cert: "
 msgstr "Pasvorto por klientatestilo de %s: "
@@ -4506,7 +4508,7 @@ msgstr "Tuneleraro dum komunikado kun %s: %s"
 #. *   "%%%d"  which would generate "%32"
 #. *   "%d %%" which would generate "32 %"
 #.
-#: muttlib.c:1224
+#: muttlib.c:1215
 #, c-format
 msgid "%d%%"
 msgstr ""
@@ -4514,44 +4516,44 @@ msgstr ""
 #. L10N:
 #. Means "The path you specified as the destination file is a directory."
 #. See the msgid "Save to file: " (alias.c, recvattach.c)
-#: muttlib.c:1306
+#: muttlib.c:1297
 msgid "File is a directory, save under it? [(y)es, (n)o, (a)ll]"
 msgstr "Dosiero estas dosierujo; ĉu skribi sub ĝi? [(j)es, (n)e, ĉ(i)uj]"
 
-#: muttlib.c:1306
+#: muttlib.c:1297
 msgid "yna"
 msgstr "jni"
 
 #. L10N:
 #. Means "The path you specified as the destination file is a directory."
 #. See the msgid "Save to file: " (alias.c, recvattach.c)
-#: muttlib.c:1325
+#: muttlib.c:1316
 msgid "File is a directory, save under it?"
 msgstr "Tio estas dosierujo; ĉu skribi dosieron en ĝi?"
 
-#: muttlib.c:1330
+#: muttlib.c:1321
 msgid "File under directory: "
 msgstr "Dosiero en dosierujo: "
 
-#: muttlib.c:1344
+#: muttlib.c:1335
 msgid "File exists, (o)verwrite, (a)ppend, or (c)ancel?"
 msgstr "Dosiero ekzistas; ĉu (s)urskribi, (a)ldoni, aŭ (n)uligi?"
 
-#: muttlib.c:1344
+#: muttlib.c:1335
 msgid "oac"
 msgstr "san"
 
-#: muttlib.c:2018
+#: muttlib.c:2031
 msgid "Can't save message to POP mailbox."
 msgstr "Ne eblas skribi mesaĝon al POP-poŝtfako."
 
-#: muttlib.c:2028
+#: muttlib.c:2041
 #, fuzzy, c-format
 #| msgid "Append messages to %s?"
 msgid "Append message(s) to %s?"
 msgstr "Ĉu aldoni mesaĝojn al %s?"
 
-#: muttlib.c:2042
+#: muttlib.c:2055
 #, c-format
 msgid "%s is not a mailbox!"
 msgstr "%s ne estas poŝtfako!"
@@ -4674,23 +4676,23 @@ msgstr "Vidi Partojn"
 msgid "Next"
 msgstr "Sekva"
 
-#: pager.c:2284 pager.c:2315 pager.c:2348 pager.c:2709
+#: pager.c:2286 pager.c:2317 pager.c:2350 pager.c:2711
 msgid "Bottom of message is shown."
 msgstr "Fino de mesaĝo estas montrita."
 
-#: pager.c:2300 pager.c:2322 pager.c:2329 pager.c:2337
+#: pager.c:2302 pager.c:2324 pager.c:2331 pager.c:2339
 msgid "Top of message is shown."
 msgstr "Vi estas ĉe la komenco de la mesaĝo"
 
-#: pager.c:2573
+#: pager.c:2575
 msgid "Help is currently being shown."
 msgstr "Helpo estas nun montrata."
 
-#: pager.c:2616 pager.c:2649
+#: pager.c:2618 pager.c:2651
 msgid "No more unquoted text after quoted text."
 msgstr "Ne plu da necitita teksto post citita teksto."
 
-#: pager.c:2633
+#: pager.c:2635
 msgid "No more quoted text."
 msgstr "Ne plu da citita teksto."
 
@@ -4698,7 +4700,7 @@ msgstr "Ne plu da citita teksto."
 #. Displayed if <skip-headers> is invoked in the pager, but we are
 #. already past the headers
 #.
-#: pager.c:2670
+#: pager.c:2672
 msgid "Already skipped past headers."
 msgstr "Jam supersaltis ĉapaĵon."
 
@@ -4708,11 +4710,11 @@ msgstr "Jam supersaltis ĉapaĵon."
 #. (I don't think this is actually possible in Mutt's code, but
 #. display some kind of message in case it somehow occurs.)
 #.
-#: pager.c:2689
+#: pager.c:2691
 msgid "No text past headers."
 msgstr "Neniom da teksto post ĉapaĵo."
 
-#: parse.c:720
+#: parse.c:721
 msgid "multipart message has no boundary parameter!"
 msgstr "Plurparta mesaĝo ne havas limparametron!"
 
@@ -5333,26 +5335,26 @@ msgstr "iskaff"
 msgid "Fetching PGP key..."
 msgstr "Prenas PGP-ŝlosilon..."
 
-#: pgpkey.c:495
+#: pgpkey.c:513
 msgid "All matching keys are expired, revoked, or disabled."
 msgstr ""
 "Ĉiuj kongruaj ŝlosiloj estas eksvalidiĝintaj, revokitaj, aŭ malŝaltitaj."
 
-#: pgpkey.c:537
+#: pgpkey.c:558
 #, c-format
 msgid "PGP keys matching <%s>."
 msgstr "PGP-ŝlosiloj kiuj kongruas kun <%s>."
 
-#: pgpkey.c:539
+#: pgpkey.c:560
 #, c-format
 msgid "PGP keys matching \"%s\"."
 msgstr "PGP-ŝlosiloj kiuj kongruas kun \"%s\"."
 
-#: pgpkey.c:556 pgpkey.c:751
+#: pgpkey.c:577 pgpkey.c:772
 msgid "Can't open /dev/null"
 msgstr "Ne eblas malfermi /dev/null"
 
-#: pgpkey.c:782
+#: pgpkey.c:803
 #, c-format
 msgid "PGP Key %s."
 msgstr "PGP-ŝlosilo %s."
@@ -5375,7 +5377,7 @@ msgstr "Servilo ne havas la komandon UIDL."
 msgid "%d message(s) have been lost. Try reopening the mailbox."
 msgstr "%d mesaĝoj perdiĝis.  Provu remalfermi la poŝtfakon."
 
-#: pop.c:440 pop.c:902
+#: pop.c:440 pop.c:910
 #, c-format
 msgid "%s is an invalid POP path"
 msgstr "%s ne estas valida POP-vojo"
@@ -5384,45 +5386,45 @@ msgstr "%s ne estas valida POP-vojo"
 msgid "Fetching list of messages..."
 msgstr "Prenas liston de mesaĝoj..."
 
-#: pop.c:678
+#: pop.c:686
 msgid "Can't write message to temporary file!"
 msgstr "Ne eblas skribi mesaĝon al dumtempa dosiero!"
 
-#: pop.c:763
+#: pop.c:771
 msgid "Marking messages deleted..."
 msgstr "Markas mesaĝojn kiel forviŝitajn..."
 
-#: pop.c:841 pop.c:922
+#: pop.c:849 pop.c:932
 msgid "Checking for new messages..."
 msgstr "Kontrolas pri novaj mesaĝoj..."
 
-#: pop.c:886
+#: pop.c:894
 msgid "POP host is not defined."
 msgstr "POP-servilo ne estas difinita."
 
-#: pop.c:950
+#: pop.c:960
 msgid "No new mail in POP mailbox."
 msgstr "Malestas novaj mesaĝoj en POP-poŝtfako."
 
-#: pop.c:957
+#: pop.c:967
 msgid "Delete messages from server?"
 msgstr "Ĉu forviŝi mesaĝojn de servilo?"
 
-#: pop.c:959
+#: pop.c:969
 #, c-format
 msgid "Reading new messages (%d bytes)..."
 msgstr "Legas novajn mesaĝojn (%d bitokojn)..."
 
-#: pop.c:1001
+#: pop.c:1011
 msgid "Error while writing mailbox!"
 msgstr "Eraro dum skribado de poŝtfako!"
 
-#: pop.c:1005
+#: pop.c:1015
 #, c-format
 msgid "%s [%d of %d messages read]"
 msgstr "%s [%d el %d mesaĝoj legitaj]"
 
-#: pop.c:1029 pop_lib.c:379
+#: pop.c:1039 pop_lib.c:379
 msgid "Server closed connection!"
 msgstr "Servilo fermis la konekton!"
 
@@ -5492,11 +5494,11 @@ msgstr "Nevalida kripto-ĉapo"
 msgid "Illegal S/MIME header"
 msgstr "Nevalida S/MIME-ĉapo"
 
-#: postpone.c:629 postpone.c:744 postpone.c:767
+#: postpone.c:632 postpone.c:747 postpone.c:770
 msgid "Decrypting message..."
 msgstr "Malĉifras mesaĝon..."
 
-#: postpone.c:633 postpone.c:749 postpone.c:772
+#: postpone.c:636 postpone.c:752 postpone.c:775
 msgid "Decryption failed."
 msgstr "Malĉifro malsukcesis."
 
@@ -5651,11 +5653,16 @@ msgstr "Ĉu plusendi kiel kunsendaĵojn?"
 msgid "Can't decode all tagged attachments.  MIME-forward the others?"
 msgstr "Ne eblas malkodi ĉiujn markitajn partojn.  Ĉu MIME-plusendi la aliajn?"
 
-#: recvcmd.c:663
+#. L10N: Used for the $forward_references prompt
+#: recvcmd.c:660 send.c:894
+msgid "Include References header in forward?"
+msgstr ""
+
+#: recvcmd.c:686
 msgid "Forward MIME encapsulated?"
 msgstr "Ĉu plusendi MIME-pakita?"
 
-#: recvcmd.c:673 recvcmd.c:975
+#: recvcmd.c:696 recvcmd.c:1004
 #, c-format
 msgid "Can't create %s."
 msgstr "Ne eblas krei %s."
@@ -5663,19 +5670,19 @@ msgstr "Ne eblas krei %s."
 #. L10N: You will see this error message if you invoke <compose-to-sender>
 #. when you are on a normal attachment.
 #.
-#: recvcmd.c:773
+#: recvcmd.c:796
 msgid "You may only compose to sender with message/rfc822 parts."
 msgstr "Eblas verki al sendinto nur ĉe message/rfc822-partoj."
 
-#: recvcmd.c:852
+#: recvcmd.c:875
 msgid "Can't find any tagged messages."
 msgstr "Ne eblas trovi markitajn mesaĝojn."
 
-#: recvcmd.c:873 send.c:881
+#: recvcmd.c:896 send.c:881
 msgid "No mailing lists found!"
 msgstr "Neniu dissendolisto trovita!"
 
-#: recvcmd.c:956
+#: recvcmd.c:985
 msgid "Can't decode all tagged attachments.  MIME-encapsulate the others?"
 msgstr "Ne eblas malkodi ĉiujn markitajn partojn.  Ĉu MIME-paki la aliajn?"
 
@@ -5779,7 +5786,7 @@ msgstr "score: tro da argumentoj"
 msgid "Error: score: invalid number"
 msgstr "Eraro: score: nevalida nombro"
 
-#: send.c:240 send.c:2435
+#: send.c:240 send.c:2443
 msgid "No recipients were specified."
 msgstr "Neniuj ricevantoj estis specifitaj."
 
@@ -5820,23 +5827,23 @@ msgstr "Ĉu respondi grupe al %s%s?"
 msgid "No tagged messages are visible!"
 msgstr "Neniuj markitaj mesaĝoj estas videblaj!"
 
-#: send.c:910
+#: send.c:918
 msgid "Include message in reply?"
 msgstr "Ĉu inkluzivi mesaĝon en respondo?"
 
-#: send.c:915
+#: send.c:923
 msgid "Including quoted message..."
 msgstr "Inkluzivas cititan mesaĝon..."
 
-#: send.c:925 send.c:953 send.c:970
+#: send.c:933 send.c:961 send.c:978
 msgid "Could not include all requested messages!"
 msgstr "Ne eblis inkluzivi ĉiujn petitajn mesaĝojn!"
 
-#: send.c:939
+#: send.c:947
 msgid "Forward as attachment?"
 msgstr "Ĉu plusendi kiel kunsendaĵon?"
 
-#: send.c:943
+#: send.c:951
 msgid "Preparing forwarded message..."
 msgstr "Pretigas plusenditan mesaĝon..."
 
@@ -5845,7 +5852,7 @@ msgstr "Pretigas plusenditan mesaĝon..."
 #. Answering yes generates an alternative content using
 #. $send_multipart_alternative_filter
 #.
-#: send.c:1149
+#: send.c:1157
 msgid "Generate multipart/alternative content?"
 msgstr "Ĉu generi multipart/alternative-enhavon?"
 
@@ -5853,7 +5860,7 @@ msgstr "Ĉu generi multipart/alternative-enhavon?"
 #. Message when saving fcc after sending.
 #. %s is the mailbox name.
 #.
-#: send.c:1257
+#: send.c:1265
 #, c-format
 msgid "Saving Fcc to %s"
 msgstr "Skribas Fcc al %s"
@@ -5863,7 +5870,7 @@ msgstr "Skribas Fcc al %s"
 #. if $fcc_before_send is set.
 #. %s is the mailbox name.
 #.
-#: send.c:1274
+#: send.c:1282
 #, fuzzy, c-format
 #| msgid "Saving Fcc to %s"
 msgid "Warning: Fcc to %s failed"
@@ -5875,7 +5882,7 @@ msgstr "Skribas Fcc al %s"
 #. alternate (m)ailbox prompts for a different mailbox to try.
 #. (s)kip aborts saving.
 #.
-#: send.c:1289
+#: send.c:1297
 msgid "Fcc failed. (r)etry, alternate (m)ailbox, or (s)kip? "
 msgstr "Fcc malsukcesis: (r)eprovi, alternativa (p)oŝtfako, aŭ (n)e skribi? "
 
@@ -5884,7 +5891,7 @@ msgstr "Fcc malsukcesis: (r)eprovi, alternativa (p)oŝtfako, aŭ (n)e skribi? "
 #. (r)etry, alternate (m)ailbox, or (s)kip.
 #. Any similarity to famous leaders of the FSF is coincidental.
 #.
-#: send.c:1295
+#: send.c:1303
 msgid "rms"
 msgstr "rpn"
 
@@ -5892,60 +5899,60 @@ msgstr "rpn"
 #. This is the prompt to enter an "alternate (m)ailbox" when the
 #. initial Fcc fails.
 #.
-#: send.c:1303
+#: send.c:1311
 msgid "Fcc mailbox"
 msgstr "Fcc-poŝtfako"
 
-#: send.c:1369
+#: send.c:1377
 msgid "Save attachments in Fcc?"
 msgstr "Ĉu konservi kunsendaĵojn en Fcc?"
 
-#: send.c:1616
+#: send.c:1624
 msgid "Cannot postpone.  $postponed is unset"
 msgstr "Ne povas prokrasti: $postponed ne estas difinita"
 
-#: send.c:1859
+#: send.c:1867
 msgid "Recall postponed message?"
 msgstr "Ĉu revoki prokrastitan mesaĝon?"
 
-#: send.c:2168
+#: send.c:2176
 msgid "Edit forwarded message?"
 msgstr "Ĉu redakti plusendatan mesaĝon?"
 
-#: send.c:2232
+#: send.c:2240
 msgid "Abort unmodified message?"
 msgstr "Ĉu nuligi nemodifitan mesaĝon?"
 
-#: send.c:2234
+#: send.c:2242
 msgid "Aborted unmodified message."
 msgstr "Nemodifita mesaĝon nuligita"
 
-#: send.c:2352
+#: send.c:2360
 msgid "No crypto backend configured.  Disabling message security setting."
 msgstr ""
 "Nenia kriptografia modulo estas difinita. Malaktivigas mesaĝosekurecon."
 
-#: send.c:2421
+#: send.c:2429
 msgid "Message postponed."
 msgstr "Mesaĝo prokrastita."
 
-#: send.c:2443
+#: send.c:2451
 msgid "No subject, abort sending?"
 msgstr "Mankas temlinio; ĉu haltigi sendon?"
 
-#: send.c:2447
+#: send.c:2455
 msgid "No subject specified."
 msgstr "Temlinio ne specifita."
 
-#: send.c:2461
+#: send.c:2469
 msgid "No attachments, abort sending?"
 msgstr "Mankas kunsendaĵoj; ĉu haltigi sendon?"
 
-#: send.c:2464
+#: send.c:2472
 msgid "Attachment referenced in message is missing"
 msgstr "Kunsendaĵo referencita en mesaĝo mankas"
 
-#: send.c:2544 smtp.c:245
+#: send.c:2552 smtp.c:245
 msgid "Sending message..."
 msgstr "Sendas mesaĝon..."
 
@@ -5953,11 +5960,11 @@ msgstr "Sendas mesaĝon..."
 #. In batch mode with $fcc_before_send set, Mutt will abort if any of
 #. the Fcc's fails.
 #.
-#: send.c:2555
+#: send.c:2563
 msgid "Fcc failed.  Aborting sending."
 msgstr ""
 
-#: send.c:2564
+#: send.c:2572
 msgid "Could not send the message."
 msgstr "Ne eblis sendi la mesaĝon."
 
@@ -5967,15 +5974,15 @@ msgstr "Ne eblis sendi la mesaĝon."
 #. Background sending may cause the original mailbox to be reopened,
 #. so this message was added in case that takes some time.
 #.
-#: send.c:2622 send.c:2648
+#: send.c:2630 send.c:2656
 msgid "Setting reply flags."
 msgstr "Ŝaltas respondoflagojn."
 
-#: send.c:2693
+#: send.c:2701
 msgid "Mail sent."
 msgstr "Mesaĝo sendita."
 
-#: send.c:2693
+#: send.c:2701
 msgid "Sending in background."
 msgstr "Sendas en fono."
 
@@ -5983,7 +5990,7 @@ msgstr "Sendas en fono."
 #. Message displayed when the user chooses to background
 #. editing from the landing page.
 #.
-#: send.c:2758
+#: send.c:2766
 msgid "Editing backgrounded."
 msgstr "Redaktado fonigita."
 
@@ -6001,14 +6008,14 @@ msgstr "%s ne plu ekzistas!"
 msgid "%s isn't a regular file."
 msgstr "%s ne estas normala dosiero."
 
-#: sendlib.c:1116
+#: sendlib.c:1117
 #, c-format
 msgid "Could not open %s"
 msgstr "Ne eblas malfermi %s"
 
 #. L10N: Prompt for $forward_decrypt when attaching or forwarding
 #. a message
-#: sendlib.c:1351
+#: sendlib.c:1377
 msgid "Decrypt message attachment?"
 msgstr "Ĉu malĉifri kunsendaĵon?"
 
@@ -6017,7 +6024,7 @@ msgstr "Ĉu malĉifri kunsendaĵon?"
 #. the message.  If they answer yes the message will be
 #. forwarded without decoding.
 #.
-#: sendlib.c:1432
+#: sendlib.c:1458
 msgid ""
 "There was a problem decoding the message for attachment.  Try again with "
 "decoding turned off?"
@@ -6030,7 +6037,7 @@ msgstr ""
 #. the message.  If they answer yes the message will be attached
 #. without decrypting it.
 #.
-#: sendlib.c:1440
+#: sendlib.c:1466
 msgid ""
 "There was a problem decrypting the message for attachment.  Try again with "
 "decryption turned off?"
@@ -6043,7 +6050,7 @@ msgstr ""
 #. should be a mime type, e.g. text/html.  This error is generated
 #. if that is missing.
 #.
-#: sendlib.c:1525
+#: sendlib.c:1551
 #, c-format
 msgid "Missing mime type from output of \"%s\"!"
 msgstr "Mankas MIME-speco en eligo de \"%s\"!"
@@ -6053,7 +6060,7 @@ msgstr "Mankas MIME-speco en eligo de \"%s\"!"
 #. should be a blank line.  This error is generated if the blank line
 #. is missing.
 #.
-#: sendlib.c:1537
+#: sendlib.c:1563
 #, c-format
 msgid "Missing blank line separator from output of \"%s\"!"
 msgstr "Mankas malplena linio (apartigilo) en eligo de \"%s\"!"
@@ -6066,7 +6073,7 @@ msgstr "Mankas malplena linio (apartigilo) en eligo de \"%s\"!"
 #. reports, this error is displayed, and the generation is blocked
 #. at the filter level.
 #.
-#: sendlib.c:1571
+#: sendlib.c:1597
 msgid ""
 "$send_multipart_alternative_filter does not support multipart type "
 "generation."
@@ -6074,20 +6081,20 @@ msgstr ""
 "$send_multipart_alternative_filter ne funkcias por generado de multipart-"
 "specoj."
 
-#: sendlib.c:2759
+#: sendlib.c:2798
 msgid "$sendmail must be set in order to send mail."
 msgstr "Necesas difini $sendmail por povi sendi retpoŝton."
 
-#: sendlib.c:2860
+#: sendlib.c:2899
 #, c-format
 msgid "Error sending message, child exited %d (%s)."
 msgstr "Eraro dum sendado de mesaĝo; ido finis per %d (%s)."
 
-#: sendlib.c:2866
+#: sendlib.c:2905
 msgid "Output of the delivery process"
 msgstr "Eligo de la liverprocezo"
 
-#: sendlib.c:3038
+#: sendlib.c:3077
 #, c-format
 msgid "Bad IDN %s while preparing resent-from."
 msgstr "Malbona IDN %s dum kreado de resent-from."
@@ -6312,42 +6319,42 @@ msgstr "SMTP-konekto malsukcesis: ne povis malfermi %s"
 msgid "SMTP session failed: unable to open %s"
 msgstr "SMTP-konekto malsukcesis: ne povis malfermi %s"
 
-#: smtp.c:357
+#: smtp.c:359
 msgid "No from address given"
 msgstr "Neniu 'de'-adreso indikatas"
 
-#: smtp.c:414
+#: smtp.c:416
 msgid "SMTP session failed: read error"
 msgstr "SMTP-konekto malsukcesis: legeraro"
 
-#: smtp.c:416
+#: smtp.c:418
 msgid "SMTP session failed: write error"
 msgstr "SMTP-konekto malsukcesis: skriberaro"
 
-#: smtp.c:418
+#: smtp.c:420
 msgid "Invalid server response"
 msgstr "Nevalida respondo de servilo"
 
-#: smtp.c:441
+#: smtp.c:443
 #, c-format
 msgid "Invalid SMTP URL: %s"
 msgstr "Nevalida SMTP-adreso: %s"
 
-#: smtp.c:603
+#: smtp.c:605
 #, c-format
 msgid "SMTP authentication method %s requires SASL"
 msgstr "SMTP-rajtiĝo-metodo %s bezonas SASL"
 
-#: smtp.c:610
+#: smtp.c:612
 #, c-format
 msgid "%s authentication failed, trying next method"
 msgstr "%s-rajtiĝo malsukcesis; provante sekvan metodon"
 
-#: smtp.c:626
+#: smtp.c:628
 msgid "SMTP authentication requires SASL"
 msgstr "SMTP-rajtiĝo bezonas SASL"
 
-#: smtp.c:637
+#: smtp.c:639
 msgid "SASL authentication failed"
 msgstr "SASL-rajtiĝo malsukcesis"
 

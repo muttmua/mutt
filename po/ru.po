@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Mutt 2.4.0\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/muttmua/mutt/-/issues\n"
-"POT-Creation-Date: 2026-06-12 10:08+0800\n"
+"POT-Creation-Date: 2026-12-04 19:10+0800\n"
 "PO-Revision-Date: 2026-06-11 17:05+0300\n"
 "Last-Translator: Vsevolod Volkov <mutt@vvv.kyiv.ua>\n"
 "Language-Team: \n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: account.c:181
+#: account.c:216
 #, c-format
 msgid "Username at %s: "
 msgstr "Имя пользователя для %s: "
@@ -28,7 +28,7 @@ msgstr "Имя пользователя для %s: "
 #. Prompt for an account password when connecting.
 #. %s@%s is user@host
 #.
-#: account.c:225
+#: account.c:261
 #, c-format
 msgid "Password for %s@%s: "
 msgstr "Пароль для %s@%s: "
@@ -38,15 +38,15 @@ msgstr "Пароль для %s@%s: "
 #. $*_oauth_refresh_command defined. So the message does not mean "None of
 #. your $*_oauth_refresh_command's are defined."
 #.
-#: account.c:319
+#: account.c:357
 msgid "mutt_account_getoauthbearer: No OAUTH refresh command defined"
 msgstr "mutt_account_getoauthbearer: Команда обновления OAUTH не определена"
 
-#: account.c:325
+#: account.c:363
 msgid "mutt_account_getoauthbearer: Unable to run refresh command"
 msgstr "mutt_account_getoauthbearer: Не удалось выполнить команду обновления"
 
-#: account.c:340
+#: account.c:378
 msgid "mutt_account_getoauthbearer: Command returned empty string"
 msgstr "mutt_account_getoauthbearer: Команда варнула пустую строку"
 
@@ -70,9 +70,9 @@ msgstr "Выбрать"
 
 #. L10N: localized names of RFC 2369 list operations
 #: addrbook.c:41 autocrypt/autocrypt_acct_menu.c:62 background.c:175
-#: background.c:367 browser.c:49 compose.c:143 crypt-gpgme.c:4566
-#: curs_main.c:574 history.c:78 listmenu.c:61 mutt_ssl.c:1308
-#: mutt_ssl_gnutls.c:1070 pager.c:2162 pattern.c:2174 pgpkey.c:526
+#: background.c:367 browser.c:49 compose.c:143 crypt-gpgme.c:4602
+#: curs_main.c:574 history.c:78 listmenu.c:61 mutt_ssl.c:1356
+#: mutt_ssl_gnutls.c:1070 pager.c:2164 pattern.c:2174 pgpkey.c:547
 #: postpone.c:45 query.c:54 recvattach.c:63 smime.c:463
 msgid "Help"
 msgstr "Помощь"
@@ -133,55 +133,55 @@ msgstr "Ошибка чтения файла псевдонимов"
 msgid "Alias added."
 msgstr "Псевдоним создан."
 
-#: attach.c:121 attach.c:253
+#: attach.c:122 attach.c:254
 msgid "Can't match nametemplate, continue?"
 msgstr "Не удалось разобрать имя. Продолжить?"
 
-#: attach.c:131
+#: attach.c:132
 #, c-format
 msgid "Mailcap compose entry requires %%s"
 msgstr "Указанный в mailcap способ создания требует наличия параметра %%s"
 
-#: attach.c:139 attach.c:271 background.c:335 commands.c:343 compose.c:1852
-#: compress.c:413 curs_lib.c:303 curs_lib.c:1088 sendlib.c:1509 sendlib.c:1547
-#: sendlib.c:1611
+#: attach.c:140 attach.c:272 background.c:335 commands.c:344 compose.c:1856
+#: compress.c:413 curs_lib.c:303 curs_lib.c:1088 sendlib.c:1535 sendlib.c:1573
+#: sendlib.c:1637
 #, c-format
 msgid "Error running \"%s\"!"
 msgstr "Ошибка выполнения \"%s\"!"
 
-#: attach.c:148
+#: attach.c:149
 msgid "Failure to open file to parse headers."
 msgstr "Не удалось открыть файл для разбора заголовков."
 
-#: attach.c:180
+#: attach.c:181
 msgid "Failure to open file to strip headers."
 msgstr "Не удалось открыть файл для удаления заголовков."
 
-#: attach.c:189
+#: attach.c:190
 msgid "Failure to rename file."
 msgstr "Не удалось переименовать файл."
 
-#: attach.c:201
+#: attach.c:202
 #, c-format
 msgid "No mailcap compose entry for %s, creating empty file."
 msgstr "В mailcap не определён способ создания для %s; создан пустой файл."
 
-#: attach.c:263
+#: attach.c:264
 #, c-format
 msgid "Mailcap Edit entry requires %%s"
 msgstr ""
 "Указанный в mailcap способ редактирования требует наличия параметра %%s"
 
-#: attach.c:284
+#: attach.c:285
 #, c-format
 msgid "No mailcap edit entry for %s"
 msgstr "В mailcap не определён способ редактирования для %s"
 
-#: attach.c:382
+#: attach.c:383
 msgid "No matching mailcap entry found.  Viewing as text."
 msgstr "Подходящая запись в mailcap не найдена; просмотр как текста."
 
-#: attach.c:395
+#: attach.c:396
 msgid "MIME type not defined.  Cannot view attachment."
 msgstr "MIME-тип не определён.  Невозможно просмотреть вложение."
 
@@ -209,8 +209,8 @@ msgstr "---Вложение: %s: %s"
 msgid "---Attachment: %s"
 msgstr "---Вложение: %s"
 
-#: attach.c:636 attach.c:1007 attach.c:1064 handler.c:1374 pgpkey.c:578
-#: pgpkey.c:764
+#: attach.c:636 attach.c:1007 attach.c:1064 handler.c:1374 pgpkey.c:599
+#: pgpkey.c:785
 msgid "Can't create filter"
 msgstr "Не удалось создать фильтр"
 
@@ -227,7 +227,7 @@ msgstr "Неизвестно, как это печатать!"
 #. for some reason (e.g. autocrypt, header cache, bcache), but it
 #. doesn't exist.  The prompt is asking whether to create the directory
 #.
-#: autocrypt/autocrypt.c:54 main.c:978 recvattach.c:668
+#: autocrypt/autocrypt.c:54 main.c:975 recvattach.c:668
 #, c-format
 msgid "%s does not exist. Create it?"
 msgstr "Каталог %s не существует.  Создать?"
@@ -236,7 +236,7 @@ msgstr "Каталог %s не существует.  Создать?"
 #. mkdir() on the directory %s failed.  The second %s is the
 #. error message returned by libc
 #.
-#: autocrypt/autocrypt.c:63 main.c:982 recvattach.c:674
+#: autocrypt/autocrypt.c:63 main.c:979 recvattach.c:674
 #, c-format
 msgid "Can't create %s: %s."
 msgstr "Не удалось создать %s: %s"
@@ -627,7 +627,7 @@ msgstr ""
 msgid "dazcun"
 msgstr "dazcun"
 
-#: browser.c:565 browser.c:1106 browser.c:1332
+#: browser.c:565 browser.c:1106 browser.c:1333
 #, c-format
 msgid "%s is not a directory."
 msgstr "%s не является каталогом."
@@ -651,7 +651,7 @@ msgstr "Каталог [%s], маска файла: %s"
 msgid "Can't attach a directory!"
 msgstr "Вложение каталогов не поддерживается!"
 
-#: browser.c:982 browser.c:1402 browser.c:1472
+#: browser.c:982 browser.c:1403 browser.c:1473
 msgid "No files match the file mask"
 msgstr "Нет файлов, удовлетворяющих данной маске"
 
@@ -668,48 +668,48 @@ msgstr ""
 msgid "Delete is only supported for IMAP mailboxes"
 msgstr "Удаление поддерживается только для почтовых ящиков на IMAP-серверах"
 
-#: browser.c:1230
+#: browser.c:1231
 msgid "Cannot delete root folder"
 msgstr "Не удалось удалить корневой почтовый ящик"
 
-#: browser.c:1233
+#: browser.c:1234
 #, c-format
 msgid "Really delete mailbox \"%s\"?"
 msgstr "Удалить почтовый ящик \"%s\"?"
 
-#: browser.c:1249
+#: browser.c:1250
 msgid "Mailbox deleted."
 msgstr "Почтовый ящик удален."
 
-#: browser.c:1255
+#: browser.c:1256
 msgid "Mailbox deletion failed."
 msgstr "Не удалось удалить почтовый ящик."
 
-#: browser.c:1258
+#: browser.c:1259
 msgid "Mailbox not deleted."
 msgstr "Почтовый ящик не удален."
 
-#: browser.c:1279
+#: browser.c:1280
 msgid "Chdir to: "
 msgstr "Перейти в: "
 
-#: browser.c:1320 browser.c:1396
+#: browser.c:1321 browser.c:1397
 msgid "Error scanning directory."
 msgstr "Ошибка просмотра каталога."
 
-#: browser.c:1344
+#: browser.c:1345
 msgid "File Mask: "
 msgstr "Маска файла: "
 
-#: browser.c:1461
+#: browser.c:1462
 msgid "New file name: "
 msgstr "Новое имя файла: "
 
-#: browser.c:1497
+#: browser.c:1498
 msgid "Can't view a directory"
 msgstr "Не удалось просмотреть каталог"
 
-#: browser.c:1513
+#: browser.c:1514
 msgid "Error trying to view file"
 msgstr "Ошибка при попытке просмотра файла"
 
@@ -777,7 +777,7 @@ msgstr "цвета по умолчанию не поддерживаются"
 msgid "Verify signature?"
 msgstr "Проверить подпись?"
 
-#: commands.c:215 mbox.c:944
+#: commands.c:215 mbox.c:947
 msgid "Could not create temporary file!"
 msgstr "Не удалось создать временный файл!"
 
@@ -785,7 +785,7 @@ msgstr "Не удалось создать временный файл!"
 msgid "Cannot create display filter"
 msgstr "Не удалось создать фильтр просмотра"
 
-#: commands.c:255
+#: commands.c:256
 msgid "Could not copy message"
 msgstr "Не удалось скопировать сообщение"
 
@@ -796,118 +796,118 @@ msgstr "Не удалось скопировать сообщение"
 #. will still display what it was able to generate, but will also
 #. display this message in the message line.
 #.
-#: commands.c:274
+#: commands.c:275
 msgid "There was an error displaying all or part of the message"
 msgstr "При отображении всего сообщения или его частей произошла ошибка"
 
-#: commands.c:306
+#: commands.c:307
 msgid "S/MIME signature successfully verified."
 msgstr "S/MIME-подпись проверена."
 
-#: commands.c:308
+#: commands.c:309
 msgid "S/MIME certificate owner does not match sender."
 msgstr "Отправитель сообщения не является владельцем S/MIME-сертификата."
 
-#: commands.c:311 commands.c:322
+#: commands.c:312 commands.c:323
 msgid "Warning: Part of this message has not been signed."
 msgstr "Предупреждение: часть этого сообщения не подписана."
 
-#: commands.c:313
+#: commands.c:314
 msgid "S/MIME signature could NOT be verified."
 msgstr "S/MIME-подпись проверить НЕ удалось."
 
-#: commands.c:320
+#: commands.c:321
 msgid "PGP signature successfully verified."
 msgstr "PGP-подпись проверена."
 
-#: commands.c:324
+#: commands.c:325
 msgid "PGP signature could NOT be verified."
 msgstr "PGP-подпись проверить НЕ удалось."
 
-#: commands.c:353
+#: commands.c:354
 msgid "Command: "
 msgstr "Команда: "
 
-#: commands.c:380 commands.c:390 recvcmd.c:190 recvcmd.c:203
+#: commands.c:381 commands.c:391 recvcmd.c:190 recvcmd.c:203
 msgid "Warning: message contains no From: header"
 msgstr "Предупреждение: сообщение не содержит заголовка From:"
 
-#: commands.c:398 recvcmd.c:213
+#: commands.c:399 recvcmd.c:213
 msgid "Bounce message to: "
 msgstr "Перенаправить сообщение: "
 
-#: commands.c:400 recvcmd.c:215
+#: commands.c:401 recvcmd.c:215
 msgid "Bounce tagged messages to: "
 msgstr "Перенаправить сообщения: "
 
-#: commands.c:408 recvcmd.c:224
+#: commands.c:409 recvcmd.c:224
 msgid "Error parsing address!"
 msgstr "Ошибка разбора адреса!"
 
-#: commands.c:416 recvcmd.c:232
+#: commands.c:417 recvcmd.c:232
 #, c-format
 msgid "Bad IDN: '%s'"
 msgstr "Некорректный IDN: %s"
 
-#: commands.c:427 recvcmd.c:246
+#: commands.c:428 recvcmd.c:246
 #, c-format
 msgid "Bounce message to %s"
 msgstr "Перенаправить сообщение %s"
 
-#: commands.c:427 recvcmd.c:246
+#: commands.c:428 recvcmd.c:246
 #, c-format
 msgid "Bounce messages to %s"
 msgstr "Перенаправить сообщения %s"
 
-#: commands.c:443 recvcmd.c:262
+#: commands.c:444 recvcmd.c:262
 msgid "Message not bounced."
 msgstr "Сообщение не перенаправлено."
 
-#: commands.c:443 recvcmd.c:262
+#: commands.c:444 recvcmd.c:262
 msgid "Messages not bounced."
 msgstr "Сообщения не перенаправлены."
 
-#: commands.c:453 recvcmd.c:281
+#: commands.c:454 recvcmd.c:281
 msgid "Message bounced."
 msgstr "Сообщение перенаправлено."
 
-#: commands.c:453 recvcmd.c:281
+#: commands.c:454 recvcmd.c:281
 msgid "Messages bounced."
 msgstr "Сообщения перенаправлены."
 
-#: commands.c:537 commands.c:573 commands.c:592
+#: commands.c:538 commands.c:574 commands.c:593
 msgid "Can't create filter process"
 msgstr "Не удалось создать процесс фильтра"
 
-#: commands.c:623
+#: commands.c:624
 msgid "Pipe to command: "
 msgstr "Передать программе: "
 
-#: commands.c:646
+#: commands.c:647
 msgid "No printing command has been defined."
 msgstr "Команда для печати не определена."
 
-#: commands.c:651
+#: commands.c:652
 msgid "Print message?"
 msgstr "Напечатать сообщение?"
 
-#: commands.c:651
+#: commands.c:652
 msgid "Print tagged messages?"
 msgstr "Напечатать выбранные сообщения?"
 
-#: commands.c:660
+#: commands.c:661
 msgid "Message printed"
 msgstr "Сообщение напечатано"
 
-#: commands.c:660
+#: commands.c:661
 msgid "Messages printed"
 msgstr "Сообщения напечатаны"
 
-#: commands.c:662
+#: commands.c:663
 msgid "Message could not be printed"
 msgstr "Не удалось напечатать сообщение"
 
-#: commands.c:663
+#: commands.c:664
 msgid "Messages could not be printed"
 msgstr "Не удалось напечатать сообщения"
 
@@ -916,61 +916,61 @@ msgstr "Не удалось напечатать сообщения"
 #. * string.  Note that mutt now supports multiline prompts, so
 #. * it's okay for the translation to take up to three lines.
 #.
-#: commands.c:677
+#: commands.c:678
 msgid "Rev-Sort Date/Frm/Recv/Subj/tO/Thread/Unsort/siZe/sCore/sPam/Label?: "
 msgstr ""
 "Обр.пор.:(d)дата/(f)от/(r)получ/(s)тема/(o)кому/(t)диск/(u)без/(z)разм/"
 "(c)конт/(p)спам/(l)метка?"
 
-#: commands.c:678
+#: commands.c:679
 msgid "Sort Date/Frm/Recv/Subj/tO/Thread/Unsort/siZe/sCore/sPam/Label?: "
 msgstr ""
 "Порядок:(d)дата/(f)от/(r)получ/(s)тема/(o)кому/(t)диск/(u)без/(z)разм/"
 "(c)конт/(p)спам/(l)метка?"
 
-#: commands.c:679
+#: commands.c:680
 msgid "dfrsotuzcpl"
 msgstr "dfrsotuzcpl"
 
-#: commands.c:740
+#: commands.c:741
 msgid "Shell command: "
 msgstr "Программа: "
 
-#: commands.c:888
+#: commands.c:889
 #, c-format
 msgid "Decode-save%s to mailbox"
 msgstr "Декодировать и сохранить%s в почтовый ящик"
 
-#: commands.c:889
+#: commands.c:890
 #, c-format
 msgid "Decode-copy%s to mailbox"
 msgstr "Декодировать и копировать%s в почтовый ящик"
 
-#: commands.c:890
+#: commands.c:891
 #, c-format
 msgid "Decrypt-save%s to mailbox"
 msgstr "Расшифровать и сохранить%s в почтовый ящик"
 
-#: commands.c:891
+#: commands.c:892
 #, c-format
 msgid "Decrypt-copy%s to mailbox"
 msgstr "Расшифровать и копировать%s в почтовый ящик"
 
-#: commands.c:892
+#: commands.c:893
 #, c-format
 msgid "Save%s to mailbox"
 msgstr "Сохранить%s в почтовый ящик"
 
-#: commands.c:892
+#: commands.c:893
 #, c-format
 msgid "Copy%s to mailbox"
 msgstr "Копировать%s в почтовый ящик"
 
-#: commands.c:893
+#: commands.c:894
 msgid " tagged"
 msgstr " помеченное"
 
-#: commands.c:961
+#: commands.c:962
 #, c-format
 msgid "Copying to %s..."
 msgstr "Копируется в %s..."
@@ -978,65 +978,65 @@ msgstr "Копируется в %s..."
 #. L10N:
 #. Progress meter message when saving tagged messages
 #.
-#: commands.c:1005
+#: commands.c:1006
 msgid "Saving tagged messages..."
 msgstr "Сохранение выбранных сообщений..."
 
 #. L10N:
 #. Progress meter message when copying tagged messages
 #.
-#: commands.c:1009
+#: commands.c:1010
 msgid "Copying tagged messages..."
 msgstr "Копирование выбранных сообщений..."
 
 #. L10N:
 #. Message when an index/pager save operation fails for some reason.
 #.
-#: commands.c:1049
+#: commands.c:1050
 msgid "Error saving message"
 msgstr "Ошибка сохранения сообщения"
 
 #. L10N:
 #. Message when an index tagged save operation fails for some reason.
 #.
-#: commands.c:1054
+#: commands.c:1055
 msgid "Error saving tagged messages"
 msgstr "Ошибка сохранения выбранных сообщений"
 
 #. L10N:
 #. Message when an index/pager copy operation fails for some reason.
 #.
-#: commands.c:1062
+#: commands.c:1063
 msgid "Error copying message"
 msgstr "Ошибка копирования сообщения"
 
 #. L10N:
 #. Message when an index tagged copy operation fails for some reason.
 #.
-#: commands.c:1067
+#: commands.c:1068
 msgid "Error copying tagged messages"
 msgstr "Ошибка копирования выбранных сообщений"
 
-#: commands.c:1140
+#: commands.c:1141
 #, c-format
 msgid "Convert to %s upon sending?"
 msgstr "Перекодировать в %s при отправке?"
 
-#: commands.c:1150
+#: commands.c:1151
 #, c-format
 msgid "Content-Type changed to %s."
 msgstr "Значение Content-Type изменено на %s."
 
-#: commands.c:1155
+#: commands.c:1156
 #, c-format
 msgid "Character set changed to %s; %s."
 msgstr "Установлена новая кодировка: %s; %s."
 
-#: commands.c:1157
+#: commands.c:1158
 msgid "not converting"
 msgstr "не перекодировать"
 
-#: commands.c:1157
+#: commands.c:1158
 msgid "converting"
 msgstr "перекодировать"
 
@@ -1098,7 +1098,7 @@ msgstr "Безопасность: "
 #. * Since it shares the row with "Encrypt with:", it should not be longer
 #. * than 15-20 character cells.
 #.
-#: compose.c:123 crypt-gpgme.c:5407 pgp.c:1963 smime.c:2323
+#: compose.c:123 crypt-gpgme.c:5443 pgp.c:1963 smime.c:2323
 msgid "Sign as: "
 msgstr "Подписать как: "
 
@@ -1301,7 +1301,7 @@ msgstr "Вы уже на последней записи."
 msgid "You are on the first entry."
 msgstr "Вы уже на первой записи."
 
-#: compose.c:1215 send.c:2484
+#: compose.c:1215 send.c:2492
 #, c-format
 msgid "Bad IDN in \"%s\": '%s'"
 msgstr "Некорректный IDN в \"%s\": %s."
@@ -1356,35 +1356,35 @@ msgstr "Неверная кодировка."
 msgid "Save a copy of this message?"
 msgstr "Сохранить копию этого сообщения?"
 
-#: compose.c:1603
+#: compose.c:1607
 msgid "Send attachment with name: "
 msgstr "Отправить вложение с именем: "
 
-#: compose.c:1622
+#: compose.c:1626
 msgid "Rename to: "
 msgstr "Переименовать в: "
 
 #. L10N:
 #. "stat" is a system call. Do "man 2 stat" for more information.
-#: compose.c:1629 editmsg.c:98 editmsg.c:122 editmsg.c:137 sendlib.c:940
+#: compose.c:1633 editmsg.c:98 editmsg.c:122 editmsg.c:137 sendlib.c:940
 #, c-format
 msgid "Can't stat %s: %s"
 msgstr "Не удалось получить информацию о %s: %s"
 
-#: compose.c:1656
+#: compose.c:1660
 msgid "New file: "
 msgstr "Новый файл: "
 
-#: compose.c:1669
+#: compose.c:1673
 msgid "Content-Type is of the form base/sub"
 msgstr "Поле Content-Type должно иметь вид тип/подтип"
 
-#: compose.c:1675
+#: compose.c:1679
 #, c-format
 msgid "Unknown Content-Type %s"
 msgstr "Неизвестное значение поля Content-Type: %s"
 
-#: compose.c:1683
+#: compose.c:1687
 #, c-format
 msgid "Can't create file %s"
 msgstr "Не удалось создать файл %s"
@@ -1393,48 +1393,48 @@ msgstr "Не удалось создать файл %s"
 #. This phrase is a modified quote originally from Cool Hand
 #. Luke, intended to be somewhat humorous.
 #.
-#: compose.c:1695
+#: compose.c:1699
 msgid "What we have here is a failure to make an attachment"
 msgstr "Не удалось создать вложение"
 
-#: compose.c:1734
+#: compose.c:1738
 msgid "$send_multipart_alternative_filter is not set"
 msgstr "Значение $send_multipart_alternative_filter не установлено"
 
-#: compose.c:1809
+#: compose.c:1813
 msgid "Postpone this message?"
 msgstr "Отложить это сообщение?"
 
-#: compose.c:1870
+#: compose.c:1874
 msgid "Write message to mailbox"
 msgstr "Записать сообщение в почтовый ящик"
 
-#: compose.c:1873
+#: compose.c:1877
 #, c-format
 msgid "Writing message to %s ..."
 msgstr "Сообщение записывается в %s..."
 
-#: compose.c:1880
+#: compose.c:1884
 msgid "Message written."
 msgstr "Сообщение записано."
 
-#: compose.c:1893
+#: compose.c:1897
 msgid "No PGP backend configured"
 msgstr "Поддержка PGP не настроена"
 
-#: compose.c:1901 compose.c:1974
+#: compose.c:1905 compose.c:1978
 msgid "S/MIME already selected. Clear & continue ? "
 msgstr "S/MIME уже используется. Очистить и продолжить? "
 
-#: compose.c:1929
+#: compose.c:1933
 msgid "No S/MIME backend configured"
 msgstr "Поддержка S/MIME не настроена"
 
-#: compose.c:1938
+#: compose.c:1942
 msgid "PGP already selected. Clear & continue ? "
 msgstr "PGP уже используется. Очистить и продолжить? "
 
-#: compress.c:450 compress.c:520 compress.c:675 compress.c:864 mbox.c:919
+#: compress.c:450 compress.c:520 compress.c:675 compress.c:864 mbox.c:922
 msgid "Unable to lock mailbox!"
 msgstr "Не удалось заблокировать почтовый ящик!"
 
@@ -1490,7 +1490,7 @@ msgstr "Невозможно синхронизировать упакованн
 msgid "Compressing %s"
 msgstr "Упаковывается %s"
 
-#: copy.c:706
+#: copy.c:705
 msgid "No decryption engine available for message"
 msgstr "Нет доступного механизма расшифровки для сообщения"
 
@@ -1525,7 +1525,7 @@ msgid "Mail not sent: inline PGP can't be used with format=flowed."
 msgstr ""
 "Письмо не отправлено: невозможно использовать PGP/текст с format=flowed."
 
-#: crypt.c:208 cryptglue.c:124 pgpkey.c:570 pgpkey.c:757
+#: crypt.c:208 cryptglue.c:124 pgpkey.c:591 pgpkey.c:778
 msgid "Invoking PGP..."
 msgstr "Запускается программа PGP..."
 
@@ -1535,7 +1535,7 @@ msgstr ""
 "Не удалось отправить PGP-сообщение в текстовом формате. Использовать PGP/"
 "MIME?"
 
-#: crypt.c:220 send.c:2414
+#: crypt.c:220 send.c:2422
 msgid "Mail not sent."
 msgstr "Письмо не отправлено."
 
@@ -1551,7 +1551,7 @@ msgstr "Попытка извлечь PGP-ключи...\n"
 msgid "Trying to extract S/MIME certificates...\n"
 msgstr "Попытка извлечь S/MIME сертификаты...\n"
 
-#: crypt.c:1096
+#: crypt.c:1095
 #, c-format
 msgid ""
 "[-- Error: Unknown multipart/signed protocol %s! --]\n"
@@ -1560,7 +1560,7 @@ msgstr ""
 "[-- Ошибка: неизвестный multipart/signed протокол %s! --]\n"
 "\n"
 
-#: crypt.c:1130
+#: crypt.c:1129
 msgid ""
 "[-- Error: Missing or bad-format multipart/signed signature! --]\n"
 "\n"
@@ -1569,7 +1569,7 @@ msgstr ""
 "--]\n"
 "\n"
 
-#: crypt.c:1171
+#: crypt.c:1174
 #, c-format
 msgid ""
 "[-- Warning: We can't verify %s/%s signatures. --]\n"
@@ -1578,7 +1578,7 @@ msgstr ""
 "[-- Предупреждение: не удалось проверить %s/%s подписи. --]\n"
 "\n"
 
-#: crypt.c:1184
+#: crypt.c:1188
 msgid ""
 "[-- The following data is signed --]\n"
 "\n"
@@ -1586,7 +1586,7 @@ msgstr ""
 "[-- Начало подписанных данных --]\n"
 "\n"
 
-#: crypt.c:1191
+#: crypt.c:1195
 msgid ""
 "[-- Warning: Can't find any signatures. --]\n"
 "\n"
@@ -1594,7 +1594,7 @@ msgstr ""
 "[-- Предупреждение: не найдено ни одной подписи. --]\n"
 "\n"
 
-#: crypt.c:1197
+#: crypt.c:1201
 msgid ""
 "\n"
 "[-- End of signed data --]\n"
@@ -1620,7 +1620,7 @@ msgstr "ошибка включения CMS протокола: %s\n"
 msgid "error creating gpgme data object: %s\n"
 msgstr "ошибка создания объекта данных gpgme: %s\n"
 
-#: crypt-gpgme.c:697 crypt-gpgme.c:721 crypt-gpgme.c:1823 crypt-gpgme.c:2603
+#: crypt-gpgme.c:697 crypt-gpgme.c:721 crypt-gpgme.c:1819 crypt-gpgme.c:2599
 #, c-format
 msgid "error allocating data object: %s\n"
 msgstr "ошибка размещения объекта данных: %s\n"
@@ -1635,7 +1635,7 @@ msgstr "ошибка позиционирования в начало объек
 msgid "error reading data object: %s\n"
 msgstr "ошибка чтения объекта данных: %s\n"
 
-#: crypt-gpgme.c:789 crypt-gpgme.c:4214 pgpkey.c:564 pgpkey.c:745
+#: crypt-gpgme.c:789 crypt-gpgme.c:4240 pgpkey.c:585 pgpkey.c:766
 msgid "Can't create temporary file"
 msgstr "Не удалось создать временный файл"
 
@@ -1723,11 +1723,11 @@ msgstr "ПРЕДУПРЕЖДЕНИЕ: PKA запись не соответств
 msgid "PKA verified signer's address is: "
 msgstr "Адрес, проверенный при помощи PKA: "
 
-#: crypt-gpgme.c:1536 crypt-gpgme.c:3904
+#: crypt-gpgme.c:1554 crypt-gpgme.c:3930
 msgid "Fingerprint: "
 msgstr "Отпечаток: "
 
-#: crypt-gpgme.c:1596
+#: crypt-gpgme.c:1605
 msgid ""
 "WARNING: We have NO indication whether the key belongs to the person named "
 "as shown above\n"
@@ -1735,11 +1735,11 @@ msgstr ""
 "ПРЕДУПРЕЖДЕНИЕ: НЕ известно, принадлежит ли данный ключ указанной выше "
 "персоне\n"
 
-#: crypt-gpgme.c:1603
+#: crypt-gpgme.c:1612
 msgid "WARNING: The key does NOT BELONG to the person named as shown above\n"
 msgstr "ПРЕДУПРЕЖДЕНИЕ: ключ НЕ ПРИНАДЛЕЖИТ указанной выше персоне\n"
 
-#: crypt-gpgme.c:1607
+#: crypt-gpgme.c:1616
 msgid ""
 "WARNING: It is NOT certain that the key belongs to the person named as shown "
 "above\n"
@@ -1747,68 +1747,68 @@ msgstr ""
 "ПРЕДУПРЕЖДЕНИЕ: НЕТ уверенности в том, что ключ принадлежит указанной выше "
 "персоне\n"
 
-#: crypt-gpgme.c:1637 crypt-gpgme.c:1642 crypt-gpgme.c:3899
+#: crypt-gpgme.c:1644 crypt-gpgme.c:3925
 msgid "aka: "
 msgstr "aka: "
 
 #. L10N: You will see this message in place of "KeyID "
 #. if the S/MIME key has no ID. This is quite an error.
 #.
-#: crypt-gpgme.c:1656
+#: crypt-gpgme.c:1658
 msgid "no signature fingerprint available"
 msgstr "отпечаток подписи не доступен"
 
-#: crypt-gpgme.c:1659
+#: crypt-gpgme.c:1661
 msgid "KeyID "
 msgstr "ID ключа "
 
-#: crypt-gpgme.c:1669 crypt-gpgme.c:1674
+#: crypt-gpgme.c:1671
 msgid "created: "
 msgstr "создано: "
 
-#: crypt-gpgme.c:1747
+#: crypt-gpgme.c:1744
 #, c-format
 msgid "Error getting key information for KeyID %s: %s\n"
 msgstr "Ошибка получения информации о ключе с ID %s: %s\n"
 
-#: crypt-gpgme.c:1754 crypt-gpgme.c:1769
+#: crypt-gpgme.c:1751 crypt-gpgme.c:1766
 msgid "Good signature from:"
 msgstr "Хорошая подпись от:"
 
-#: crypt-gpgme.c:1761
+#: crypt-gpgme.c:1758
 msgid "*BAD* signature from:"
 msgstr "*ПЛОХАЯ* подпись от:"
 
-#: crypt-gpgme.c:1777
+#: crypt-gpgme.c:1773
 msgid "Problem signature from:"
 msgstr "Сомнительная подпись от:"
 
 #. L10N:
 #. This is trying to match the width of the
 #. "Problem signature from:" translation just above.
-#: crypt-gpgme.c:1784
+#: crypt-gpgme.c:1780
 msgid "               expires: "
 msgstr "       действительна до: "
 
-#: crypt-gpgme.c:1831 crypt-gpgme.c:2061 crypt-gpgme.c:2915
+#: crypt-gpgme.c:1827 crypt-gpgme.c:2057 crypt-gpgme.c:2911
 msgid "[-- Begin signature information --]\n"
 msgstr "[-- Начало информации о подписи --]\n"
 
-#: crypt-gpgme.c:1843
+#: crypt-gpgme.c:1839
 #, c-format
 msgid "Error: verification failed: %s\n"
 msgstr "Ошибка: проверка не удалась: %s\n"
 
-#: crypt-gpgme.c:1897
+#: crypt-gpgme.c:1893
 #, c-format
 msgid "*** Begin Notation (signature by: %s) ***\n"
 msgstr "*** Начало системы обозначения (подпись от: %s) ***\n"
 
-#: crypt-gpgme.c:1919
+#: crypt-gpgme.c:1915
 msgid "*** End Notation ***\n"
 msgstr "*** Конец системы обозначения ***\n"
 
-#: crypt-gpgme.c:1927 crypt-gpgme.c:2074 crypt-gpgme.c:2928
+#: crypt-gpgme.c:1923 crypt-gpgme.c:2070 crypt-gpgme.c:2924
 msgid ""
 "[-- End signature information --]\n"
 "\n"
@@ -1816,7 +1816,7 @@ msgstr ""
 "[-- Конец информации о подписи --]\n"
 "\n"
 
-#: crypt-gpgme.c:2032
+#: crypt-gpgme.c:2028
 #, c-format
 msgid ""
 "[-- Error: decryption failed: %s --]\n"
@@ -1825,21 +1825,21 @@ msgstr ""
 "[-- Ошибка: не удалось расшифровать: %s --]\n"
 "\n"
 
-#: crypt-gpgme.c:2611
+#: crypt-gpgme.c:2607
 #, c-format
 msgid "error importing key: %s\n"
 msgstr "ошибка импорта ключа: %s\n"
 
-#: crypt-gpgme.c:2890
+#: crypt-gpgme.c:2886
 #, c-format
 msgid "Error: decryption/verification failed: %s\n"
 msgstr "Ошибка: не удалось расшифровать или проверить подпись: %s\n"
 
-#: crypt-gpgme.c:2936
+#: crypt-gpgme.c:2932
 msgid "Error: copy data failed\n"
 msgstr "Ошибка: не удалось скопировать данные\n"
 
-#: crypt-gpgme.c:2957 pgp.c:608
+#: crypt-gpgme.c:2953 pgp.c:608
 msgid ""
 "[-- BEGIN PGP MESSAGE --]\n"
 "\n"
@@ -1847,11 +1847,11 @@ msgstr ""
 "[-- Начало PGP-сообщения --]\n"
 "\n"
 
-#: crypt-gpgme.c:2959 pgp.c:610
+#: crypt-gpgme.c:2955 pgp.c:610
 msgid "[-- BEGIN PGP PUBLIC KEY BLOCK --]\n"
 msgstr "[-- Начало блока открытого PGP-ключа --]\n"
 
-#: crypt-gpgme.c:2962 pgp.c:612
+#: crypt-gpgme.c:2958 pgp.c:612
 msgid ""
 "[-- BEGIN PGP SIGNED MESSAGE --]\n"
 "\n"
@@ -1859,19 +1859,19 @@ msgstr ""
 "[-- Начало сообщения, подписанного PGP --]\n"
 "\n"
 
-#: crypt-gpgme.c:2991 pgp.c:667
+#: crypt-gpgme.c:2987 pgp.c:667
 msgid "[-- END PGP MESSAGE --]\n"
 msgstr "[-- Конец PGP-сообщения --]\n"
 
-#: crypt-gpgme.c:2993 pgp.c:680
+#: crypt-gpgme.c:2989 pgp.c:680
 msgid "[-- END PGP PUBLIC KEY BLOCK --]\n"
 msgstr "[-- Конец блока открытого PGP-ключа --]\n"
 
-#: crypt-gpgme.c:2995 pgp.c:682
+#: crypt-gpgme.c:2991 pgp.c:682
 msgid "[-- END PGP SIGNED MESSAGE --]\n"
 msgstr "[-- Конец сообщения, подписанного PGP --]\n"
 
-#: crypt-gpgme.c:3019 pgp.c:716
+#: crypt-gpgme.c:3015 pgp.c:716
 msgid ""
 "[-- Error: could not find beginning of PGP message! --]\n"
 "\n"
@@ -1879,11 +1879,11 @@ msgstr ""
 "[-- Ошибка: не удалось найти начало PGP-сообщения! --]\n"
 "\n"
 
-#: crypt-gpgme.c:3053 crypt-gpgme.c:3159 pgp.c:1160
+#: crypt-gpgme.c:3049 crypt-gpgme.c:3155 pgp.c:1160
 msgid "[-- Error: could not create temporary file! --]\n"
 msgstr "[-- Ошибка: не удалось создать временный файл! --]\n"
 
-#: crypt-gpgme.c:3067
+#: crypt-gpgme.c:3063
 msgid ""
 "[-- The following data is PGP/MIME signed and encrypted --]\n"
 "\n"
@@ -1891,7 +1891,7 @@ msgstr ""
 "[-- Начало данных, подписанных и зашифрованных в формате PGP/MIME --]\n"
 "\n"
 
-#: crypt-gpgme.c:3068 pgp.c:1176
+#: crypt-gpgme.c:3064 pgp.c:1176
 msgid ""
 "[-- The following data is PGP/MIME encrypted --]\n"
 "\n"
@@ -1899,19 +1899,19 @@ msgstr ""
 "[-- Начало данных, зашифрованных в формате PGP/MIME --]\n"
 "\n"
 
-#: crypt-gpgme.c:3113
+#: crypt-gpgme.c:3109
 msgid "[-- End of PGP/MIME signed and encrypted data --]\n"
 msgstr "[-- Конец данных, подписанных и зашифрованных в формате PGP/MIME --]\n"
 
-#: crypt-gpgme.c:3114 pgp.c:1219
+#: crypt-gpgme.c:3110 pgp.c:1219
 msgid "[-- End of PGP/MIME encrypted data --]\n"
 msgstr "[-- Конец данных, зашифрованных в формате PGP/MIME --]\n"
 
-#: crypt-gpgme.c:3119 pgp.c:677 pgp.c:1224
+#: crypt-gpgme.c:3115 pgp.c:677 pgp.c:1224
 msgid "PGP message successfully decrypted."
 msgstr "PGP-сообщение успешно расшифровано."
 
-#: crypt-gpgme.c:3173
+#: crypt-gpgme.c:3169
 msgid ""
 "[-- The following data is S/MIME signed --]\n"
 "\n"
@@ -1919,7 +1919,7 @@ msgstr ""
 "[-- Начало данных, подписанных в формате S/MIME --]\n"
 "\n"
 
-#: crypt-gpgme.c:3174
+#: crypt-gpgme.c:3170
 msgid ""
 "[-- The following data is S/MIME encrypted --]\n"
 "\n"
@@ -1927,24 +1927,24 @@ msgstr ""
 "[-- Начало данных, зашифрованных в формате S/MIME --]\n"
 "\n"
 
-#: crypt-gpgme.c:3227
+#: crypt-gpgme.c:3223
 msgid "[-- End of S/MIME signed data --]\n"
 msgstr "[-- Конец данных, подписанных в формате S/MIME --]\n"
 
-#: crypt-gpgme.c:3228
+#: crypt-gpgme.c:3224
 msgid "[-- End of S/MIME encrypted data --]\n"
 msgstr "[-- Конец данных, зашифрованных в формате S/MIME --]\n"
 
-#: crypt-gpgme.c:3817
+#: crypt-gpgme.c:3843
 msgid "[Can't display this user ID (unknown encoding)]"
 msgstr "[Не возможно отобразить ID этого пользователя (неизвестная кодировка)]"
 
-#: crypt-gpgme.c:3819
+#: crypt-gpgme.c:3845
 msgid "[Can't display this user ID (invalid encoding)]"
 msgstr ""
 "[Не возможно отобразить ID этого пользователя (неправильная кодировка)]"
 
-#: crypt-gpgme.c:3824
+#: crypt-gpgme.c:3850
 msgid "[Can't display this user ID (invalid DN)]"
 msgstr "[Не возможно отобразить ID этого пользователя (неправильный DN)"
 
@@ -1952,144 +1952,144 @@ msgstr "[Не возможно отобразить ID этого пользов
 #. * The following are the headers for the "verify key" output from the
 #. * GPGME key selection menu (bound to "c" in the key selection menu).
 #. * They will be automatically aligned.
-#: crypt-gpgme.c:3898
+#: crypt-gpgme.c:3924
 msgid "Name: "
 msgstr "Имя: "
 
-#: crypt-gpgme.c:3900
+#: crypt-gpgme.c:3926
 msgid "Valid From: "
 msgstr "Действ. с: "
 
-#: crypt-gpgme.c:3901
+#: crypt-gpgme.c:3927
 msgid "Valid To: "
 msgstr "Действ. до: "
 
-#: crypt-gpgme.c:3902
+#: crypt-gpgme.c:3928
 msgid "Key Type: "
 msgstr "Тип ключа: "
 
-#: crypt-gpgme.c:3903
+#: crypt-gpgme.c:3929
 msgid "Key Usage: "
 msgstr "Использование: "
 
-#: crypt-gpgme.c:3905
+#: crypt-gpgme.c:3931
 msgid "Serial-No: "
 msgstr "Сер. номер: "
 
-#: crypt-gpgme.c:3906
+#: crypt-gpgme.c:3932
 msgid "Issued By: "
 msgstr "Издан: "
 
-#: crypt-gpgme.c:3907
+#: crypt-gpgme.c:3933
 msgid "Subkey: "
 msgstr "Подключ: "
 
 #. L10N: comes after the Name or aka if the key is invalid
 #. L10N: describes a subkey
-#: crypt-gpgme.c:3958 crypt-gpgme.c:4113
+#: crypt-gpgme.c:3984 crypt-gpgme.c:4139
 msgid "[Invalid]"
 msgstr "[Неправильное значение]"
 
 #. L10N: This is printed after "Key Type: " and looks like this:
 #. *       PGP, 2048 bit RSA
-#: crypt-gpgme.c:4010 crypt-gpgme.c:4169
+#: crypt-gpgme.c:4036 crypt-gpgme.c:4195
 #, c-format
 msgid "%s, %lu bit %s\n"
 msgstr "%s, %lu бит %s\n"
 
 #. L10N: value in Key Usage: field
-#: crypt-gpgme.c:4019 crypt-gpgme.c:4177
+#: crypt-gpgme.c:4045 crypt-gpgme.c:4203
 msgid "encryption"
 msgstr "шифрование"
 
-#: crypt-gpgme.c:4020 crypt-gpgme.c:4026 crypt-gpgme.c:4032 crypt-gpgme.c:4178
-#: crypt-gpgme.c:4183 crypt-gpgme.c:4188
+#: crypt-gpgme.c:4046 crypt-gpgme.c:4052 crypt-gpgme.c:4058 crypt-gpgme.c:4204
+#: crypt-gpgme.c:4209 crypt-gpgme.c:4214
 msgid ", "
 msgstr ", "
 
 #. L10N: value in Key Usage: field
-#: crypt-gpgme.c:4025 crypt-gpgme.c:4182
+#: crypt-gpgme.c:4051 crypt-gpgme.c:4208
 msgid "signing"
 msgstr "подпись"
 
 #. L10N: value in Key Usage: field
-#: crypt-gpgme.c:4031 crypt-gpgme.c:4187
+#: crypt-gpgme.c:4057 crypt-gpgme.c:4213
 msgid "certification"
 msgstr "сертификация"
 
 #. L10N: describes a subkey
-#: crypt-gpgme.c:4107
+#: crypt-gpgme.c:4133
 msgid "[Revoked]"
 msgstr "[Отозван]"
 
 #. L10N: describes a subkey
-#: crypt-gpgme.c:4119
+#: crypt-gpgme.c:4145
 msgid "[Expired]"
 msgstr "[Просрочен]"
 
 #. L10N: describes a subkey
-#: crypt-gpgme.c:4125
+#: crypt-gpgme.c:4151
 msgid "[Disabled]"
 msgstr "[Запрещён]"
 
-#: crypt-gpgme.c:4217
+#: crypt-gpgme.c:4243
 msgid "Collecting data..."
 msgstr "Сбор данных..."
 
-#: crypt-gpgme.c:4235
+#: crypt-gpgme.c:4261
 #, c-format
 msgid "Error finding issuer key: %s\n"
 msgstr "Ошибка поиска ключа издателя: %s\n"
 
-#: crypt-gpgme.c:4245
+#: crypt-gpgme.c:4271
 msgid "Error: certification chain too long - stopping here\n"
 msgstr "Ошибка: цепь сертификации слишком длинная - поиск прекращён\n"
 
-#: crypt-gpgme.c:4256 pgpkey.c:590
+#: crypt-gpgme.c:4282 pgpkey.c:611
 #, c-format
 msgid "Key ID: 0x%s"
 msgstr "Идентификатор ключа: 0x%s"
 
-#: crypt-gpgme.c:4374 crypt-gpgme.c:4427
+#: crypt-gpgme.c:4400 crypt-gpgme.c:4453
 #, c-format
 msgid "gpgme_op_keylist_start failed: %s"
 msgstr "Ошибка gpgme_op_keylist_start: %s"
 
-#: crypt-gpgme.c:4414 crypt-gpgme.c:4458 crypt-gpgme.c:5168
+#: crypt-gpgme.c:4440 crypt-gpgme.c:4491 crypt-gpgme.c:5204
 #, c-format
 msgid "gpgme_op_keylist_next failed: %s"
 msgstr "Ошибка gpgme_op_keylist_next: %s"
 
-#: crypt-gpgme.c:4529
+#: crypt-gpgme.c:4562
 msgid "All matching keys are marked expired/revoked."
 msgstr "Все подходящие ключи помечены как просроченные или отозванные."
 
-#: crypt-gpgme.c:4558 mutt_ssl.c:1306 mutt_ssl_gnutls.c:1068 pgpkey.c:519
+#: crypt-gpgme.c:4594 mutt_ssl.c:1354 mutt_ssl_gnutls.c:1068 pgpkey.c:540
 #: smime.c:458
 msgid "Exit  "
 msgstr "Выход "
 
-#: crypt-gpgme.c:4560 pgpkey.c:521 smime.c:460
+#: crypt-gpgme.c:4596 pgpkey.c:542 smime.c:460
 msgid "Select  "
 msgstr "Выбрать "
 
-#: crypt-gpgme.c:4563 pgpkey.c:524
+#: crypt-gpgme.c:4599 pgpkey.c:545
 msgid "Check key  "
 msgstr "Тест ключа "
 
-#: crypt-gpgme.c:4580
+#: crypt-gpgme.c:4616
 msgid "PGP and S/MIME keys matching"
 msgstr "PGP и S/MIME-ключи, соответствующие"
 
-#: crypt-gpgme.c:4582
+#: crypt-gpgme.c:4618
 msgid "PGP keys matching"
 msgstr "PGP-ключи, соответствующие"
 
-#: crypt-gpgme.c:4584
+#: crypt-gpgme.c:4620
 msgid "S/MIME keys matching"
 msgstr "S/MIME-ключи, соответствующие"
 
-#: crypt-gpgme.c:4586
+#: crypt-gpgme.c:4622
 msgid "keys matching"
 msgstr "ключи, соответствующие"
 
@@ -2097,54 +2097,54 @@ msgstr "ключи, соответствующие"
 #. %1$s is one of the previous four entries.
 #. %2$s is an address.
 #. e.g. "S/MIME keys matching <me@mutt.org>."
-#: crypt-gpgme.c:4593
+#: crypt-gpgme.c:4629
 #, c-format
 msgid "%s <%s>."
 msgstr "%s <%s>."
 
 #. L10N:
 #. e.g. 'S/MIME keys matching "Michael Elkins".'
-#: crypt-gpgme.c:4597
+#: crypt-gpgme.c:4633
 #, c-format
 msgid "%s \"%s\"."
 msgstr "%s \"%s\"."
 
-#: crypt-gpgme.c:4624 pgpkey.c:611
+#: crypt-gpgme.c:4660 pgpkey.c:632
 msgid "This key can't be used: expired/disabled/revoked."
 msgstr "Этот ключ не может быть использован: просрочен, запрещен или отозван."
 
-#: crypt-gpgme.c:4638 pgpkey.c:623 smime.c:491
+#: crypt-gpgme.c:4674 pgpkey.c:644 smime.c:491
 msgid "ID is expired/disabled/revoked."
 msgstr "ID просрочен, запрещен или отозван."
 
-#: crypt-gpgme.c:4646 pgpkey.c:627 smime.c:494
+#: crypt-gpgme.c:4682 pgpkey.c:648 smime.c:494
 msgid "ID has undefined validity."
 msgstr "Степень доверия для ID не определена."
 
-#: crypt-gpgme.c:4649 pgpkey.c:630
+#: crypt-gpgme.c:4685 pgpkey.c:651
 msgid "ID is not valid."
 msgstr "ID недействителен."
 
-#: crypt-gpgme.c:4652 pgpkey.c:633
+#: crypt-gpgme.c:4688 pgpkey.c:654
 msgid "ID is only marginally valid."
 msgstr "ID действителен только частично."
 
-#: crypt-gpgme.c:4661 pgpkey.c:637 smime.c:501
+#: crypt-gpgme.c:4697 pgpkey.c:658 smime.c:501
 #, c-format
 msgid "%s Do you really want to use the key?"
 msgstr "%s Использовать этот ключ?"
 
-#: crypt-gpgme.c:4728 crypt-gpgme.c:4844 pgpkey.c:844 pgpkey.c:971
+#: crypt-gpgme.c:4764 crypt-gpgme.c:4880 pgpkey.c:865 pgpkey.c:992
 #, c-format
 msgid "Looking for keys matching \"%s\"..."
 msgstr "Поиск ключей, соответствующих \"%s\"..."
 
-#: crypt-gpgme.c:5001 pgp.c:1422
+#: crypt-gpgme.c:5037 pgp.c:1422
 #, c-format
 msgid "Use keyID = \"%s\" for %s?"
 msgstr "Использовать ключ \"%s\" для %s?"
 
-#: crypt-gpgme.c:5054 pgp.c:1471 smime.c:826 smime.c:904
+#: crypt-gpgme.c:5090 pgp.c:1471 smime.c:826 smime.c:904
 #, c-format
 msgid "Enter keyID for %s: "
 msgstr "Введите идентификатор ключа для %s: "
@@ -2153,15 +2153,15 @@ msgstr "Введите идентификатор ключа для %s: "
 #. mutt_gpgme_select_secret_key() tries to list all secret keys to choose
 #. from.  This error is displayed if no results were found.
 #.
-#: crypt-gpgme.c:5177
+#: crypt-gpgme.c:5213
 msgid "No secret keys found"
 msgstr "Скретный ключ не найден"
 
-#: crypt-gpgme.c:5211 pgpkey.c:734
+#: crypt-gpgme.c:5247 pgpkey.c:755
 msgid "Please enter the key ID: "
 msgstr "Введите, пожалуйста, идентификатор ключа: "
 
-#: crypt-gpgme.c:5224
+#: crypt-gpgme.c:5260
 #, c-format
 msgid "Error exporting key: %s\n"
 msgstr "Ошибка экспорта ключа: %s\n"
@@ -2170,20 +2170,20 @@ msgstr "Ошибка экспорта ключа: %s\n"
 #. MIME description for exported (attached) keys.
 #. You can translate this entry to a non-ASCII string (it will be encoded),
 #. but it may be safer to keep it untranslated.
-#: crypt-gpgme.c:5244
+#: crypt-gpgme.c:5280
 #, c-format
 msgid "PGP Key 0x%s."
 msgstr "PGP-ключ 0x%s."
 
-#: crypt-gpgme.c:5286
+#: crypt-gpgme.c:5322
 msgid "GPGME: OpenPGP protocol not available"
 msgstr "GPGME: Протокол OpenPGP не доступен"
 
-#: crypt-gpgme.c:5294
+#: crypt-gpgme.c:5330
 msgid "GPGME: CMS protocol not available"
 msgstr "GPGME: Протокол CMS не доступен"
 
-#: crypt-gpgme.c:5334
+#: crypt-gpgme.c:5370
 msgid "S/MIME (s)ign, sign (a)s, (p)gp, (c)lear, or (o)ppenc mode off? "
 msgstr ""
 "S/MIME (s)подпись, (a)подпись как, (p)gp, (c)отказаться, отключить (o)ppenc? "
@@ -2192,20 +2192,20 @@ msgstr ""
 #. 'clear'.  Please use a corresponding letter in your language.
 #. Alternatively, you may duplicate the letter 'c' is translated to.
 #. This comment also applies to the five following letter sequences.
-#: crypt-gpgme.c:5339
+#: crypt-gpgme.c:5375
 msgid "sapfco"
 msgstr "sapfco"
 
-#: crypt-gpgme.c:5344
+#: crypt-gpgme.c:5380
 msgid "PGP (s)ign, sign (a)s, s/(m)ime, (c)lear, or (o)ppenc mode off? "
 msgstr ""
 "PGP (s)подпись, (a)подпись как, s/(m)ime, (c)отказаться, отключить (o)ppenc? "
 
-#: crypt-gpgme.c:5345
+#: crypt-gpgme.c:5381
 msgid "samfco"
 msgstr "samfco"
 
-#: crypt-gpgme.c:5357
+#: crypt-gpgme.c:5393
 msgid ""
 "S/MIME (e)ncrypt, (s)ign, sign (a)s, (b)oth, (p)gp, (c)lear, or (o)ppenc "
 "mode? "
@@ -2213,11 +2213,11 @@ msgstr ""
 "S/MIME (e)шифр, (s)подпись, (a)подпись как, (b)оба, (p)gp, (c)отказ, "
 "(o)ppenc? "
 
-#: crypt-gpgme.c:5358
+#: crypt-gpgme.c:5394
 msgid "esabpfco"
 msgstr "esabpfco"
 
-#: crypt-gpgme.c:5363
+#: crypt-gpgme.c:5399
 msgid ""
 "PGP (e)ncrypt, (s)ign, sign (a)s, (b)oth, s/(m)ime, (c)lear, or (o)ppenc "
 "mode? "
@@ -2225,33 +2225,33 @@ msgstr ""
 "PGP (e)шифр, (s)подпись, (a)подпись как, (b)оба, s/(m)ime, (c)отказ, "
 "(o)ppenc? "
 
-#: crypt-gpgme.c:5364
+#: crypt-gpgme.c:5400
 msgid "esabmfco"
 msgstr "esabmfco"
 
-#: crypt-gpgme.c:5375
+#: crypt-gpgme.c:5411
 msgid "S/MIME (e)ncrypt, (s)ign, sign (a)s, (b)oth, (p)gp or (c)lear? "
 msgstr ""
 "S/MIME (e)шифр, (s)подпись, (a)подпись как, (b)оба, (p)gp, (c)отказаться? "
 
-#: crypt-gpgme.c:5376
+#: crypt-gpgme.c:5412
 msgid "esabpfc"
 msgstr "esabpfc"
 
-#: crypt-gpgme.c:5381
+#: crypt-gpgme.c:5417
 msgid "PGP (e)ncrypt, (s)ign, sign (a)s, (b)oth, s/(m)ime or (c)lear? "
 msgstr ""
 "PGP (e)шифр, (s)подпись, (a)подпись как, (b)оба, s/(m)ime, (c)отказаться? "
 
-#: crypt-gpgme.c:5382
+#: crypt-gpgme.c:5418
 msgid "esabmfc"
 msgstr "esabmfc"
 
-#: crypt-gpgme.c:5540
+#: crypt-gpgme.c:5576
 msgid "Failed to verify sender"
 msgstr "Не удалось проверить отправителя"
 
-#: crypt-gpgme.c:5543
+#: crypt-gpgme.c:5579
 msgid "Failed to figure out sender"
 msgstr "Не удалось вычислить отправителя"
 
@@ -2339,7 +2339,7 @@ msgstr "%1$s %2$s/%3$s (%4$d%%)"
 msgid "%1$s %2$s (%3$d%%)"
 msgstr "%1$s %2$s (%3$d%%)"
 
-#: curs_lib.c:1039 mutt_socket.c:705 mutt_ssl.c:605
+#: curs_lib.c:1039 mutt_socket.c:707 mutt_ssl.c:622
 msgid "unknown error"
 msgstr "неизвестная ошибка"
 
@@ -2456,7 +2456,7 @@ msgid "Invalid message number."
 msgstr "Неверный номер сообщения."
 
 #. L10N: CHECK_ACL
-#: curs_main.c:1008 curs_main.c:2268 pager.c:2814
+#: curs_main.c:1008 curs_main.c:2268 pager.c:2816
 msgid "Cannot delete message(s)"
 msgstr "Не удалось удалить сообщения"
 
@@ -2482,7 +2482,7 @@ msgstr "Ограничиться сообщениями, соответству�
 msgid "To view all messages, limit to \"all\"."
 msgstr "Используйте \"all\" для просмотра всех сообщений."
 
-#: curs_main.c:1087 pager.c:2268
+#: curs_main.c:1087 pager.c:2270
 msgid "Quit Mutt?"
 msgstr "Выйти из Mutt?"
 
@@ -2491,7 +2491,7 @@ msgid "Tag messages matching: "
 msgstr "Пометить сообщения по образцу: "
 
 #. L10N: CHECK_ACL
-#: curs_main.c:1201 curs_main.c:2624 pager.c:3067
+#: curs_main.c:1201 curs_main.c:2624 pager.c:3069
 msgid "Cannot undelete message(s)"
 msgstr "Не удалось восстановить сообщения"
 
@@ -2575,11 +2575,11 @@ msgstr "Нет восстановленных сообщений."
 msgid "You are on the first message."
 msgstr "Это первое сообщение."
 
-#: curs_main.c:1797 menu.c:922 pager.c:2387 pattern.c:2102
+#: curs_main.c:1797 menu.c:922 pager.c:2389 pattern.c:2102
 msgid "Search wrapped to top."
 msgstr "Достигнут конец; продолжаем поиск с начала."
 
-#: curs_main.c:1806 pager.c:2409 pattern.c:2113
+#: curs_main.c:1806 pager.c:2411 pattern.c:2113
 msgid "Search wrapped to bottom."
 msgstr "Достигнуто начало; продолжаем поиск с конца."
 
@@ -2605,7 +2605,7 @@ msgid "Cannot flag message"
 msgstr "Не удалось пометить сообщение"
 
 #. L10N: CHECK_ACL
-#: curs_main.c:1915 pager.c:3030
+#: curs_main.c:1915 pager.c:3032
 msgid "Cannot toggle new"
 msgstr "Не удалось переключить флаг \"новое\""
 
@@ -2622,7 +2622,7 @@ msgid "Thread contains unread messages."
 msgstr "В дискуссии присутствуют непрочитанные сообщения."
 
 #. L10N: CHECK_ACL
-#: curs_main.c:2224 pager.c:2781
+#: curs_main.c:2224 pager.c:2783
 msgid "Cannot delete message"
 msgstr "Не удалось удалить сообщение"
 
@@ -2633,7 +2633,7 @@ msgstr "Не удалось отредактировать сообщение"
 
 #. L10N: This is displayed when the x-label on one or more
 #. * messages is edited.
-#: curs_main.c:2342 pager.c:3118
+#: curs_main.c:2342 pager.c:3120
 #, c-format
 msgid "%d labels changed."
 msgstr "Метки были изменены: %d"
@@ -2641,7 +2641,7 @@ msgstr "Метки были изменены: %d"
 #. L10N: This is displayed when editing an x-label, but no messages
 #. * were updated.  Possibly due to canceling at the prompt or if the new
 #. * label is the same as the old label.
-#: curs_main.c:2349 pager.c:3122
+#: curs_main.c:2349 pager.c:3124
 msgid "No labels changed."
 msgstr "Ни одна метка не была изменена."
 
@@ -2678,7 +2678,7 @@ msgid "No message ID to macro."
 msgstr "Нет Message-ID для создания макроса."
 
 #. L10N: CHECK_ACL
-#: curs_main.c:2594 pager.c:3050
+#: curs_main.c:2594 pager.c:3052
 msgid "Cannot undelete message"
 msgstr "Не удалось восстановить сообщение"
 
@@ -2705,10 +2705,21 @@ msgstr ""
 "~p              напечатать это сообщение\n"
 
 #: edit.c:53
+#, fuzzy
+#| msgid ""
+#| "~q              write file and quit editor\n"
+#| "~r file         read a file into the editor\n"
+#| "~t users        add users to the To: field\n"
+#| "~u              recall the previous line\n"
+#| "~v              edit message with the $visual editor\n"
+#| "~w file         write message to file\n"
+#| "~x              abort changes and quit editor\n"
+#| "~?              this message\n"
+#| ".               on a line by itself ends input\n"
 msgid ""
 "~q              write file and quit editor\n"
 "~r file         read a file into the editor\n"
-"~t users        add users to the To: field\n"
+"~t users        add addresses to the To: field\n"
 "~u              recall the previous line\n"
 "~v              edit message with the $visual editor\n"
 "~w file         write message to file\n"
@@ -2925,7 +2936,7 @@ msgstr "(используйте \"%s\" для просмотра этой час
 msgid "(need 'view-attachments' bound to key!)"
 msgstr "(функция view-attachments не назначена ни одной клавише!)"
 
-#: headers.c:211
+#: headers.c:216
 #, c-format
 msgid "%s: unable to attach file"
 msgstr "%s: не удалось вложить файл"
@@ -3007,7 +3018,7 @@ msgstr "unhook: неизвестный тип события: %s"
 msgid "unhook: Can't delete a %s from within a %s."
 msgstr "unhook: Невозможно удалить %s из команды %s."
 
-#: imap/auth.c:115 pop_auth.c:652 smtp.c:642
+#: imap/auth.c:115 pop_auth.c:652 smtp.c:644
 msgid "No authenticators available"
 msgstr "Нет доступных методов аутентификации."
 
@@ -3051,7 +3062,7 @@ msgstr "Регистрация не удалась."
 #. %s is the authentication type, such as XOAUTH2 or OAUTHBEARER
 #.
 #: imap/auth_oauth.c:39 imap/auth_sasl.c:108 imap/auth_sasl_gnu.c:54
-#: pop_auth.c:234 pop_auth.c:452 smtp.c:680 smtp.c:775 smtp.c:881
+#: pop_auth.c:234 pop_auth.c:452 smtp.c:682 smtp.c:777 smtp.c:883
 #, c-format
 msgid "Authenticating (%s)..."
 msgstr "Аутентификация (%s)..."
@@ -3068,7 +3079,7 @@ msgstr "Ошибка %s-аутентификации."
 msgid "SASL authentication failed."
 msgstr "Ошибка SASL-аутентификации."
 
-#: imap/browse.c:60 imap/imap.c:804
+#: imap/browse.c:60 imap/imap.c:800
 #, c-format
 msgid "%s is an invalid IMAP path"
 msgstr "Неверно указано имя IMAP-ящика: %s"
@@ -3136,27 +3147,27 @@ msgstr "Почтовый ящик %s@%s закрыт"
 msgid "CREATE failed: %s"
 msgstr "Не удалось выполнить команду CREATE: %s"
 
-#: imap/imap.c:199
+#: imap/imap.c:198
 #, c-format
 msgid "Closing connection to %s..."
 msgstr "Закрытие соединения с сервером %s..."
 
 # "mutt не поддерживает версию протокола, используемый на этом сервере"
-#: imap/imap.c:348
+#: imap/imap.c:347
 msgid "This IMAP server is ancient. Mutt does not work with it."
 msgstr ""
 "Этот IMAP-сервер использует устаревший протокол. Mutt не сможет работать с "
 "ним."
 
-#: imap/imap.c:498 pop_lib.c:296 smtp.c:524
+#: imap/imap.c:497 pop_lib.c:296 smtp.c:526
 msgid "Secure connection with TLS?"
 msgstr "Использовать безопасное TLS-соединение?"
 
-#: imap/imap.c:508 pop_lib.c:316 smtp.c:536
+#: imap/imap.c:507 pop_lib.c:316 smtp.c:538
 msgid "Could not negotiate TLS connection"
 msgstr "Не удалось установить TLS-соединение"
 
-#: imap/imap.c:524 imap/imap.c:542 pop_lib.c:337
+#: imap/imap.c:523 imap/imap.c:541 pop_lib.c:337
 msgid "Encrypted connection unavailable"
 msgstr "Зашифрованное соединение не доступно"
 
@@ -3164,7 +3175,7 @@ msgstr "Зашифрованное соединение не доступно"
 #. Message displayed when IMAP connection is lost and Mutt
 #. tries to reconnect.
 #.
-#: imap/imap.c:592 imap/imap.c:622
+#: imap/imap.c:591 imap/imap.c:621
 msgid "Trying to reconnect..."
 msgstr "Попытка восстановить соединение..."
 
@@ -3173,7 +3184,7 @@ msgstr "Попытка восстановить соединение..."
 #. tries to reconnect but fails.  Mutt will try imap_reconnect_tries times
 #. and sleep imap_reconnect_sleep seconds between each retry.
 #.
-#: imap/imap.c:611
+#: imap/imap.c:610
 #, c-format
 msgid "Reconnect failed. Sleeping %d seconds."
 msgstr "Не удалось восстановить соединение. Ожидание %d с."
@@ -3182,91 +3193,91 @@ msgstr "Не удалось восстановить соединение. Ож�
 #. Message when Mutt tries to reconnect to an IMAP mailbox but is
 #. unable to.
 #.
-#: imap/imap.c:719
+#: imap/imap.c:715
 msgid "Reconnect failed.  Mailbox closed."
 msgstr "Не удалось восстановить соединение. Почтовый ящик закрыт."
 
 #. L10N:
 #. Message when Mutt reconnects to an IMAP mailbox after a fatal error.
 #.
-#: imap/imap.c:730
+#: imap/imap.c:726
 msgid "Reconnect succeeded."
 msgstr "Соединение восстановлено."
 
-#: imap/imap.c:837
+#: imap/imap.c:833
 #, c-format
 msgid "Selecting %s..."
 msgstr "Выбирается %s..."
 
-#: imap/imap.c:1019
+#: imap/imap.c:1014
 msgid "Error opening mailbox"
 msgstr "Ошибка открытия почтового ящика"
 
-#: imap/imap.c:1076 imap/imap.c:2618 imap/message.c:1583 muttlib.c:2056
+#: imap/imap.c:1071 imap/imap.c:2583 imap/message.c:1581 muttlib.c:2069
 #, c-format
 msgid "Create %s?"
 msgstr "Создать %s?"
 
-#: imap/imap.c:1507
+#: imap/imap.c:1502
 msgid "Expunge failed"
 msgstr "Не удалось очистить почтовый ящик"
 
-#: imap/imap.c:1520
+#: imap/imap.c:1515
 #, c-format
 msgid "Marking %d messages deleted..."
 msgstr "%d сообщений помечаются как удаленные..."
 
-#: imap/imap.c:1577
+#: imap/imap.c:1547
 #, c-format
 msgid "Saving changed messages... [%d/%d]"
 msgstr "Сохранение изменённых сообщений... [%d/%d]"
 
-#: imap/imap.c:1658
+#: imap/imap.c:1623
 msgid "Error saving flags. Close anyway?"
 msgstr "Ошибка сохранения флагов. Закрыть почтовый ящик?"
 
-#: imap/imap.c:1666
+#: imap/imap.c:1631
 msgid "Error saving flags"
 msgstr "Ошибка сохранения флагов"
 
-#: imap/imap.c:1690
+#: imap/imap.c:1655
 msgid "Expunging messages from server..."
 msgstr "Удаление сообщений с сервера..."
 
-#: imap/imap.c:1696
+#: imap/imap.c:1661
 msgid "imap_sync_mailbox: EXPUNGE failed"
 msgstr "imap_sync_mailbox: ошибка выполнения команды EXPUNGE"
 
-#: imap/imap.c:2239
+#: imap/imap.c:2203
 #, c-format
 msgid "Header search without header name: %s"
 msgstr "Не указано имя заголовка при поиске заголовка: %s"
 
-#: imap/imap.c:2314
+#: imap/imap.c:2279
 msgid "Bad mailbox name"
 msgstr "Недопустимое имя почтового ящика"
 
-#: imap/imap.c:2333
+#: imap/imap.c:2298
 #, c-format
 msgid "Subscribing to %s..."
 msgstr "Подключение к %s..."
 
-#: imap/imap.c:2335
+#: imap/imap.c:2300
 #, c-format
 msgid "Unsubscribing from %s..."
 msgstr "Отключение от %s..."
 
-#: imap/imap.c:2345
+#: imap/imap.c:2310
 #, c-format
 msgid "Subscribed to %s"
 msgstr "Подключено к %s"
 
-#: imap/imap.c:2347
+#: imap/imap.c:2312
 #, c-format
 msgid "Unsubscribed from %s"
 msgstr "Отключено от %s"
 
-#: imap/imap.c:2603 imap/message.c:1547
+#: imap/imap.c:2568 imap/message.c:1545
 #, c-format
 msgid "Copying %d messages to %s..."
 msgstr "%d сообщений копируются в %s..."
@@ -3298,43 +3309,43 @@ msgstr "Получение обновлений флагов..."
 #. a quick sanity check.  If that fails, Mutt reopens the mailbox
 #. using a normal download.
 #.
-#: imap/message.c:822
+#: imap/message.c:820
 msgid "QRESYNC failed.  Reopening mailbox."
 msgstr "Не удалось выполнить QRESYNC. Повторное открытие почтового ящика."
 
-#: imap/message.c:877
+#: imap/message.c:875
 msgid "Unable to fetch headers from this IMAP server version."
 msgstr "Получение списка заголовков не поддерживается этим IMAP-сервером."
 
-#: imap/message.c:890
+#: imap/message.c:888
 #, c-format
 msgid "Could not create temporary file %s"
 msgstr "Не удалось создать временный файл %s"
 
-#: imap/message.c:898 pop.c:310
+#: imap/message.c:896 pop.c:310
 msgid "Fetching message headers..."
 msgstr "Получение заголовков сообщений..."
 
-#: imap/message.c:1114 imap/message.c:1193 pop.c:623
+#: imap/message.c:1112 imap/message.c:1191 pop.c:631
 msgid "Fetching message..."
 msgstr "Получение сообщения..."
 
-#: imap/message.c:1178 pop.c:618
+#: imap/message.c:1176 pop.c:626
 msgid "The message index is incorrect. Try reopening the mailbox."
 msgstr ""
 "Нумерация сообщений изменилась. Требуется повторно открыть почтовый ящик."
 
 # или "на сервер" убрать??
-#: imap/message.c:1362
+#: imap/message.c:1360
 msgid "Uploading message..."
 msgstr "Сообщение загружается на сервер..."
 
-#: imap/message.c:1551
+#: imap/message.c:1549
 #, c-format
 msgid "Copying message %d to %s..."
 msgstr "Сообщение %d копируется в %s..."
 
-#: imap/util.c:502
+#: imap/util.c:523
 msgid "Continue?"
 msgstr "Продолжить?"
 
@@ -3551,7 +3562,7 @@ msgstr "слишком мало аргументов"
 #. %d is the date and time of the message
 #. %n is the author's real name (or address if missing)
 #.
-#: init.h:409
+#: init.h:410
 #, c-format
 msgid "On %d, %n wrote:"
 msgstr "On %d, %n wrote:"
@@ -3559,14 +3570,14 @@ msgstr "On %d, %n wrote:"
 #. L10N:
 #. $compose_format default value
 #.
-#: init.h:688
+#: init.h:689
 msgid "-- Mutt: Compose  [Approx. msg size: %l   Atts: %a]%>-"
 msgstr "-- Mutt: Создание сообщения  [Прибл. размер: %l   Вложения: %a]%>-"
 
 #. L10N:
 #. $forward_attribution_intro default value
 #.
-#: init.h:1330
+#: init.h:1331
 #, c-format
 msgid "----- Forwarded message from %f -----"
 msgstr "----- Forwarded message from %f -----"
@@ -3574,7 +3585,7 @@ msgstr "----- Forwarded message from %f -----"
 #. L10N:
 #. $forward_attribution_trailer default value
 #.
-#: init.h:1341
+#: init.h:1342
 msgid "----- End forwarded message -----"
 msgstr "----- End forwarded message -----"
 
@@ -3600,7 +3611,7 @@ msgstr "----- End forwarded message -----"
 #. can interfere with testing, so be sure to test with $header_cache
 #. unset.
 #.
-#: init.h:3305
+#: init.h:3327
 msgid "^(re)(\\[[0-9]+\\])*:[ \t]*"
 msgstr "^(re|ha|на)(\\[[0-9]+\\])*:[ \t]*"
 
@@ -3609,7 +3620,7 @@ msgstr "^(re|ha|на)(\\[[0-9]+\\])*:[ \t]*"
 #. See the documentation for this option for more information about all the
 #. expandos used.
 #.
-#: init.h:4526
+#: init.h:4548
 msgid ""
 "-%r-Mutt: %f [Msgs:%?M?%M/?%m%?n? New:%n?%?o? Old:%o?%?d? Del:%d?%?F? Flag:"
 "%F?%?t? Tag:%t?%?p? Post:%p?%?b? Inc:%b?%?B? Back:%B?%?l? %l?]---(%s/%?T?%T/?"
@@ -3645,7 +3656,7 @@ msgstr ""
 #. it will follow up with "AIL", printing "MAIL".  Otherwise it will
 #. follow up with "ail", printing "Mail".
 #.
-#: init.h:4765
+#: init.h:4787
 msgid "M%?n?AIL&ail?"
 msgstr "M%?n?AIL&ail?"
 
@@ -3655,7 +3666,7 @@ msgstr "M%?n?AIL&ail?"
 #. See the L10N comments about $ts_icon_format for more information about the
 #. expandos and the "if" "then" "else" format used.
 #.
-#: init.h:4785
+#: init.h:4807
 msgid "Mutt with %?m?%m messages&no messages?%?n? [%n NEW]?"
 msgstr "Mutt: %?m?сообщения: %m&нет сообщений?%?n? [НОВЫЕ: %n]?"
 
@@ -3946,24 +3957,24 @@ msgstr ""
 msgid "Error initializing terminal."
 msgstr "Ошибка инициализации терминала."
 
-#: main.c:774
+#: main.c:771
 #, c-format
 msgid "Debugging at level %d.\n"
 msgstr "Отладка на уровне %d.\n"
 
-#: main.c:776
+#: main.c:773
 msgid "DEBUG was not defined during compilation.  Ignored.\n"
 msgstr "Символ DEBUG не был определён при компиляции.  Игнорируется.\n"
 
-#: main.c:1023
+#: main.c:1020
 msgid "Failed to parse mailto: link\n"
 msgstr "Не удалось распознать ссылку mailto:\n"
 
-#: main.c:1038 main.c:1326
+#: main.c:1035 main.c:1325
 msgid "No recipients specified.\n"
 msgstr "Адресаты не указаны.\n"
 
-#: main.c:1068
+#: main.c:1065
 msgid "Cannot use -E flag with stdin\n"
 msgstr "Невозможно использовать ключ -E с stdin\n"
 
@@ -3971,77 +3982,77 @@ msgstr "Невозможно использовать ключ -E с stdin\n"
 #. Error when using -H command line argument, but reading the draft
 #. file fails for some reason.
 #.
-#: main.c:1175
+#: main.c:1174
 msgid "Cannot parse draft file\n"
 msgstr "Не удалось распознать файл черновика\n"
 
-#: main.c:1246
+#: main.c:1245
 #, c-format
 msgid "%s: unable to attach file.\n"
 msgstr "%s: не удалось вложить файл.\n"
 
-#: main.c:1343
+#: main.c:1342
 msgid "No mailbox with new mail."
 msgstr "Нет почтовых ящиков с новой почтой."
 
-#: main.c:1357
+#: main.c:1356
 msgid "No incoming mailboxes defined."
 msgstr "Не определено ни одного почтового ящика со входящими письмами."
 
-#: main.c:1385
+#: main.c:1384
 msgid "Mailbox is empty."
 msgstr "Почтовый ящик пуст."
 
-#: mbox.c:130 mbox.c:294 mh.c:1298 mx.c:656
+#: mbox.c:130 mbox.c:297 mh.c:1268 mx.c:656
 #, c-format
 msgid "Reading %s..."
 msgstr "Читается %s..."
 
-#: mbox.c:168 mbox.c:226 mbox.c:443
+#: mbox.c:171 mbox.c:229 mbox.c:446
 msgid "Mailbox is corrupt!"
 msgstr "Почтовый ящик поврежден!"
 
-#: mbox.c:525
+#: mbox.c:528
 #, c-format
 msgid "Couldn't lock %s\n"
 msgstr "Не удалось заблокировать %s\n"
 
-#: mbox.c:571 mbox.c:586
+#: mbox.c:574 mbox.c:589
 msgid "Can't write message"
 msgstr "Ошибка записи сообщения"
 
-#: mbox.c:827
+#: mbox.c:830
 msgid "Mailbox was corrupted!"
 msgstr "Почтовый ящик был поврежден!"
 
-#: mbox.c:910 mbox.c:1166
+#: mbox.c:913 mbox.c:1169
 msgid "Fatal error!  Could not reopen mailbox!"
 msgstr "Критическая ошибка!  Не удалось заново открыть почтовый ящик!"
 
-#: mbox.c:962
+#: mbox.c:965
 msgid "sync: mbox modified, but no modified messages! (report this bug)"
 msgstr "sync: почтовый ящик изменен, но измененные сообщения отсутствуют!"
 
 #. L10N: Displayed before/as a mailbox is being synced
-#: mbox.c:985 mh.c:2007 mx.c:762
+#: mbox.c:988 mh.c:1971 mx.c:762
 #, c-format
 msgid "Writing %s..."
 msgstr "Пишется %s..."
 
-#: mbox.c:1116
+#: mbox.c:1119
 msgid "Committing changes..."
 msgstr "Сохранение изменений..."
 
-#: mbox.c:1150
+#: mbox.c:1153
 #, c-format
 msgid "Write failed!  Saved partial mailbox to %s"
 msgstr "Запись не удалась!  Неполный почтовый ящик сохранен в %s"
 
-#: mbox.c:1225
+#: mbox.c:1228
 msgid "Could not reopen mailbox!"
 msgstr "Не удалось заново открыть почтовый ящик!"
 
-#: mbox.c:1254
+#: mbox.c:1257
 msgid "Reopening mailbox..."
 msgstr "Повторное открытие почтового ящика..."
 
@@ -4074,15 +4085,15 @@ msgstr "Вы уже на первой странице."
 msgid "You are on the last page."
 msgstr "Вы уже на последней странице."
 
-#: menu.c:896 pager.c:2432 pattern.c:2034
+#: menu.c:896 pager.c:2434 pattern.c:2034
 msgid "Search for: "
 msgstr "Поиск: "
 
-#: menu.c:896 pager.c:2432 pattern.c:2034
+#: menu.c:896 pager.c:2434 pattern.c:2034
 msgid "Reverse search for: "
 msgstr "Обратный поиск: "
 
-#: menu.c:940 pager.c:2384 pager.c:2406 pager.c:2527 pattern.c:2156
+#: menu.c:940 pager.c:2386 pager.c:2408 pager.c:2529 pattern.c:2156
 msgid "Not found."
 msgstr "Не найдено."
 
@@ -4102,16 +4113,16 @@ msgstr "Для диалогов переход по номеру сообщен�
 msgid "Tagging is not supported."
 msgstr "Возможность пометки не поддерживается."
 
-#: mh.c:1278
+#: mh.c:1248
 #, c-format
 msgid "Scanning %s..."
 msgstr "Просматривается %s..."
 
-#: mh.c:1622 mh.c:1719
+#: mh.c:1592 mh.c:1689
 msgid "Could not flush message to disk"
 msgstr "Не удалось сохранить сообщение на диске"
 
-#: mh.c:1673
+#: mh.c:1643
 msgid "_maildir_commit_message(): unable to set time on file"
 msgstr "_maildir_commit_message(): не удалось установить время файла"
 
@@ -4166,7 +4177,9 @@ msgid "Error setting SASL external security strength"
 msgstr "SASL: ошибка установки уровня внешней безопасности"
 
 #: mutt_sasl.c:266
-msgid "Error setting SASL external user name"
+#, fuzzy
+#| msgid "Error setting SASL external user name"
+msgid "Error setting SASL external username"
 msgstr "SASL: ошибка установки внешнего имени пользователя"
 
 #: mutt_socket.c:187
@@ -4174,49 +4187,49 @@ msgstr "SASL: ошибка установки внешнего имени пол
 msgid "Connection to %s closed"
 msgstr "Соединение с %s закрыто"
 
-#: mutt_socket.c:338
+#: mutt_socket.c:340
 msgid "SSL is unavailable."
 msgstr "SSL-протокол недоступен."
 
-#: mutt_socket.c:370
+#: mutt_socket.c:372
 msgid "Preconnect command failed."
 msgstr "Команда, предшествующая соединению, завершилась с ошибкой."
 
-#: mutt_socket.c:490 mutt_socket.c:513
+#: mutt_socket.c:492 mutt_socket.c:515
 #, c-format
 msgid "Error talking to %s (%s)"
 msgstr "Ошибка при взаимодействии с %s (%s)"
 
-#: mutt_socket.c:597 mutt_socket.c:656
+#: mutt_socket.c:599 mutt_socket.c:658
 #, c-format
 msgid "Bad IDN \"%s\"."
 msgstr "Некорректный IDN \"%s\"."
 
-#: mutt_socket.c:605 mutt_socket.c:664
+#: mutt_socket.c:607 mutt_socket.c:666
 #, c-format
 msgid "Looking up %s..."
 msgstr "Определяется адрес сервера %s..."
 
-#: mutt_socket.c:615 mutt_socket.c:674
+#: mutt_socket.c:617 mutt_socket.c:676
 #, c-format
 msgid "Could not find the host \"%s\""
 msgstr "Не удалось определить адрес сервера \"%s\""
 
-#: mutt_socket.c:621 mutt_socket.c:680
+#: mutt_socket.c:623 mutt_socket.c:682
 #, c-format
 msgid "Connecting to %s..."
 msgstr "Устанавливается соединение с %s..."
 
-#: mutt_socket.c:704
+#: mutt_socket.c:706
 #, c-format
 msgid "Could not connect to %s (%s)."
 msgstr "Не удалось установить соединение с %s (%s)."
 
-#: mutt_ssl.c:227
+#: mutt_ssl.c:244
 msgid "Unable to create SSL context"
 msgstr "Не удалось создать SSL контекст"
 
-#: mutt_ssl.c:277
+#: mutt_ssl.c:294
 msgid "Warning: error enabling ssl_verify_partial_chains"
 msgstr "Предупреждение: ошибка влкючения ssl_verify_partial_chains"
 
@@ -4225,41 +4238,41 @@ msgstr "Предупреждение: ошибка влкючения ssl_verify
 #. confirming STARTTLS.  This warns the user that something
 #. weird is going on.
 #.
-#: mutt_ssl.c:332 mutt_ssl_gnutls.c:231
+#: mutt_ssl.c:349 mutt_ssl_gnutls.c:231
 msgid "Warning: clearing unexpected server data before TLS negotiation"
 msgstr ""
 "Предупреждение: очистка неожиданных данных сервера перед согласованием TLS"
 
-#: mutt_ssl.c:397
+#: mutt_ssl.c:414
 msgid "Failed to find enough entropy on your system"
 msgstr "Недостаточно энтропии"
 
-#: mutt_ssl.c:426
+#: mutt_ssl.c:443
 #, c-format
 msgid "Filling entropy pool: %s...\n"
 msgstr "Накопление энтропии: %s...\n"
 
-#: mutt_ssl.c:434
+#: mutt_ssl.c:451
 #, c-format
 msgid "%s has insecure permissions!"
 msgstr "%s имеет небезопасный режим доступа!"
 
-#: mutt_ssl.c:450
+#: mutt_ssl.c:467
 msgid "SSL disabled due to the lack of entropy"
 msgstr "Использование SSL-протокола невозможно из-за недостатка энтропии"
 
 #. L10N: This is a warning when trying to set the host name for
 #. * TLS Server Name Indication (SNI).  This allows the server to present
 #. * the correct certificate if it supports multiple hosts.
-#: mutt_ssl.c:588 mutt_ssl_gnutls.c:472
+#: mutt_ssl.c:605 mutt_ssl_gnutls.c:472
 msgid "Warning: unable to set TLS SNI host name"
 msgstr "Предупреждение: не удалось установить имя хоста TLS SNI"
 
-#: mutt_ssl.c:599
+#: mutt_ssl.c:616
 msgid "I/O error"
 msgstr "ошибка ввода/вывода"
 
-#: mutt_ssl.c:608
+#: mutt_ssl.c:625
 #, c-format
 msgid "SSL failed: %s"
 msgstr "Не удалось установить SSL-соединение: %s"
@@ -4268,87 +4281,87 @@ msgstr "Не удалось установить SSL-соединение: %s"
 #. %1$s is version (e.g. "TLSv1.2")
 #. %2$s is cipher_version (e.g. "TLSv1/SSLv3")
 #. %3$s is cipher_name (e.g. "ECDHE-RSA-AES128-GCM-SHA256")
-#: mutt_ssl.c:618
+#: mutt_ssl.c:635
 #, c-format
 msgid "%s connection using %s (%s)"
 msgstr "%s соединение; шифрование %s (%s)"
 
-#: mutt_ssl.c:744
-msgid "Unknown"
-msgstr "Неизвестно"
-
-#: mutt_ssl.c:757 mutt_ssl_gnutls.c:660
+#: mutt_ssl.c:795 mutt_ssl_gnutls.c:660
 #, c-format
 msgid "[unable to calculate]"
 msgstr "[ошибка вычислений]"
 
-#: mutt_ssl.c:775 mutt_ssl_gnutls.c:683
+#: mutt_ssl.c:813 mutt_ssl_gnutls.c:683
 msgid "[invalid date]"
 msgstr "[недопустимая дата]"
 
-#: mutt_ssl.c:844
+#: mutt_ssl.c:887
 msgid "Server certificate is not yet valid"
 msgstr "Сертификат все еще недействителен"
 
-#: mutt_ssl.c:854
+#: mutt_ssl.c:898
 msgid "Server certificate has expired"
 msgstr "Срок действия сертификата истек"
 
-#: mutt_ssl.c:1001 mutt_ssl.c:1046
+#: mutt_ssl.c:1046 mutt_ssl.c:1087
 #, c-format
 msgid "certificate owner does not match hostname %s"
 msgstr "владелец сертификата не соответствует имени хоста %s"
 
-#: mutt_ssl.c:1012
+#: mutt_ssl.c:1057
 msgid "cannot get certificate subject"
 msgstr "не удалось получить subject сертификата"
 
-#: mutt_ssl.c:1022 mutt_ssl.c:1031
+#: mutt_ssl.c:1065
 msgid "cannot get certificate common name"
 msgstr "не удалось получить common name сертификата"
 
-#: mutt_ssl.c:1151
+#: mutt_ssl.c:1192
 #, c-format
 msgid "Certificate host check failed: %s"
 msgstr "Не удалось выполнить проверку хоста сертификата: %s"
 
-#: mutt_ssl.c:1212 mutt_ssl_gnutls.c:882
+#: mutt_ssl.c:1253 mutt_ssl_gnutls.c:882
 msgid "Untrusted server certificate"
 msgstr "Недоверенный сертификат сервера"
 
-#: mutt_ssl.c:1221 mutt_ssl_gnutls.c:937
+#: mutt_ssl.c:1263 mutt_ssl_gnutls.c:937
 msgid "This certificate belongs to:"
 msgstr "Данный сертификат принадлежит:"
 
-#: mutt_ssl.c:1230 mutt_ssl_gnutls.c:979
+#: mutt_ssl.c:1269 mutt_ssl.c:1280
+msgid "Unknown"
+msgstr "Неизвестно"
+
+#: mutt_ssl.c:1274 mutt_ssl_gnutls.c:979
 msgid "This certificate was issued by:"
 msgstr "Данный сертификат был выдан:"
 
-#: mutt_ssl.c:1239 mutt_ssl_gnutls.c:992
+#: mutt_ssl.c:1287 mutt_ssl_gnutls.c:992
 msgid "This certificate is valid"
 msgstr "Данный сертификат действителен"
 
-#: mutt_ssl.c:1240 mutt_ssl_gnutls.c:995
+#: mutt_ssl.c:1288 mutt_ssl_gnutls.c:995
 #, c-format
 msgid "   from %s"
 msgstr "      с %s"
 
-#: mutt_ssl.c:1243 mutt_ssl_gnutls.c:1000
+#: mutt_ssl.c:1291 mutt_ssl_gnutls.c:1000
 #, c-format
 msgid "     to %s"
 msgstr "     по %s"
 
-#: mutt_ssl.c:1250 mutt_ssl_gnutls.c:1007
+#: mutt_ssl.c:1298 mutt_ssl_gnutls.c:1007
 #, c-format
 msgid "SHA1 Fingerprint: %s"
 msgstr "SHA1-отпечаток: %s"
 
-#: mutt_ssl.c:1256 mutt_ssl.c:1259 mutt_ssl_gnutls.c:1013
+#: mutt_ssl.c:1304 mutt_ssl.c:1307 mutt_ssl_gnutls.c:1013
 #: mutt_ssl_gnutls.c:1016
 msgid "SHA256 Fingerprint: "
 msgstr "SHA256-отпечаток: "
 
-#: mutt_ssl.c:1263 mutt_ssl_gnutls.c:1037
+#: mutt_ssl.c:1311 mutt_ssl_gnutls.c:1037
 #, c-format
 msgid "SSL Certificate check (certificate %d of %d in chain)"
 msgstr "Проверка SSL-сертификата (сертификат %d из %d в цепочке)"
@@ -4359,31 +4372,31 @@ msgstr "Проверка SSL-сертификата (сертификат %d и�
 #. * These prompts are the interactive certificate confirmation prompts for
 #. * an OpenSSL connection.
 #.
-#: mutt_ssl.c:1289
+#: mutt_ssl.c:1337
 msgid "roas"
 msgstr "roas"
 
-#: mutt_ssl.c:1293
+#: mutt_ssl.c:1341
 msgid "(r)eject, accept (o)nce, (a)ccept always, (s)kip"
 msgstr "(r)отвергнуть, (o)принять, (a)принять и сохранить, (s)пропустить"
 
-#: mutt_ssl.c:1295 mutt_ssl_gnutls.c:1046
+#: mutt_ssl.c:1343 mutt_ssl_gnutls.c:1046
 msgid "(r)eject, accept (o)nce, (a)ccept always"
 msgstr "(r)отвергнуть, (o)принять, (a)принять и сохранить"
 
-#: mutt_ssl.c:1300
+#: mutt_ssl.c:1348
 msgid "(r)eject, accept (o)nce, (s)kip"
 msgstr "(r)отвергнуть, (o)принять, (s)пропустить"
 
-#: mutt_ssl.c:1302 mutt_ssl_gnutls.c:1057
+#: mutt_ssl.c:1350 mutt_ssl_gnutls.c:1057
 msgid "(r)eject, accept (o)nce"
 msgstr "(r)отвергнуть, (o)принять"
 
-#: mutt_ssl.c:1340 mutt_ssl_gnutls.c:1120
+#: mutt_ssl.c:1388 mutt_ssl_gnutls.c:1120
 msgid "Warning: Couldn't save certificate"
 msgstr "Предупреждение: не удалось сохранить сертификат"
 
-#: mutt_ssl.c:1345 mutt_ssl_gnutls.c:1125
+#: mutt_ssl.c:1393 mutt_ssl_gnutls.c:1125
 msgid "Certificate saved"
 msgstr "Сертификат сохранен"
 
@@ -4395,7 +4408,7 @@ msgstr "Сертификат сохранен"
 #. When using a $ssl_client_cert, GNUTLS may prompt for the password
 #. to decrypt the cert.  %s is the hostname.
 #.
-#: mutt_ssl.c:1406 mutt_ssl_gnutls.c:1284
+#: mutt_ssl.c:1454 mutt_ssl_gnutls.c:1284
 #, c-format
 msgid "Password for %s client cert: "
 msgstr "Пароль для сертификата клиента %s: "
@@ -4503,7 +4516,7 @@ msgstr "Ошибка туннеля при взаимодействии с %s: %
 #. *   "%%%d"  which would generate "%32"
 #. *   "%d %%" which would generate "32 %"
 #.
-#: muttlib.c:1224
+#: muttlib.c:1215
 #, c-format
 msgid "%d%%"
 msgstr "%d%%"
@@ -4511,43 +4524,43 @@ msgstr "%d%%"
 #. L10N:
 #. Means "The path you specified as the destination file is a directory."
 #. See the msgid "Save to file: " (alias.c, recvattach.c)
-#: muttlib.c:1306
+#: muttlib.c:1297
 msgid "File is a directory, save under it? [(y)es, (n)o, (a)ll]"
 msgstr "Указанный файл -- это каталог. Сохранить в нем?[(y)да, (n)нет, (a)все]"
 
-#: muttlib.c:1306
+#: muttlib.c:1297
 msgid "yna"
 msgstr "yna"
 
 #. L10N:
 #. Means "The path you specified as the destination file is a directory."
 #. See the msgid "Save to file: " (alias.c, recvattach.c)
-#: muttlib.c:1325
+#: muttlib.c:1316
 msgid "File is a directory, save under it?"
 msgstr "Указанный файл -- это каталог. Сохранить в нем?"
 
-#: muttlib.c:1330
+#: muttlib.c:1321
 msgid "File under directory: "
 msgstr "Имя файла в каталоге: "
 
-#: muttlib.c:1344
+#: muttlib.c:1335
 msgid "File exists, (o)verwrite, (a)ppend, or (c)ancel?"
 msgstr "Файл существует, (o)переписать, (a)добавить, (с)отказ?"
 
-#: muttlib.c:1344
+#: muttlib.c:1335
 msgid "oac"
 msgstr "oac"
 
-#: muttlib.c:2018
+#: muttlib.c:2031
 msgid "Can't save message to POP mailbox."
 msgstr "Запись сообщений не поддерживается POP-сервером."
 
-#: muttlib.c:2028
+#: muttlib.c:2041
 #, c-format
 msgid "Append message(s) to %s?"
 msgstr "Добавить сообщения к %s?"
 
-#: muttlib.c:2042
+#: muttlib.c:2055
 #, c-format
 msgid "%s is not a mailbox!"
 msgstr "%s не является почтовым ящиком!"
@@ -4670,23 +4683,23 @@ msgstr "Вложения"
 msgid "Next"
 msgstr "Следующий"
 
-#: pager.c:2284 pager.c:2315 pager.c:2348 pager.c:2709
+#: pager.c:2286 pager.c:2317 pager.c:2350 pager.c:2711
 msgid "Bottom of message is shown."
 msgstr "Последняя строка сообщения уже на экране."
 
-#: pager.c:2300 pager.c:2322 pager.c:2329 pager.c:2337
+#: pager.c:2302 pager.c:2324 pager.c:2331 pager.c:2339
 msgid "Top of message is shown."
 msgstr "Первая строка сообщения уже на экране."
 
-#: pager.c:2573
+#: pager.c:2575
 msgid "Help is currently being shown."
 msgstr "Подсказка уже перед вами."
 
-#: pager.c:2616 pager.c:2649
+#: pager.c:2618 pager.c:2651
 msgid "No more unquoted text after quoted text."
 msgstr "За цитируемым текстом больше нет основного текста."
 
-#: pager.c:2633
+#: pager.c:2635
 msgid "No more quoted text."
 msgstr "Нет больше цитируемого текста."
 
@@ -4694,7 +4707,7 @@ msgstr "Нет больше цитируемого текста."
 #. Displayed if <skip-headers> is invoked in the pager, but we are
 #. already past the headers
 #.
-#: pager.c:2670
+#: pager.c:2672
 msgid "Already skipped past headers."
 msgstr "Заголовки уже пропущены."
 
@@ -4704,11 +4717,11 @@ msgstr "Заголовки уже пропущены."
 #. (I don't think this is actually possible in Mutt's code, but
 #. display some kind of message in case it somehow occurs.)
 #.
-#: pager.c:2689
+#: pager.c:2691
 msgid "No text past headers."
 msgstr "После заголовков нет текста."
 
-#: parse.c:720
+#: parse.c:721
 msgid "multipart message has no boundary parameter!"
 msgstr "Составное сообщение требует наличия параметра boundary!"
 
@@ -5324,26 +5337,26 @@ msgstr "esabfc"
 msgid "Fetching PGP key..."
 msgstr "Получение PGP-ключа..."
 
-#: pgpkey.c:495
+#: pgpkey.c:513
 msgid "All matching keys are expired, revoked, or disabled."
 msgstr ""
 "Все подходящие ключи помечены как просроченные, отозванные или запрещённые."
 
-#: pgpkey.c:537
+#: pgpkey.c:558
 #, c-format
 msgid "PGP keys matching <%s>."
 msgstr "PGP-ключи, соответствующие <%s>."
 
-#: pgpkey.c:539
+#: pgpkey.c:560
 #, c-format
 msgid "PGP keys matching \"%s\"."
 msgstr "PGP-ключи, соответствующие \"%s\"."
 
-#: pgpkey.c:556 pgpkey.c:751
+#: pgpkey.c:577 pgpkey.c:772
 msgid "Can't open /dev/null"
 msgstr "Не удалось открыть /dev/null"
 
-#: pgpkey.c:782
+#: pgpkey.c:803
 #, c-format
 msgid "PGP Key %s."
 msgstr "PGP-ключ %s."
@@ -5365,7 +5378,7 @@ msgstr "Команда UIDL сервером не поддерживается."
 msgid "%d message(s) have been lost. Try reopening the mailbox."
 msgstr "%d сообщений было потеряно. Требуется повторно открыть почтовый ящик."
 
-#: pop.c:440 pop.c:902
+#: pop.c:440 pop.c:910
 #, c-format
 msgid "%s is an invalid POP path"
 msgstr "Неверно указано имя POP-ящика: %s"
@@ -5374,45 +5387,45 @@ msgstr "Неверно указано имя POP-ящика: %s"
 msgid "Fetching list of messages..."
 msgstr "Получение списка сообщений..."
 
-#: pop.c:678
+#: pop.c:686
 msgid "Can't write message to temporary file!"
 msgstr "Ошибка записи сообщения во временный файл!"
 
-#: pop.c:763
+#: pop.c:771
 msgid "Marking messages deleted..."
 msgstr "Пометка сообщений как удаленные..."
 
-#: pop.c:841 pop.c:922
+#: pop.c:849 pop.c:932
 msgid "Checking for new messages..."
 msgstr "Проверка наличия новых сообщений..."
 
-#: pop.c:886
+#: pop.c:894
 msgid "POP host is not defined."
 msgstr "POP-сервер не определён."
 
-#: pop.c:950
+#: pop.c:960
 msgid "No new mail in POP mailbox."
 msgstr "Нет новой почты в POP-ящике."
 
-#: pop.c:957
+#: pop.c:967
 msgid "Delete messages from server?"
 msgstr "Удалить сообщения с сервера?"
 
-#: pop.c:959
+#: pop.c:969
 #, c-format
 msgid "Reading new messages (%d bytes)..."
 msgstr "Читаются новые сообщения (байтов: %d)..."
 
-#: pop.c:1001
+#: pop.c:1011
 msgid "Error while writing mailbox!"
 msgstr "Ошибка записи почтового ящика!"
 
-#: pop.c:1005
+#: pop.c:1015
 #, c-format
 msgid "%s [%d of %d messages read]"
 msgstr "%s [сообщений прочитано: %d из %d]"
 
-#: pop.c:1029 pop_lib.c:379
+#: pop.c:1039 pop_lib.c:379
 msgid "Server closed connection!"
 msgstr "Сервер закрыл соединение!"
 
@@ -5482,11 +5495,11 @@ msgstr "Неверный crypto-заголовок"
 msgid "Illegal S/MIME header"
 msgstr "Неверный S/MIME-заголовок"
 
-#: postpone.c:629 postpone.c:744 postpone.c:767
+#: postpone.c:632 postpone.c:747 postpone.c:770
 msgid "Decrypting message..."
 msgstr "Расшифровка сообщения..."
 
-#: postpone.c:633 postpone.c:749 postpone.c:772
+#: postpone.c:636 postpone.c:752 postpone.c:775
 msgid "Decryption failed."
 msgstr "Расшифровать не удалась."
 
@@ -5642,11 +5655,16 @@ msgid "Can't decode all tagged attachments.  MIME-forward the others?"
 msgstr ""
 "Удалось раскодировать не все вложения. Переслать остальные в виде MIME?"
 
-#: recvcmd.c:663
+#. L10N: Used for the $forward_references prompt
+#: recvcmd.c:660 send.c:894
+msgid "Include References header in forward?"
+msgstr ""
+
+#: recvcmd.c:686
 msgid "Forward MIME encapsulated?"
 msgstr "Переслать инкапсулированным в MIME?"
 
-#: recvcmd.c:673 recvcmd.c:975
+#: recvcmd.c:696 recvcmd.c:1004
 #, c-format
 msgid "Can't create %s."
 msgstr "Не удалось создать %s."
@@ -5654,20 +5672,20 @@ msgstr "Не удалось создать %s."
 #. L10N: You will see this error message if you invoke <compose-to-sender>
 #. when you are on a normal attachment.
 #.
-#: recvcmd.c:773
+#: recvcmd.c:796
 msgid "You may only compose to sender with message/rfc822 parts."
 msgstr ""
 "Вы можете создать сообщение отправителю только из частей типа message/rfc822."
 
-#: recvcmd.c:852
+#: recvcmd.c:875
 msgid "Can't find any tagged messages."
 msgstr "Помеченные сообщения отсутствуют."
 
-#: recvcmd.c:873 send.c:881
+#: recvcmd.c:896 send.c:881
 msgid "No mailing lists found!"
 msgstr "Списков рассылки не найдено!"
 
-#: recvcmd.c:956
+#: recvcmd.c:985
 msgid "Can't decode all tagged attachments.  MIME-encapsulate the others?"
 msgstr ""
 "Удалось раскодировать не все вложения. Инкапсулировать остальные в MIME?"
@@ -5772,7 +5790,7 @@ msgstr "score: слишком много аргументов"
 msgid "Error: score: invalid number"
 msgstr "Ошибка: score: неверное значение"
 
-#: send.c:240 send.c:2435
+#: send.c:240 send.c:2443
 msgid "No recipients were specified."
 msgstr "Не было указано ни одного адресата."
 
@@ -5813,23 +5831,23 @@ msgstr "Отвечать по %s%s?"
 msgid "No tagged messages are visible!"
 msgstr "Ни одно из помеченных сообщений не является видимым!"
 
-#: send.c:910
+#: send.c:918
 msgid "Include message in reply?"
 msgstr "Вставить сообщение в ответ?"
 
-#: send.c:915
+#: send.c:923
 msgid "Including quoted message..."
 msgstr "Включается цитируемое сообщение..."
 
-#: send.c:925 send.c:953 send.c:970
+#: send.c:933 send.c:961 send.c:978
 msgid "Could not include all requested messages!"
 msgstr "Не удалось вставить все затребованные сообщения!"
 
-#: send.c:939
+#: send.c:947
 msgid "Forward as attachment?"
 msgstr "Переслать как вложение?"
 
-#: send.c:943
+#: send.c:951
 msgid "Preparing forwarded message..."
 msgstr "Подготовка пересылаемого сообщения..."
 
@@ -5838,7 +5856,7 @@ msgstr "Подготовка пересылаемого сообщения..."
 #. Answering yes generates an alternative content using
 #. $send_multipart_alternative_filter
 #.
-#: send.c:1149
+#: send.c:1157
 msgid "Generate multipart/alternative content?"
 msgstr "генерировать multipart/alternative содержимое?"
 
@@ -5846,7 +5864,7 @@ msgstr "генерировать multipart/alternative содержимое?"
 #. Message when saving fcc after sending.
 #. %s is the mailbox name.
 #.
-#: send.c:1257
+#: send.c:1265
 #, c-format
 msgid "Saving Fcc to %s"
 msgstr "Сохранение Fcc в %s"
@@ -5856,7 +5874,7 @@ msgstr "Сохранение Fcc в %s"
 #. if $fcc_before_send is set.
 #. %s is the mailbox name.
 #.
-#: send.c:1274
+#: send.c:1282
 #, c-format
 msgid "Warning: Fcc to %s failed"
 msgstr "Предупреждение: не удалось сохранить Fcc в %s"
@@ -5867,7 +5885,7 @@ msgstr "Предупреждение: не удалось сохранить Fcc
 #. alternate (m)ailbox prompts for a different mailbox to try.
 #. (s)kip aborts saving.
 #.
-#: send.c:1289
+#: send.c:1297
 msgid "Fcc failed. (r)etry, alternate (m)ailbox, or (s)kip? "
 msgstr "Ошибка сохранения Fcc. (r)повторить, (m)другой ящик, (s)пропустить? "
 
@@ -5876,7 +5894,7 @@ msgstr "Ошибка сохранения Fcc. (r)повторить, (m)дру�
 #. (r)etry, alternate (m)ailbox, or (s)kip.
 #. Any similarity to famous leaders of the FSF is coincidental.
 #.
-#: send.c:1295
+#: send.c:1303
 msgid "rms"
 msgstr "rms"
 
@@ -5884,60 +5902,60 @@ msgstr "rms"
 #. This is the prompt to enter an "alternate (m)ailbox" when the
 #. initial Fcc fails.
 #.
-#: send.c:1303
+#: send.c:1311
 msgid "Fcc mailbox"
 msgstr "Fcc ящик"
 
-#: send.c:1369
+#: send.c:1377
 msgid "Save attachments in Fcc?"
 msgstr "Сохранить вложения в Fcc?"
 
-#: send.c:1616
+#: send.c:1624
 msgid "Cannot postpone.  $postponed is unset"
 msgstr "Не удалось отложить сообщение. Значение $postponed не определено."
 
-#: send.c:1859
+#: send.c:1867
 msgid "Recall postponed message?"
 msgstr "Продолжить отложенное сообщение?"
 
-#: send.c:2168
+#: send.c:2176
 msgid "Edit forwarded message?"
 msgstr "Редактировать пересылаемое сообщение?"
 
-#: send.c:2232
+#: send.c:2240
 msgid "Abort unmodified message?"
 msgstr "Отказаться от неизмененного сообщения?"
 
-#: send.c:2234
+#: send.c:2242
 msgid "Aborted unmodified message."
 msgstr "Сообщение не изменилось, отказ."
 
-#: send.c:2352
+#: send.c:2360
 msgid "No crypto backend configured.  Disabling message security setting."
 msgstr ""
 "Поддержка шифрования не настроена. Опции безопасности сообщений отключены."
 
-#: send.c:2421
+#: send.c:2429
 msgid "Message postponed."
 msgstr "Сообщение отложено."
 
-#: send.c:2443
+#: send.c:2451
 msgid "No subject, abort sending?"
 msgstr "Нет темы сообщения, прервать отправку?"
 
-#: send.c:2447
+#: send.c:2455
 msgid "No subject specified."
 msgstr "Тема сообщения не указана."
 
-#: send.c:2461
+#: send.c:2469
 msgid "No attachments, abort sending?"
 msgstr "Нет вложений, прервать отправку?"
 
-#: send.c:2464
+#: send.c:2472
 msgid "Attachment referenced in message is missing"
 msgstr "Вложение, указанное в сообщении, отсутствует"
 
-#: send.c:2544 smtp.c:245
+#: send.c:2552 smtp.c:245
 msgid "Sending message..."
 msgstr "Сообщение отправляется..."
 
@@ -5945,11 +5963,11 @@ msgstr "Сообщение отправляется..."
 #. In batch mode with $fcc_before_send set, Mutt will abort if any of
 #. the Fcc's fails.
 #.
-#: send.c:2555
+#: send.c:2563
 msgid "Fcc failed.  Aborting sending."
 msgstr "Не удалось сохранить Fcc. Отправка прервана."
 
-#: send.c:2564
+#: send.c:2572
 msgid "Could not send the message."
 msgstr "Сообщение отправить не удалось."
 
@@ -5959,15 +5977,15 @@ msgstr "Сообщение отправить не удалось."
 #. Background sending may cause the original mailbox to be reopened,
 #. so this message was added in case that takes some time.
 #.
-#: send.c:2622 send.c:2648
+#: send.c:2630 send.c:2656
 msgid "Setting reply flags."
 msgstr "Установка флагов ответа."
 
-#: send.c:2693
+#: send.c:2701
 msgid "Mail sent."
 msgstr "Сообщение отправлено."
 
-#: send.c:2693
+#: send.c:2701
 msgid "Sending in background."
 msgstr "Сообщение отправляется в фоновом режиме."
 
@@ -5975,7 +5993,7 @@ msgstr "Сообщение отправляется в фоновом режим
 #. Message displayed when the user chooses to background
 #. editing from the landing page.
 #.
-#: send.c:2758
+#: send.c:2766
 msgid "Editing backgrounded."
 msgstr "Редактирование перенесено в фоновый режим."
 
@@ -5993,14 +6011,14 @@ msgstr "%s больше не существует!"
 msgid "%s isn't a regular file."
 msgstr "%s не является файлом."
 
-#: sendlib.c:1116
+#: sendlib.c:1117
 #, c-format
 msgid "Could not open %s"
 msgstr "Не удалось открыть %s"
 
 #. L10N: Prompt for $forward_decrypt when attaching or forwarding
 #. a message
-#: sendlib.c:1351
+#: sendlib.c:1377
 msgid "Decrypt message attachment?"
 msgstr "Расшифровать вложение?"
 
@@ -6009,7 +6027,7 @@ msgstr "Расшифровать вложение?"
 #. the message.  If they answer yes the message will be
 #. forwarded without decoding.
 #.
-#: sendlib.c:1432
+#: sendlib.c:1458
 msgid ""
 "There was a problem decoding the message for attachment.  Try again with "
 "decoding turned off?"
@@ -6020,7 +6038,7 @@ msgstr "Не удалось декодировать вложение. Попр�
 #. the message.  If they answer yes the message will be attached
 #. without decrypting it.
 #.
-#: sendlib.c:1440
+#: sendlib.c:1466
 msgid ""
 "There was a problem decrypting the message for attachment.  Try again with "
 "decryption turned off?"
@@ -6031,7 +6049,7 @@ msgstr "Не удалось расшифровать вложение. Попр�
 #. should be a mime type, e.g. text/html.  This error is generated
 #. if that is missing.
 #.
-#: sendlib.c:1525
+#: sendlib.c:1551
 #, c-format
 msgid "Missing mime type from output of \"%s\"!"
 msgstr "Отсутствует MIME-тип в выводе \"%s\"!"
@@ -6041,7 +6059,7 @@ msgstr "Отсутствует MIME-тип в выводе \"%s\"!"
 #. should be a blank line.  This error is generated if the blank line
 #. is missing.
 #.
-#: sendlib.c:1537
+#: sendlib.c:1563
 #, c-format
 msgid "Missing blank line separator from output of \"%s\"!"
 msgstr "Отсутствует пустая строка-разделитель в выводе \"%s\"!"
@@ -6054,27 +6072,27 @@ msgstr "Отсутствует пустая строка-разделитель 
 #. reports, this error is displayed, and the generation is blocked
 #. at the filter level.
 #.
-#: sendlib.c:1571
+#: sendlib.c:1597
 msgid ""
 "$send_multipart_alternative_filter does not support multipart type "
 "generation."
 msgstr ""
 "$send_multipart_alternative_filter не поддерживает генерацию типа multipart."
 
-#: sendlib.c:2759
+#: sendlib.c:2798
 msgid "$sendmail must be set in order to send mail."
 msgstr "Для отправки почты должна быть установлена переменная $sendmail."
 
-#: sendlib.c:2860
+#: sendlib.c:2899
 #, c-format
 msgid "Error sending message, child exited %d (%s)."
 msgstr "Сообщение отправить не удалось, процесс-потомок вернул %d (%s)."
 
-#: sendlib.c:2866
+#: sendlib.c:2905
 msgid "Output of the delivery process"
 msgstr "Результат работы программы доставки почты"
 
-#: sendlib.c:3038
+#: sendlib.c:3077
 #, c-format
 msgid "Bad IDN %s while preparing resent-from."
 msgstr "Некорректный IDN %s при подготовке Resent-From."
@@ -6296,42 +6314,42 @@ msgstr "Ошибка SMTP сессии: не удалось добавить п�
 msgid "SMTP session failed: unable to open %s"
 msgstr "Ошибка SMTP сессии: не удалось открыть %s"
 
-#: smtp.c:357
+#: smtp.c:359
 msgid "No from address given"
 msgstr "Не указан адрес отправителя"
 
-#: smtp.c:414
+#: smtp.c:416
 msgid "SMTP session failed: read error"
 msgstr "Ошибка SMTP сессии: ошибка чтения"
 
-#: smtp.c:416
+#: smtp.c:418
 msgid "SMTP session failed: write error"
 msgstr "Ошибка SMTP сессии: ошибка записи"
 
-#: smtp.c:418
+#: smtp.c:420
 msgid "Invalid server response"
 msgstr "Неверный ответ сервера"
 
-#: smtp.c:441
+#: smtp.c:443
 #, c-format
 msgid "Invalid SMTP URL: %s"
 msgstr "Неверный SMTP URL: %s"
 
-#: smtp.c:603
+#: smtp.c:605
 #, c-format
 msgid "SMTP authentication method %s requires SASL"
 msgstr "SMTP аутентификация методом %s требует SASL"
 
-#: smtp.c:610
+#: smtp.c:612
 #, c-format
 msgid "%s authentication failed, trying next method"
 msgstr "Не удалось выполнить %s аутентификацию, пробуем следующий метод"
 
-#: smtp.c:626
+#: smtp.c:628
 msgid "SMTP authentication requires SASL"
 msgstr "SMTP аутентификация требует SASL"
 
-#: smtp.c:637
+#: smtp.c:639
 msgid "SASL authentication failed"
 msgstr "Ошибка SASL-аутентификации"
 

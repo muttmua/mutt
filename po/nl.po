@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Mutt 1.8.0\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/muttmua/mutt/-/issues\n"
-"POT-Creation-Date: 2026-06-12 10:08+0800\n"
+"POT-Creation-Date: 2026-12-04 19:10+0800\n"
 "PO-Revision-Date: 2020-10-24 09:02-0400\n"
 "Last-Translator: Benno Schulenberg <benno@vertaalt.nl>\n"
 "Language-Team: Dutch <vertaling@vrijschrift.org>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "X-Generator: Poedit 2.2.4\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: account.c:181
+#: account.c:216
 #, c-format
 msgid "Username at %s: "
 msgstr "Gebruikersnaam voor %s: "
@@ -29,7 +29,7 @@ msgstr "Gebruikersnaam voor %s: "
 #. Prompt for an account password when connecting.
 #. %s@%s is user@host
 #.
-#: account.c:225
+#: account.c:261
 #, c-format
 msgid "Password for %s@%s: "
 msgstr "Wachtwoord voor %s@%s: "
@@ -39,15 +39,15 @@ msgstr "Wachtwoord voor %s@%s: "
 #. $*_oauth_refresh_command defined. So the message does not mean "None of
 #. your $*_oauth_refresh_command's are defined."
 #.
-#: account.c:319
+#: account.c:357
 msgid "mutt_account_getoauthbearer: No OAUTH refresh command defined"
 msgstr "mutt_account_getoauthbearer: Geen OAUTH verversopdracht gedefinieerd"
 
-#: account.c:325
+#: account.c:363
 msgid "mutt_account_getoauthbearer: Unable to run refresh command"
 msgstr "mutt_account_getoauthbearer: Kan verversopdracht niet uitvoeren"
 
-#: account.c:340
+#: account.c:378
 msgid "mutt_account_getoauthbearer: Command returned empty string"
 msgstr "mutt_account_getoauthbearer: Opdracht gaf lege string terug"
 
@@ -71,9 +71,9 @@ msgstr "Selecteren"
 
 #. L10N: localized names of RFC 2369 list operations
 #: addrbook.c:41 autocrypt/autocrypt_acct_menu.c:62 background.c:175
-#: background.c:367 browser.c:49 compose.c:143 crypt-gpgme.c:4566
-#: curs_main.c:574 history.c:78 listmenu.c:61 mutt_ssl.c:1308
-#: mutt_ssl_gnutls.c:1070 pager.c:2162 pattern.c:2174 pgpkey.c:526
+#: background.c:367 browser.c:49 compose.c:143 crypt-gpgme.c:4602
+#: curs_main.c:574 history.c:78 listmenu.c:61 mutt_ssl.c:1356
+#: mutt_ssl_gnutls.c:1070 pager.c:2164 pattern.c:2174 pgpkey.c:547
 #: postpone.c:45 query.c:54 recvattach.c:63 smime.c:463
 msgid "Help"
 msgstr "Hulp"
@@ -134,54 +134,54 @@ msgstr "Fout tijdens inlezen adresbestand"
 msgid "Alias added."
 msgstr "Adres toegevoegd."
 
-#: attach.c:121 attach.c:253
+#: attach.c:122 attach.c:254
 msgid "Can't match nametemplate, continue?"
 msgstr "Naamsjabloon kan niet worden ingevuld.  Doorgaan?"
 
-#: attach.c:131
+#: attach.c:132
 #, c-format
 msgid "Mailcap compose entry requires %%s"
 msgstr "\"compose\"-entry in mailcap vereist %%s"
 
-#: attach.c:139 attach.c:271 background.c:335 commands.c:343 compose.c:1852
-#: compress.c:413 curs_lib.c:303 curs_lib.c:1088 sendlib.c:1509 sendlib.c:1547
-#: sendlib.c:1611
+#: attach.c:140 attach.c:272 background.c:335 commands.c:344 compose.c:1856
+#: compress.c:413 curs_lib.c:303 curs_lib.c:1088 sendlib.c:1535 sendlib.c:1573
+#: sendlib.c:1637
 #, c-format
 msgid "Error running \"%s\"!"
 msgstr "Fout opgetreden bij het uitvoeren van \"%s\"!"
 
-#: attach.c:148
+#: attach.c:149
 msgid "Failure to open file to parse headers."
 msgstr "Kan bestand niet openen om header te lezen."
 
-#: attach.c:180
+#: attach.c:181
 msgid "Failure to open file to strip headers."
 msgstr "Kan bestand niet openen om header te verwijderen."
 
-#: attach.c:189
+#: attach.c:190
 msgid "Failure to rename file."
 msgstr "Kan bestand niet hernoemen."
 
-#: attach.c:201
+#: attach.c:202
 #, c-format
 msgid "No mailcap compose entry for %s, creating empty file."
 msgstr "Geen \"compose\"-entry voor %s, een leeg bestand wordt aangemaakt."
 
-#: attach.c:263
+#: attach.c:264
 #, c-format
 msgid "Mailcap Edit entry requires %%s"
 msgstr "\"edit\"-entry in mailcap vereist %%s"
 
-#: attach.c:284
+#: attach.c:285
 #, c-format
 msgid "No mailcap edit entry for %s"
 msgstr "Geen \"edit\"-entry voor %s in mailcap"
 
-#: attach.c:382
+#: attach.c:383
 msgid "No matching mailcap entry found.  Viewing as text."
 msgstr "Geen geschikte mailcap-entry gevonden.  Weergave als normale tekst."
 
-#: attach.c:395
+#: attach.c:396
 msgid "MIME type not defined.  Cannot view attachment."
 msgstr "MIME-type is niet gedefinieerd.  Kan bijlage niet weergeven."
 
@@ -209,8 +209,8 @@ msgstr "---Bijlage: %s: %s"
 msgid "---Attachment: %s"
 msgstr "---Bijlage: %s"
 
-#: attach.c:636 attach.c:1007 attach.c:1064 handler.c:1374 pgpkey.c:578
-#: pgpkey.c:764
+#: attach.c:636 attach.c:1007 attach.c:1064 handler.c:1374 pgpkey.c:599
+#: pgpkey.c:785
 msgid "Can't create filter"
 msgstr "Kan filter niet aanmaken"
 
@@ -227,7 +227,7 @@ msgstr "Ik weet niet hoe dit afgedrukt moet worden!"
 #. for some reason (e.g. autocrypt, header cache, bcache), but it
 #. doesn't exist.  The prompt is asking whether to create the directory
 #.
-#: autocrypt/autocrypt.c:54 main.c:978 recvattach.c:668
+#: autocrypt/autocrypt.c:54 main.c:975 recvattach.c:668
 #, c-format
 msgid "%s does not exist. Create it?"
 msgstr "%s bestaat niet. Aanmaken?"
@@ -236,7 +236,7 @@ msgstr "%s bestaat niet. Aanmaken?"
 #. mkdir() on the directory %s failed.  The second %s is the
 #. error message returned by libc
 #.
-#: autocrypt/autocrypt.c:63 main.c:982 recvattach.c:674
+#: autocrypt/autocrypt.c:63 main.c:979 recvattach.c:674
 #, c-format
 msgid "Can't create %s: %s."
 msgstr "Kan bestand %s niet aanmaken: %s."
@@ -630,7 +630,7 @@ msgstr "Sorteren op (d)atum, bestands(g)rootte, (a)lfabet of helemaal (n)iet? "
 msgid "dazcun"
 msgstr "dag#on"
 
-#: browser.c:565 browser.c:1106 browser.c:1332
+#: browser.c:565 browser.c:1106 browser.c:1333
 #, c-format
 msgid "%s is not a directory."
 msgstr "%s is geen map."
@@ -654,7 +654,7 @@ msgstr "Map [%s], Bestandsmasker: %s"
 msgid "Can't attach a directory!"
 msgstr "Kan geen map bijvoegen!"
 
-#: browser.c:982 browser.c:1402 browser.c:1472
+#: browser.c:982 browser.c:1403 browser.c:1473
 msgid "No files match the file mask"
 msgstr "Geen bestanden waarop het masker past gevonden"
 
@@ -670,48 +670,48 @@ msgstr "Alleen IMAP-postvakken kunnen hernoemd worden"
 msgid "Delete is only supported for IMAP mailboxes"
 msgstr "Alleen IMAP-postvakken kunnen verwijderd worden"
 
-#: browser.c:1230
+#: browser.c:1231
 msgid "Cannot delete root folder"
 msgstr "Kan de basismap niet verwijderen"
 
-#: browser.c:1233
+#: browser.c:1234
 #, c-format
 msgid "Really delete mailbox \"%s\"?"
 msgstr "Postvak \"%s\" echt verwijderen?"
 
-#: browser.c:1249
+#: browser.c:1250
 msgid "Mailbox deleted."
 msgstr "Postvak is verwijderd."
 
-#: browser.c:1255
+#: browser.c:1256
 msgid "Mailbox deletion failed."
 msgstr "Postvak kon niet verwijderd worden."
 
-#: browser.c:1258
+#: browser.c:1259
 msgid "Mailbox not deleted."
 msgstr "Postvak is niet verwijderd."
 
-#: browser.c:1279
+#: browser.c:1280
 msgid "Chdir to: "
 msgstr "Wisselen naar map: "
 
-#: browser.c:1320 browser.c:1396
+#: browser.c:1321 browser.c:1397
 msgid "Error scanning directory."
 msgstr "Er is een fout opgetreden tijdens het analyseren van de map."
 
-#: browser.c:1344
+#: browser.c:1345
 msgid "File Mask: "
 msgstr "Bestandsmasker: "
 
-#: browser.c:1461
+#: browser.c:1462
 msgid "New file name: "
 msgstr "Nieuwe bestandsnaam: "
 
-#: browser.c:1497
+#: browser.c:1498
 msgid "Can't view a directory"
 msgstr "Map kan niet worden getoond"
 
-#: browser.c:1513
+#: browser.c:1514
 msgid "Error trying to view file"
 msgstr "Er is een fout opgetreden tijdens het weergeven van bestand"
 
@@ -779,7 +779,7 @@ msgstr "standaardkleuren worden niet ondersteund"
 msgid "Verify signature?"
 msgstr "Handtekening controleren?"
 
-#: commands.c:215 mbox.c:944
+#: commands.c:215 mbox.c:947
 msgid "Could not create temporary file!"
 msgstr "Tijdelijk bestand kon niet worden aangemaakt!"
 
@@ -787,7 +787,7 @@ msgstr "Tijdelijk bestand kon niet worden aangemaakt!"
 msgid "Cannot create display filter"
 msgstr "Weergavefilter kan niet worden aangemaakt"
 
-#: commands.c:255
+#: commands.c:256
 msgid "Could not copy message"
 msgstr "Bericht kon niet gekopieerd worden"
 
@@ -798,119 +798,119 @@ msgstr "Bericht kon niet gekopieerd worden"
 #. will still display what it was able to generate, but will also
 #. display this message in the message line.
 #.
-#: commands.c:274
+#: commands.c:275
 msgid "There was an error displaying all or part of the message"
 msgstr ""
 "Er is een fout opgetreden bij het weergeven van (een deel van) het bericht"
 
-#: commands.c:306
+#: commands.c:307
 msgid "S/MIME signature successfully verified."
 msgstr "S/MIME-handtekening is correct bevonden."
 
-#: commands.c:308
+#: commands.c:309
 msgid "S/MIME certificate owner does not match sender."
 msgstr "S/MIME-certificaateigenaar komt niet overeen met afzender."
 
-#: commands.c:311 commands.c:322
+#: commands.c:312 commands.c:323
 msgid "Warning: Part of this message has not been signed."
 msgstr "Waarschuwing: een deel van dit bericht is niet ondertekend."
 
-#: commands.c:313
+#: commands.c:314
 msgid "S/MIME signature could NOT be verified."
 msgstr "S/MIME-handtekening kon NIET worden geverifieerd."
 
-#: commands.c:320
+#: commands.c:321
 msgid "PGP signature successfully verified."
 msgstr "PGP-handtekening is correct bevonden."
 
-#: commands.c:324
+#: commands.c:325
 msgid "PGP signature could NOT be verified."
 msgstr "PGP-handtekening kon NIET worden geverifieerd."
 
-#: commands.c:353
+#: commands.c:354
 msgid "Command: "
 msgstr "Commando: "
 
-#: commands.c:380 commands.c:390 recvcmd.c:190 recvcmd.c:203
+#: commands.c:381 commands.c:391 recvcmd.c:190 recvcmd.c:203
 msgid "Warning: message contains no From: header"
 msgstr "Waarschuwing: bericht bevat geen 'From:'-kopregel"
 
-#: commands.c:398 recvcmd.c:213
+#: commands.c:399 recvcmd.c:213
 msgid "Bounce message to: "
 msgstr "Bericht doorsturen naar: "
 
-#: commands.c:400 recvcmd.c:215
+#: commands.c:401 recvcmd.c:215
 msgid "Bounce tagged messages to: "
 msgstr "Gemarkeerde berichten doorsturen naar: "
 
-#: commands.c:408 recvcmd.c:224
+#: commands.c:409 recvcmd.c:224
 msgid "Error parsing address!"
 msgstr "Ongeldig adres!"
 
-#: commands.c:416 recvcmd.c:232
+#: commands.c:417 recvcmd.c:232
 #, c-format
 msgid "Bad IDN: '%s'"
 msgstr "Ongeldig IDN: '%s'"
 
-#: commands.c:427 recvcmd.c:246
+#: commands.c:428 recvcmd.c:246
 #, c-format
 msgid "Bounce message to %s"
 msgstr "Bericht doorsturen aan %s"
 
-#: commands.c:427 recvcmd.c:246
+#: commands.c:428 recvcmd.c:246
 #, c-format
 msgid "Bounce messages to %s"
 msgstr "Berichten doorsturen aan %s"
 
-#: commands.c:443 recvcmd.c:262
+#: commands.c:444 recvcmd.c:262
 msgid "Message not bounced."
 msgstr "Bericht niet doorgestuurd."
 
-#: commands.c:443 recvcmd.c:262
+#: commands.c:444 recvcmd.c:262
 msgid "Messages not bounced."
 msgstr "Berichten niet doorgestuurd."
 
-#: commands.c:453 recvcmd.c:281
+#: commands.c:454 recvcmd.c:281
 msgid "Message bounced."
 msgstr "Bericht doorgestuurd."
 
-#: commands.c:453 recvcmd.c:281
+#: commands.c:454 recvcmd.c:281
 msgid "Messages bounced."
 msgstr "Berichten doorgestuurd."
 
-#: commands.c:537 commands.c:573 commands.c:592
+#: commands.c:538 commands.c:574 commands.c:593
 msgid "Can't create filter process"
 msgstr "Kan filterproces niet aanmaken"
 
-#: commands.c:623
+#: commands.c:624
 msgid "Pipe to command: "
 msgstr "Doorsluizen naar commando: "
 
-#: commands.c:646
+#: commands.c:647
 msgid "No printing command has been defined."
 msgstr "Er is geen printcommando gedefinieerd."
 
-#: commands.c:651
+#: commands.c:652
 msgid "Print message?"
 msgstr "Bericht afdrukken?"
 
-#: commands.c:651
+#: commands.c:652
 msgid "Print tagged messages?"
 msgstr "Geselecteerde berichten afdrukken?"
 
-#: commands.c:660
+#: commands.c:661
 msgid "Message printed"
 msgstr "Bericht is afgedrukt"
 
-#: commands.c:660
+#: commands.c:661
 msgid "Messages printed"
 msgstr "Berichten zijn afgedrukt"
 
-#: commands.c:662
+#: commands.c:663
 msgid "Message could not be printed"
 msgstr "Bericht kon niet worden afgedrukt"
 
-#: commands.c:663
+#: commands.c:664
 msgid "Messages could not be printed"
 msgstr "Berichten konden niet worden afgedrukt"
 
@@ -919,59 +919,59 @@ msgstr "Berichten konden niet worden afgedrukt"
 #. * string.  Note that mutt now supports multiline prompts, so
 #. * it's okay for the translation to take up to three lines.
 #.
-#: commands.c:677
+#: commands.c:678
 msgid "Rev-Sort Date/Frm/Recv/Subj/tO/Thread/Unsort/siZe/sCore/sPam/Label?: "
 msgstr ""
 "Omgekeerd op Datum/Van/oNtv/Ondw/Aan/Thread/nIet/Grt/Score/sPam/Label?: "
 
-#: commands.c:678
+#: commands.c:679
 msgid "Sort Date/Frm/Recv/Subj/tO/Thread/Unsort/siZe/sCore/sPam/Label?: "
 msgstr ""
 "Sorteren op Datum/Van/oNtv/Ondw/Aan/Thread/nIet/Grt/Score/sPam/Label?: "
 
-#: commands.c:679
+#: commands.c:680
 msgid "dfrsotuzcpl"
 msgstr "dvnoatigspl"
 
-#: commands.c:740
+#: commands.c:741
 msgid "Shell command: "
 msgstr "Shell-commando: "
 
-#: commands.c:888
+#: commands.c:889
 #, c-format
 msgid "Decode-save%s to mailbox"
 msgstr "Decoderen-opslaan%s in postvak"
 
-#: commands.c:889
+#: commands.c:890
 #, c-format
 msgid "Decode-copy%s to mailbox"
 msgstr "Decoderen-kopiëren%s naar postvak"
 
-#: commands.c:890
+#: commands.c:891
 #, c-format
 msgid "Decrypt-save%s to mailbox"
 msgstr "Ontsleutelen-opslaan%s in postvak"
 
-#: commands.c:891
+#: commands.c:892
 #, c-format
 msgid "Decrypt-copy%s to mailbox"
 msgstr "Ontsleutelen-kopiëren%s naar postvak"
 
-#: commands.c:892
+#: commands.c:893
 #, c-format
 msgid "Save%s to mailbox"
 msgstr "Opslaan%s in postvak"
 
-#: commands.c:892
+#: commands.c:893
 #, c-format
 msgid "Copy%s to mailbox"
 msgstr "Kopiëren%s naar postvak"
 
-#: commands.c:893
+#: commands.c:894
 msgid " tagged"
 msgstr " gemarkeerd"
 
-#: commands.c:961
+#: commands.c:962
 #, c-format
 msgid "Copying to %s..."
 msgstr "Kopiëren naar %s..."
@@ -979,21 +979,21 @@ msgstr "Kopiëren naar %s..."
 #. L10N:
 #. Progress meter message when saving tagged messages
 #.
-#: commands.c:1005
+#: commands.c:1006
 msgid "Saving tagged messages..."
 msgstr "Gemarkeerde berichten worden opgeslagen..."
 
 #. L10N:
 #. Progress meter message when copying tagged messages
 #.
-#: commands.c:1009
+#: commands.c:1010
 msgid "Copying tagged messages..."
 msgstr "Gemarkeerde berichten worden gekopieerd..."
 
 #. L10N:
 #. Message when an index/pager save operation fails for some reason.
 #.
-#: commands.c:1049
+#: commands.c:1050
 #, fuzzy
 #| msgid "Error sending message."
 msgid "Error saving message"
@@ -1002,7 +1002,7 @@ msgstr "Er is een fout opgetreden tijdens het versturen van het bericht."
 #. L10N:
 #. Message when an index tagged save operation fails for some reason.
 #.
-#: commands.c:1054
+#: commands.c:1055
 #, fuzzy
 #| msgid "Saving tagged messages..."
 msgid "Error saving tagged messages"
@@ -1011,7 +1011,7 @@ msgstr "Gemarkeerde berichten worden opgeslagen..."
 #. L10N:
 #. Message when an index/pager copy operation fails for some reason.
 #.
-#: commands.c:1062
+#: commands.c:1063
 #, fuzzy
 #| msgid "Error bouncing message!"
 msgid "Error copying message"
@@ -1020,32 +1020,32 @@ msgstr "Er is een fout opgetreden tijdens het doorsturen van het bericht!"
 #. L10N:
 #. Message when an index tagged copy operation fails for some reason.
 #.
-#: commands.c:1067
+#: commands.c:1068
 #, fuzzy
 #| msgid "Copying tagged messages..."
 msgid "Error copying tagged messages"
 msgstr "Gemarkeerde berichten worden gekopieerd..."
 
-#: commands.c:1140
+#: commands.c:1141
 #, c-format
 msgid "Convert to %s upon sending?"
 msgstr "Converteren naar %s bij versturen?"
 
-#: commands.c:1150
+#: commands.c:1151
 #, c-format
 msgid "Content-Type changed to %s."
 msgstr "Content-Type is veranderd naar %s."
 
-#: commands.c:1155
+#: commands.c:1156
 #, c-format
 msgid "Character set changed to %s; %s."
 msgstr "Tekenset is veranderd naar %s; %s."
 
-#: commands.c:1157
+#: commands.c:1158
 msgid "not converting"
 msgstr "niet converteren"
 
-#: commands.c:1157
+#: commands.c:1158
 msgid "converting"
 msgstr "converteren"
 
@@ -1107,7 +1107,7 @@ msgstr "Beveiliging: "
 #. * Since it shares the row with "Encrypt with:", it should not be longer
 #. * than 15-20 character cells.
 #.
-#: compose.c:123 crypt-gpgme.c:5407 pgp.c:1963 smime.c:2323
+#: compose.c:123 crypt-gpgme.c:5443 pgp.c:1963 smime.c:2323
 msgid "Sign as: "
 msgstr "Ondertekenen als: "
 
@@ -1312,7 +1312,7 @@ msgstr "U bent op het laatste item."
 msgid "You are on the first entry."
 msgstr "U bent op het eerste item."
 
-#: compose.c:1215 send.c:2484
+#: compose.c:1215 send.c:2492
 #, c-format
 msgid "Bad IDN in \"%s\": '%s'"
 msgstr "Ongeldige IDN in \"%s\": '%s'"
@@ -1367,35 +1367,35 @@ msgstr "Ongeldige codering."
 msgid "Save a copy of this message?"
 msgstr "Een kopie van dit bericht maken?"
 
-#: compose.c:1603
+#: compose.c:1607
 msgid "Send attachment with name: "
 msgstr "Bijlage versturen met naam: "
 
-#: compose.c:1622
+#: compose.c:1626
 msgid "Rename to: "
 msgstr "Hernoemen naar: "
 
 #. L10N:
 #. "stat" is a system call. Do "man 2 stat" for more information.
-#: compose.c:1629 editmsg.c:98 editmsg.c:122 editmsg.c:137 sendlib.c:940
+#: compose.c:1633 editmsg.c:98 editmsg.c:122 editmsg.c:137 sendlib.c:940
 #, c-format
 msgid "Can't stat %s: %s"
 msgstr "Kan status van %s niet opvragen: %s"
 
-#: compose.c:1656
+#: compose.c:1660
 msgid "New file: "
 msgstr "Nieuw bestand: "
 
-#: compose.c:1669
+#: compose.c:1673
 msgid "Content-Type is of the form base/sub"
 msgstr "Content-Type is van de vorm basis/subtype"
 
-#: compose.c:1675
+#: compose.c:1679
 #, c-format
 msgid "Unknown Content-Type %s"
 msgstr "Onbekend Content-Type %s"
 
-#: compose.c:1683
+#: compose.c:1687
 #, c-format
 msgid "Can't create file %s"
 msgstr "Kan bestand %s niet aanmaken"
@@ -1404,48 +1404,48 @@ msgstr "Kan bestand %s niet aanmaken"
 #. This phrase is a modified quote originally from Cool Hand
 #. Luke, intended to be somewhat humorous.
 #.
-#: compose.c:1695
+#: compose.c:1699
 msgid "What we have here is a failure to make an attachment"
 msgstr "De bijlage kan niet worden aangemaakt"
 
-#: compose.c:1734
+#: compose.c:1738
 msgid "$send_multipart_alternative_filter is not set"
 msgstr "$send_multipart_alternative_filter is niet ingesteld"
 
-#: compose.c:1809
+#: compose.c:1813
 msgid "Postpone this message?"
 msgstr "Bericht uitstellen?"
 
-#: compose.c:1870
+#: compose.c:1874
 msgid "Write message to mailbox"
 msgstr "Sla bericht op in postvak"
 
-#: compose.c:1873
+#: compose.c:1877
 #, c-format
 msgid "Writing message to %s ..."
 msgstr "Bericht wordt opgeslagen in %s ..."
 
-#: compose.c:1880
+#: compose.c:1884
 msgid "Message written."
 msgstr "Bericht opgeslagen."
 
-#: compose.c:1893
+#: compose.c:1897
 msgid "No PGP backend configured"
 msgstr "PGP is niet ingesteld"
 
-#: compose.c:1901 compose.c:1974
+#: compose.c:1905 compose.c:1978
 msgid "S/MIME already selected. Clear & continue ? "
 msgstr "S/MIME is al geselecteerd.  Wissen & doorgaan? "
 
-#: compose.c:1929
+#: compose.c:1933
 msgid "No S/MIME backend configured"
 msgstr "S/MIME is niet ingesteld"
 
-#: compose.c:1938
+#: compose.c:1942
 msgid "PGP already selected. Clear & continue ? "
 msgstr "PGP is al geselecteerd.  Wissen & doorgaan? "
 
-#: compress.c:450 compress.c:520 compress.c:675 compress.c:864 mbox.c:919
+#: compress.c:450 compress.c:520 compress.c:675 compress.c:864 mbox.c:922
 msgid "Unable to lock mailbox!"
 msgstr "Kan postvak niet claimen!"
 
@@ -1501,7 +1501,7 @@ msgstr "Kan gecomprimeerd bestand niet synchroniseren zonder close-hook"
 msgid "Compressing %s"
 msgstr "Comprimeren van %s"
 
-#: copy.c:706
+#: copy.c:705
 msgid "No decryption engine available for message"
 msgstr "Geen ontsleutelingsmogelijkheden beschikbaar voor bericht"
 
@@ -1538,7 +1538,7 @@ msgstr ""
 "Bericht is niet verzonden: inline PGP kan niet gebruikt worden met "
 "format=flowed."
 
-#: crypt.c:208 cryptglue.c:124 pgpkey.c:570 pgpkey.c:757
+#: crypt.c:208 cryptglue.c:124 pgpkey.c:591 pgpkey.c:778
 msgid "Invoking PGP..."
 msgstr "PGP wordt aangeroepen..."
 
@@ -1546,7 +1546,7 @@ msgstr "PGP wordt aangeroepen..."
 msgid "Message can't be sent inline.  Revert to using PGP/MIME?"
 msgstr "Bericht kan niet inline verzonden worden.  PGP/MIME gebruiken?"
 
-#: crypt.c:220 send.c:2414
+#: crypt.c:220 send.c:2422
 msgid "Mail not sent."
 msgstr "Bericht niet verstuurd."
 
@@ -1563,7 +1563,7 @@ msgstr "PGP-sleutels onttrekken...\n"
 msgid "Trying to extract S/MIME certificates...\n"
 msgstr "S/MIME-certificaten onttrekken...\n"
 
-#: crypt.c:1096
+#: crypt.c:1095
 #, c-format
 msgid ""
 "[-- Error: Unknown multipart/signed protocol %s! --]\n"
@@ -1572,7 +1572,7 @@ msgstr ""
 "[-- Fout: Onbekend multipart/signed-protocol: %s! --]\n"
 "\n"
 
-#: crypt.c:1130
+#: crypt.c:1129
 msgid ""
 "[-- Error: Missing or bad-format multipart/signed signature! --]\n"
 "\n"
@@ -1580,7 +1580,7 @@ msgstr ""
 "[-- Fout: Ontbrekende of inconsistente multipart/signed-structuur! --]\n"
 "\n"
 
-#: crypt.c:1171
+#: crypt.c:1174
 #, c-format
 msgid ""
 "[-- Warning: We can't verify %s/%s signatures. --]\n"
@@ -1589,7 +1589,7 @@ msgstr ""
 "[-- Waarschuwing: %s/%s-handtekeningen kunnen niet gecontroleerd worden --]\n"
 "\n"
 
-#: crypt.c:1184
+#: crypt.c:1188
 msgid ""
 "[-- The following data is signed --]\n"
 "\n"
@@ -1597,7 +1597,7 @@ msgstr ""
 "[-- De volgende gegevens zijn ondertekend --]\n"
 "\n"
 
-#: crypt.c:1191
+#: crypt.c:1195
 msgid ""
 "[-- Warning: Can't find any signatures. --]\n"
 "\n"
@@ -1605,7 +1605,7 @@ msgstr ""
 "[-- Waarschuwing: kan geen enkele handtekening vinden --]\n"
 "\n"
 
-#: crypt.c:1197
+#: crypt.c:1201
 msgid ""
 "\n"
 "[-- End of signed data --]\n"
@@ -1631,7 +1631,7 @@ msgstr "fout bij het inschakelen van CMS-protocol: %s\n"
 msgid "error creating gpgme data object: %s\n"
 msgstr "fout bij het creëren van GPGME-gegevensobject: %s\n"
 
-#: crypt-gpgme.c:697 crypt-gpgme.c:721 crypt-gpgme.c:1823 crypt-gpgme.c:2603
+#: crypt-gpgme.c:697 crypt-gpgme.c:721 crypt-gpgme.c:1819 crypt-gpgme.c:2599
 #, c-format
 msgid "error allocating data object: %s\n"
 msgstr "fout bij het alloceren van gegevensobject: %s\n"
@@ -1646,7 +1646,7 @@ msgstr "fout bij het terugwinden van het gegevensobject: %s\n"
 msgid "error reading data object: %s\n"
 msgstr "fout bij het lezen van het gegevensobject: %s\n"
 
-#: crypt-gpgme.c:789 crypt-gpgme.c:4214 pgpkey.c:564 pgpkey.c:745
+#: crypt-gpgme.c:789 crypt-gpgme.c:4240 pgpkey.c:585 pgpkey.c:766
 msgid "Can't create temporary file"
 msgstr "Kan tijdelijk bestand niet aanmaken"
 
@@ -1735,11 +1735,11 @@ msgstr "WAARSCHUWING: PKA-item komt niet overeen met adres van ondertekenaar: "
 msgid "PKA verified signer's address is: "
 msgstr "Adres van PKA-geverifieerde ondertekenaar is: "
 
-#: crypt-gpgme.c:1536 crypt-gpgme.c:3904
+#: crypt-gpgme.c:1554 crypt-gpgme.c:3930
 msgid "Fingerprint: "
 msgstr "Vingerafdruk: "
 
-#: crypt-gpgme.c:1596
+#: crypt-gpgme.c:1605
 msgid ""
 "WARNING: We have NO indication whether the key belongs to the person named "
 "as shown above\n"
@@ -1747,11 +1747,11 @@ msgstr ""
 "WAARSCHUWING: We hebben GEEN indicatie of de sleutel toebehoort aan de "
 "persoon zoals hierboven aangegeven\n"
 
-#: crypt-gpgme.c:1603
+#: crypt-gpgme.c:1612
 msgid "WARNING: The key does NOT BELONG to the person named as shown above\n"
 msgstr "WAARSCHUWING: De sleutel BEHOORT NIET TOE aan bovengenoemde persoon\n"
 
-#: crypt-gpgme.c:1607
+#: crypt-gpgme.c:1616
 msgid ""
 "WARNING: It is NOT certain that the key belongs to the person named as shown "
 "above\n"
@@ -1759,68 +1759,68 @@ msgstr ""
 "WAARSCHUWING: Het is NIET zeker dat de sleutel toebehoort aan de persoon "
 "zoals hierboven aangegeven\n"
 
-#: crypt-gpgme.c:1637 crypt-gpgme.c:1642 crypt-gpgme.c:3899
+#: crypt-gpgme.c:1644 crypt-gpgme.c:3925
 msgid "aka: "
 msgstr "ook bekend als: "
 
 #. L10N: You will see this message in place of "KeyID "
 #. if the S/MIME key has no ID. This is quite an error.
 #.
-#: crypt-gpgme.c:1656
+#: crypt-gpgme.c:1658
 msgid "no signature fingerprint available"
 msgstr "geen vingerafdruk van de ondertekening beschikbaar"
 
-#: crypt-gpgme.c:1659
+#: crypt-gpgme.c:1661
 msgid "KeyID "
 msgstr "Sleutel-ID "
 
-#: crypt-gpgme.c:1669 crypt-gpgme.c:1674
+#: crypt-gpgme.c:1671
 msgid "created: "
 msgstr "aangemaakt: "
 
-#: crypt-gpgme.c:1747
+#: crypt-gpgme.c:1744
 #, c-format
 msgid "Error getting key information for KeyID %s: %s\n"
 msgstr "Fout bij het ophalen van sleutelinformatie voor sleutel-ID %s: %s\n"
 
-#: crypt-gpgme.c:1754 crypt-gpgme.c:1769
+#: crypt-gpgme.c:1751 crypt-gpgme.c:1766
 msgid "Good signature from:"
 msgstr "Goede handtekening van:"
 
-#: crypt-gpgme.c:1761
+#: crypt-gpgme.c:1758
 msgid "*BAD* signature from:"
 msgstr "*SLECHTE* handtekening van:"
 
-#: crypt-gpgme.c:1777
+#: crypt-gpgme.c:1773
 msgid "Problem signature from:"
 msgstr "Problematische handtekening van:"
 
 #. L10N:
 #. This is trying to match the width of the
 #. "Problem signature from:" translation just above.
-#: crypt-gpgme.c:1784
+#: crypt-gpgme.c:1780
 msgid "               expires: "
 msgstr "               verloopt op: "
 
-#: crypt-gpgme.c:1831 crypt-gpgme.c:2061 crypt-gpgme.c:2915
+#: crypt-gpgme.c:1827 crypt-gpgme.c:2057 crypt-gpgme.c:2911
 msgid "[-- Begin signature information --]\n"
 msgstr "[-- Begin handtekeninginformatie --]\n"
 
-#: crypt-gpgme.c:1843
+#: crypt-gpgme.c:1839
 #, c-format
 msgid "Error: verification failed: %s\n"
 msgstr "Fout: verificatie is mislukt: %s\n"
 
-#: crypt-gpgme.c:1897
+#: crypt-gpgme.c:1893
 #, c-format
 msgid "*** Begin Notation (signature by: %s) ***\n"
 msgstr "*** Begin Notatie (ondertekening van: %s) ***\n"
 
-#: crypt-gpgme.c:1919
+#: crypt-gpgme.c:1915
 msgid "*** End Notation ***\n"
 msgstr "*** Einde Notatie ***\n"
 
-#: crypt-gpgme.c:1927 crypt-gpgme.c:2074 crypt-gpgme.c:2928
+#: crypt-gpgme.c:1923 crypt-gpgme.c:2070 crypt-gpgme.c:2924
 msgid ""
 "[-- End signature information --]\n"
 "\n"
@@ -1828,28 +1828,28 @@ msgstr ""
 "[-- Einde van ondertekende gegevens --]\n"
 "\n"
 
-#: crypt-gpgme.c:2032
+#: crypt-gpgme.c:2028
 #, c-format
 msgid ""
 "[-- Error: decryption failed: %s --]\n"
 "\n"
 msgstr "[-- Fout: ontsleuteling is mislukt: %s --]\n"
 
-#: crypt-gpgme.c:2611
+#: crypt-gpgme.c:2607
 #, c-format
 msgid "error importing key: %s\n"
 msgstr "fout bij het importeren van sleutel: %s\n"
 
-#: crypt-gpgme.c:2890
+#: crypt-gpgme.c:2886
 #, c-format
 msgid "Error: decryption/verification failed: %s\n"
 msgstr "Fout: ontsleuteling/verificatie is mislukt: %s\n"
 
-#: crypt-gpgme.c:2936
+#: crypt-gpgme.c:2932
 msgid "Error: copy data failed\n"
 msgstr "Fout: kopiëren van gegevens is mislukt\n"
 
-#: crypt-gpgme.c:2957 pgp.c:608
+#: crypt-gpgme.c:2953 pgp.c:608
 msgid ""
 "[-- BEGIN PGP MESSAGE --]\n"
 "\n"
@@ -1857,11 +1857,11 @@ msgstr ""
 "[-- BEGIN PGP-BERICHT --]\n"
 "\n"
 
-#: crypt-gpgme.c:2959 pgp.c:610
+#: crypt-gpgme.c:2955 pgp.c:610
 msgid "[-- BEGIN PGP PUBLIC KEY BLOCK --]\n"
 msgstr "[-- BEGIN PGP PUBLIC KEY BLOK --]\n"
 
-#: crypt-gpgme.c:2962 pgp.c:612
+#: crypt-gpgme.c:2958 pgp.c:612
 msgid ""
 "[-- BEGIN PGP SIGNED MESSAGE --]\n"
 "\n"
@@ -1869,19 +1869,19 @@ msgstr ""
 "[-- BEGIN PGP-ONDERTEKEND BERICHT --]\n"
 "\n"
 
-#: crypt-gpgme.c:2991 pgp.c:667
+#: crypt-gpgme.c:2987 pgp.c:667
 msgid "[-- END PGP MESSAGE --]\n"
 msgstr "[-- EINDE PGP-BERICHT --]\n"
 
-#: crypt-gpgme.c:2993 pgp.c:680
+#: crypt-gpgme.c:2989 pgp.c:680
 msgid "[-- END PGP PUBLIC KEY BLOCK --]\n"
 msgstr "[-- EINDE PGP-PUBLIEKESLEUTELBLOK --]\n"
 
-#: crypt-gpgme.c:2995 pgp.c:682
+#: crypt-gpgme.c:2991 pgp.c:682
 msgid "[-- END PGP SIGNED MESSAGE --]\n"
 msgstr "[-- EINDE PGP-ONDERTEKEND BERICHT --]\n"
 
-#: crypt-gpgme.c:3019 pgp.c:716
+#: crypt-gpgme.c:3015 pgp.c:716
 msgid ""
 "[-- Error: could not find beginning of PGP message! --]\n"
 "\n"
@@ -1889,11 +1889,11 @@ msgstr ""
 "[-- Fout: Kon begin van PGP-bericht niet vinden! --]\n"
 "\n"
 
-#: crypt-gpgme.c:3053 crypt-gpgme.c:3159 pgp.c:1160
+#: crypt-gpgme.c:3049 crypt-gpgme.c:3155 pgp.c:1160
 msgid "[-- Error: could not create temporary file! --]\n"
 msgstr "[-- Fout: Kon geen tijdelijk bestand aanmaken! --]\n"
 
-#: crypt-gpgme.c:3067
+#: crypt-gpgme.c:3063
 msgid ""
 "[-- The following data is PGP/MIME signed and encrypted --]\n"
 "\n"
@@ -1901,7 +1901,7 @@ msgstr ""
 "[-- De volgende gegevens zijn PGP/MIME-ondertekend en -versleuteld --]\n"
 "\n"
 
-#: crypt-gpgme.c:3068 pgp.c:1176
+#: crypt-gpgme.c:3064 pgp.c:1176
 msgid ""
 "[-- The following data is PGP/MIME encrypted --]\n"
 "\n"
@@ -1909,19 +1909,19 @@ msgstr ""
 "[-- De volgende gegevens zijn PGP/MIME-versleuteld --]\n"
 "\n"
 
-#: crypt-gpgme.c:3113
+#: crypt-gpgme.c:3109
 msgid "[-- End of PGP/MIME signed and encrypted data --]\n"
 msgstr "[-- Einde van PGP/MIME-ondertekende en -versleutelde data --]\n"
 
-#: crypt-gpgme.c:3114 pgp.c:1219
+#: crypt-gpgme.c:3110 pgp.c:1219
 msgid "[-- End of PGP/MIME encrypted data --]\n"
 msgstr "[-- Einde van PGP/MIME-versleutelde data --]\n"
 
-#: crypt-gpgme.c:3119 pgp.c:677 pgp.c:1224
+#: crypt-gpgme.c:3115 pgp.c:677 pgp.c:1224
 msgid "PGP message successfully decrypted."
 msgstr "PGP-bericht succesvol ontsleuteld."
 
-#: crypt-gpgme.c:3173
+#: crypt-gpgme.c:3169
 msgid ""
 "[-- The following data is S/MIME signed --]\n"
 "\n"
@@ -1929,7 +1929,7 @@ msgstr ""
 "[-- De volgende gegevens zijn S/MIME-ondertekend --]\n"
 "\n"
 
-#: crypt-gpgme.c:3174
+#: crypt-gpgme.c:3170
 msgid ""
 "[-- The following data is S/MIME encrypted --]\n"
 "\n"
@@ -1937,23 +1937,23 @@ msgstr ""
 "[-- De volgende gegevens zijn S/MIME-versleuteld --]\n"
 "\n"
 
-#: crypt-gpgme.c:3227
+#: crypt-gpgme.c:3223
 msgid "[-- End of S/MIME signed data --]\n"
 msgstr "[-- Einde van S/MIME-ondertekende gegevens --]\n"
 
-#: crypt-gpgme.c:3228
+#: crypt-gpgme.c:3224
 msgid "[-- End of S/MIME encrypted data --]\n"
 msgstr "[-- Einde van S/MIME-versleutelde data --]\n"
 
-#: crypt-gpgme.c:3817
+#: crypt-gpgme.c:3843
 msgid "[Can't display this user ID (unknown encoding)]"
 msgstr "[Kan dit gebruikers-ID niet weergeven (onbekende codering)]"
 
-#: crypt-gpgme.c:3819
+#: crypt-gpgme.c:3845
 msgid "[Can't display this user ID (invalid encoding)]"
 msgstr "[Kan dit gebruikers-ID niet weergeven (ongeldige codering)]"
 
-#: crypt-gpgme.c:3824
+#: crypt-gpgme.c:3850
 msgid "[Can't display this user ID (invalid DN)]"
 msgstr "[Kan dit gebruikers-ID niet weergeven (ongeldige DN)]"
 
@@ -1961,144 +1961,144 @@ msgstr "[Kan dit gebruikers-ID niet weergeven (ongeldige DN)]"
 #. * The following are the headers for the "verify key" output from the
 #. * GPGME key selection menu (bound to "c" in the key selection menu).
 #. * They will be automatically aligned.
-#: crypt-gpgme.c:3898
+#: crypt-gpgme.c:3924
 msgid "Name: "
 msgstr "Naam: "
 
-#: crypt-gpgme.c:3900
+#: crypt-gpgme.c:3926
 msgid "Valid From: "
 msgstr "Geldig van: "
 
-#: crypt-gpgme.c:3901
+#: crypt-gpgme.c:3927
 msgid "Valid To: "
 msgstr "Geldig tot: "
 
-#: crypt-gpgme.c:3902
+#: crypt-gpgme.c:3928
 msgid "Key Type: "
 msgstr "Type Sleutel: "
 
-#: crypt-gpgme.c:3903
+#: crypt-gpgme.c:3929
 msgid "Key Usage: "
 msgstr "Sleutelgebruik: "
 
-#: crypt-gpgme.c:3905
+#: crypt-gpgme.c:3931
 msgid "Serial-No: "
 msgstr "Serienummer: "
 
-#: crypt-gpgme.c:3906
+#: crypt-gpgme.c:3932
 msgid "Issued By: "
 msgstr "Uitg. door: "
 
-#: crypt-gpgme.c:3907
+#: crypt-gpgme.c:3933
 msgid "Subkey: "
 msgstr "Subsleutel: "
 
 #. L10N: comes after the Name or aka if the key is invalid
 #. L10N: describes a subkey
-#: crypt-gpgme.c:3958 crypt-gpgme.c:4113
+#: crypt-gpgme.c:3984 crypt-gpgme.c:4139
 msgid "[Invalid]"
 msgstr "[Ongeldig]"
 
 #. L10N: This is printed after "Key Type: " and looks like this:
 #. *       PGP, 2048 bit RSA
-#: crypt-gpgme.c:4010 crypt-gpgme.c:4169
+#: crypt-gpgme.c:4036 crypt-gpgme.c:4195
 #, c-format
 msgid "%s, %lu bit %s\n"
 msgstr "%s, %lu bit %s\n"
 
 #. L10N: value in Key Usage: field
-#: crypt-gpgme.c:4019 crypt-gpgme.c:4177
+#: crypt-gpgme.c:4045 crypt-gpgme.c:4203
 msgid "encryption"
 msgstr "versleuteling"
 
-#: crypt-gpgme.c:4020 crypt-gpgme.c:4026 crypt-gpgme.c:4032 crypt-gpgme.c:4178
-#: crypt-gpgme.c:4183 crypt-gpgme.c:4188
+#: crypt-gpgme.c:4046 crypt-gpgme.c:4052 crypt-gpgme.c:4058 crypt-gpgme.c:4204
+#: crypt-gpgme.c:4209 crypt-gpgme.c:4214
 msgid ", "
 msgstr ", "
 
 #. L10N: value in Key Usage: field
-#: crypt-gpgme.c:4025 crypt-gpgme.c:4182
+#: crypt-gpgme.c:4051 crypt-gpgme.c:4208
 msgid "signing"
 msgstr "ondertekening"
 
 #. L10N: value in Key Usage: field
-#: crypt-gpgme.c:4031 crypt-gpgme.c:4187
+#: crypt-gpgme.c:4057 crypt-gpgme.c:4213
 msgid "certification"
 msgstr "certificering"
 
 #. L10N: describes a subkey
-#: crypt-gpgme.c:4107
+#: crypt-gpgme.c:4133
 msgid "[Revoked]"
 msgstr "[Herroepen]"
 
 #. L10N: describes a subkey
-#: crypt-gpgme.c:4119
+#: crypt-gpgme.c:4145
 msgid "[Expired]"
 msgstr "[Verlopen]"
 
 #. L10N: describes a subkey
-#: crypt-gpgme.c:4125
+#: crypt-gpgme.c:4151
 msgid "[Disabled]"
 msgstr "[Uitgeschakeld]"
 
-#: crypt-gpgme.c:4217
+#: crypt-gpgme.c:4243
 msgid "Collecting data..."
 msgstr "Data aan het vergaren..."
 
-#: crypt-gpgme.c:4235
+#: crypt-gpgme.c:4261
 #, c-format
 msgid "Error finding issuer key: %s\n"
 msgstr "Fout bij het vinden van uitgever van sleutel: %s\n"
 
-#: crypt-gpgme.c:4245
+#: crypt-gpgme.c:4271
 msgid "Error: certification chain too long - stopping here\n"
 msgstr "Fout: certificeringsketen is te lang -- gestopt\n"
 
-#: crypt-gpgme.c:4256 pgpkey.c:590
+#: crypt-gpgme.c:4282 pgpkey.c:611
 #, c-format
 msgid "Key ID: 0x%s"
 msgstr "Sleutel-ID: 0x%s"
 
-#: crypt-gpgme.c:4374 crypt-gpgme.c:4427
+#: crypt-gpgme.c:4400 crypt-gpgme.c:4453
 #, c-format
 msgid "gpgme_op_keylist_start failed: %s"
 msgstr "gpgme_op_keylist_start() is mislukt: %s"
 
-#: crypt-gpgme.c:4414 crypt-gpgme.c:4458 crypt-gpgme.c:5168
+#: crypt-gpgme.c:4440 crypt-gpgme.c:4491 crypt-gpgme.c:5204
 #, c-format
 msgid "gpgme_op_keylist_next failed: %s"
 msgstr "gpgme_op_keylist_next() is mislukt: %s"
 
-#: crypt-gpgme.c:4529
+#: crypt-gpgme.c:4562
 msgid "All matching keys are marked expired/revoked."
 msgstr "Alle overeenkomende sleutels zijn verlopen/ingetrokken."
 
-#: crypt-gpgme.c:4558 mutt_ssl.c:1306 mutt_ssl_gnutls.c:1068 pgpkey.c:519
+#: crypt-gpgme.c:4594 mutt_ssl.c:1354 mutt_ssl_gnutls.c:1068 pgpkey.c:540
 #: smime.c:458
 msgid "Exit  "
 msgstr "Einde "
 
-#: crypt-gpgme.c:4560 pgpkey.c:521 smime.c:460
+#: crypt-gpgme.c:4596 pgpkey.c:542 smime.c:460
 msgid "Select  "
 msgstr "Selecteer  "
 
-#: crypt-gpgme.c:4563 pgpkey.c:524
+#: crypt-gpgme.c:4599 pgpkey.c:545
 msgid "Check key  "
 msgstr "Controleer sleutel  "
 
-#: crypt-gpgme.c:4580
+#: crypt-gpgme.c:4616
 msgid "PGP and S/MIME keys matching"
 msgstr "PGP- en S/MIME-sleutels voor"
 
-#: crypt-gpgme.c:4582
+#: crypt-gpgme.c:4618
 msgid "PGP keys matching"
 msgstr "PGP-sleutels voor"
 
-#: crypt-gpgme.c:4584
+#: crypt-gpgme.c:4620
 msgid "S/MIME keys matching"
 msgstr "S/MIME-certficaten voor"
 
-#: crypt-gpgme.c:4586
+#: crypt-gpgme.c:4622
 msgid "keys matching"
 msgstr "sleutels voor"
 
@@ -2106,54 +2106,54 @@ msgstr "sleutels voor"
 #. %1$s is one of the previous four entries.
 #. %2$s is an address.
 #. e.g. "S/MIME keys matching <me@mutt.org>."
-#: crypt-gpgme.c:4593
+#: crypt-gpgme.c:4629
 #, c-format
 msgid "%s <%s>."
 msgstr "%s <%s>."
 
 #. L10N:
 #. e.g. 'S/MIME keys matching "Michael Elkins".'
-#: crypt-gpgme.c:4597
+#: crypt-gpgme.c:4633
 #, c-format
 msgid "%s \"%s\"."
 msgstr "%s \"%s\"."
 
-#: crypt-gpgme.c:4624 pgpkey.c:611
+#: crypt-gpgme.c:4660 pgpkey.c:632
 msgid "This key can't be used: expired/disabled/revoked."
 msgstr "Deze sleutel is onbruikbaar: verlopen/ingetrokken."
 
-#: crypt-gpgme.c:4638 pgpkey.c:623 smime.c:491
+#: crypt-gpgme.c:4674 pgpkey.c:644 smime.c:491
 msgid "ID is expired/disabled/revoked."
 msgstr "Dit ID is verlopen/uitgeschakeld/ingetrokken."
 
-#: crypt-gpgme.c:4646 pgpkey.c:627 smime.c:494
+#: crypt-gpgme.c:4682 pgpkey.c:648 smime.c:494
 msgid "ID has undefined validity."
 msgstr "Dit ID heeft een ongedefinieerde geldigheid."
 
-#: crypt-gpgme.c:4649 pgpkey.c:630
+#: crypt-gpgme.c:4685 pgpkey.c:651
 msgid "ID is not valid."
 msgstr "Dit ID is niet geldig."
 
-#: crypt-gpgme.c:4652 pgpkey.c:633
+#: crypt-gpgme.c:4688 pgpkey.c:654
 msgid "ID is only marginally valid."
 msgstr "Dit ID is slechts marginaal vertrouwd."
 
-#: crypt-gpgme.c:4661 pgpkey.c:637 smime.c:501
+#: crypt-gpgme.c:4697 pgpkey.c:658 smime.c:501
 #, c-format
 msgid "%s Do you really want to use the key?"
 msgstr "%s Wilt U deze sleutel gebruiken?"
 
-#: crypt-gpgme.c:4728 crypt-gpgme.c:4844 pgpkey.c:844 pgpkey.c:971
+#: crypt-gpgme.c:4764 crypt-gpgme.c:4880 pgpkey.c:865 pgpkey.c:992
 #, c-format
 msgid "Looking for keys matching \"%s\"..."
 msgstr "Zoeken naar sleutels voor \"%s\"..."
 
-#: crypt-gpgme.c:5001 pgp.c:1422
+#: crypt-gpgme.c:5037 pgp.c:1422
 #, c-format
 msgid "Use keyID = \"%s\" for %s?"
 msgstr "Sleutel-ID = \"%s\" gebruiken voor %s?"
 
-#: crypt-gpgme.c:5054 pgp.c:1471 smime.c:826 smime.c:904
+#: crypt-gpgme.c:5090 pgp.c:1471 smime.c:826 smime.c:904
 #, c-format
 msgid "Enter keyID for %s: "
 msgstr "Sleutel-ID voor %s: "
@@ -2162,15 +2162,15 @@ msgstr "Sleutel-ID voor %s: "
 #. mutt_gpgme_select_secret_key() tries to list all secret keys to choose
 #. from.  This error is displayed if no results were found.
 #.
-#: crypt-gpgme.c:5177
+#: crypt-gpgme.c:5213
 msgid "No secret keys found"
 msgstr "Geen geheime sleutels gevonden"
 
-#: crypt-gpgme.c:5211 pgpkey.c:734
+#: crypt-gpgme.c:5247 pgpkey.c:755
 msgid "Please enter the key ID: "
 msgstr "Geef Key-ID in: "
 
-#: crypt-gpgme.c:5224
+#: crypt-gpgme.c:5260
 #, c-format
 msgid "Error exporting key: %s\n"
 msgstr "Fout bij exporteren van sleutel: %s\n"
@@ -2179,20 +2179,20 @@ msgstr "Fout bij exporteren van sleutel: %s\n"
 #. MIME description for exported (attached) keys.
 #. You can translate this entry to a non-ASCII string (it will be encoded),
 #. but it may be safer to keep it untranslated.
-#: crypt-gpgme.c:5244
+#: crypt-gpgme.c:5280
 #, c-format
 msgid "PGP Key 0x%s."
 msgstr "PGP-sleutel 0x%s."
 
-#: crypt-gpgme.c:5286
+#: crypt-gpgme.c:5322
 msgid "GPGME: OpenPGP protocol not available"
 msgstr "GPGME: OpenPGP-protocol is niet beschikbaar"
 
-#: crypt-gpgme.c:5294
+#: crypt-gpgme.c:5330
 msgid "GPGME: CMS protocol not available"
 msgstr "GPGME: CMS-protocol is niet beschikbaar"
 
-#: crypt-gpgme.c:5334
+#: crypt-gpgme.c:5370
 msgid "S/MIME (s)ign, sign (a)s, (p)gp, (c)lear, or (o)ppenc mode off? "
 msgstr "S/MIME (o)nderteken, ondert. (a)ls, (p)gp, (g)een, of oppenc (u)it? "
 
@@ -2202,19 +2202,19 @@ msgstr "S/MIME (o)nderteken, ondert. (a)ls, (p)gp, (g)een, of oppenc (u)it? "
 #. 'clear'.  Please use a corresponding letter in your language.
 #. Alternatively, you may duplicate the letter 'c' is translated to.
 #. This comment also applies to the five following letter sequences.
-#: crypt-gpgme.c:5339
+#: crypt-gpgme.c:5375
 msgid "sapfco"
 msgstr "oapngu"
 
-#: crypt-gpgme.c:5344
+#: crypt-gpgme.c:5380
 msgid "PGP (s)ign, sign (a)s, s/(m)ime, (c)lear, or (o)ppenc mode off? "
 msgstr "PGP (o)nderteken, ondert. (a)ls, s/(m)ime, (g)een, of oppenc (u)it? "
 
-#: crypt-gpgme.c:5345
+#: crypt-gpgme.c:5381
 msgid "samfco"
 msgstr "oamngu"
 
-#: crypt-gpgme.c:5357
+#: crypt-gpgme.c:5393
 msgid ""
 "S/MIME (e)ncrypt, (s)ign, sign (a)s, (b)oth, (p)gp, (c)lear, or (o)ppenc "
 "mode? "
@@ -2222,11 +2222,11 @@ msgstr ""
 "S/MIME (v)ersleutel, (o)ndert., ond. (a)ls, (b)eiden, (p)gp, (g)een, "
 "opp(e)nc? "
 
-#: crypt-gpgme.c:5358
+#: crypt-gpgme.c:5394
 msgid "esabpfco"
 msgstr "voabpnge"
 
-#: crypt-gpgme.c:5363
+#: crypt-gpgme.c:5399
 msgid ""
 "PGP (e)ncrypt, (s)ign, sign (a)s, (b)oth, s/(m)ime, (c)lear, or (o)ppenc "
 "mode? "
@@ -2234,33 +2234,33 @@ msgstr ""
 "PGP (v)ersleutel, (o)ndert., ond. (a)ls, (b)eiden, s/(m)ime, (g)een, "
 "opp(e)nc? "
 
-#: crypt-gpgme.c:5364
+#: crypt-gpgme.c:5400
 msgid "esabmfco"
 msgstr "voabmnge"
 
-#: crypt-gpgme.c:5375
+#: crypt-gpgme.c:5411
 msgid "S/MIME (e)ncrypt, (s)ign, sign (a)s, (b)oth, (p)gp or (c)lear? "
 msgstr ""
 "S/MIME (v)ersleutel, (o)nderteken, ond. (a)ls, (b)eiden, (p)gp, of (g)een? "
 
-#: crypt-gpgme.c:5376
+#: crypt-gpgme.c:5412
 msgid "esabpfc"
 msgstr "voabpng"
 
-#: crypt-gpgme.c:5381
+#: crypt-gpgme.c:5417
 msgid "PGP (e)ncrypt, (s)ign, sign (a)s, (b)oth, s/(m)ime or (c)lear? "
 msgstr ""
 "PGP (v)ersleutel, (o)nderteken, ond. (a)ls, (b)eiden, s/(m)ime, of (g)een? "
 
-#: crypt-gpgme.c:5382
+#: crypt-gpgme.c:5418
 msgid "esabmfc"
 msgstr "voabmng"
 
-#: crypt-gpgme.c:5540
+#: crypt-gpgme.c:5576
 msgid "Failed to verify sender"
 msgstr "Verifiëren van afzender is mislukt"
 
-#: crypt-gpgme.c:5543
+#: crypt-gpgme.c:5579
 msgid "Failed to figure out sender"
 msgstr "Kan afzender niet bepalen"
 
@@ -2348,7 +2348,7 @@ msgstr ""
 msgid "%1$s %2$s (%3$d%%)"
 msgstr ""
 
-#: curs_lib.c:1039 mutt_socket.c:705 mutt_ssl.c:605
+#: curs_lib.c:1039 mutt_socket.c:707 mutt_ssl.c:622
 msgid "unknown error"
 msgstr "onbekende fout"
 
@@ -2464,7 +2464,7 @@ msgid "Invalid message number."
 msgstr "Ongeldig berichtnummer."
 
 #. L10N: CHECK_ACL
-#: curs_main.c:1008 curs_main.c:2268 pager.c:2814
+#: curs_main.c:1008 curs_main.c:2268 pager.c:2816
 msgid "Cannot delete message(s)"
 msgstr "Kan bericht(en) niet verwijderen"
 
@@ -2490,7 +2490,7 @@ msgstr "Beperk berichten volgens patroon: "
 msgid "To view all messages, limit to \"all\"."
 msgstr "Beperk op \"all\" om alle berichten te bekijken."
 
-#: curs_main.c:1087 pager.c:2268
+#: curs_main.c:1087 pager.c:2270
 msgid "Quit Mutt?"
 msgstr "Mutt afsluiten?"
 
@@ -2499,7 +2499,7 @@ msgid "Tag messages matching: "
 msgstr "Markeer berichten volgens patroon: "
 
 #. L10N: CHECK_ACL
-#: curs_main.c:1201 curs_main.c:2624 pager.c:3067
+#: curs_main.c:1201 curs_main.c:2624 pager.c:3069
 msgid "Cannot undelete message(s)"
 msgstr "Kan bericht(en) niet herstellen"
 
@@ -2582,11 +2582,11 @@ msgstr "Alle berichten zijn gewist."
 msgid "You are on the first message."
 msgstr "Dit is het eerste bericht."
 
-#: curs_main.c:1797 menu.c:922 pager.c:2387 pattern.c:2102
+#: curs_main.c:1797 menu.c:922 pager.c:2389 pattern.c:2102
 msgid "Search wrapped to top."
 msgstr "Zoekopdracht is bovenaan herbegonnen."
 
-#: curs_main.c:1806 pager.c:2409 pattern.c:2113
+#: curs_main.c:1806 pager.c:2411 pattern.c:2113
 msgid "Search wrapped to bottom."
 msgstr "Zoekopdracht is onderaan herbegonnen."
 
@@ -2612,7 +2612,7 @@ msgid "Cannot flag message"
 msgstr "Kan bericht niet markeren"
 
 #. L10N: CHECK_ACL
-#: curs_main.c:1915 pager.c:3030
+#: curs_main.c:1915 pager.c:3032
 msgid "Cannot toggle new"
 msgstr "Kan 'nieuw'-markering niet omschakelen"
 
@@ -2629,7 +2629,7 @@ msgid "Thread contains unread messages."
 msgstr "Thread bevat ongelezen berichten."
 
 #. L10N: CHECK_ACL
-#: curs_main.c:2224 pager.c:2781
+#: curs_main.c:2224 pager.c:2783
 msgid "Cannot delete message"
 msgstr "Kan bericht niet verwijderen"
 
@@ -2640,7 +2640,7 @@ msgstr "Kan bericht niet bewerken"
 
 #. L10N: This is displayed when the x-label on one or more
 #. * messages is edited.
-#: curs_main.c:2342 pager.c:3118
+#: curs_main.c:2342 pager.c:3120
 #, c-format
 msgid "%d labels changed."
 msgstr "%d labels veranderd."
@@ -2648,7 +2648,7 @@ msgstr "%d labels veranderd."
 #. L10N: This is displayed when editing an x-label, but no messages
 #. * were updated.  Possibly due to canceling at the prompt or if the new
 #. * label is the same as the old label.
-#: curs_main.c:2349 pager.c:3122
+#: curs_main.c:2349 pager.c:3124
 msgid "No labels changed."
 msgstr "Geen labels veranderd."
 
@@ -2685,7 +2685,7 @@ msgid "No message ID to macro."
 msgstr "Kan geen ID van dit bericht vinden in de index."
 
 #. L10N: CHECK_ACL
-#: curs_main.c:2594 pager.c:3050
+#: curs_main.c:2594 pager.c:3052
 msgid "Cannot undelete message"
 msgstr "Kan bericht niet herstellen"
 
@@ -2737,7 +2737,7 @@ msgstr ""
 msgid ""
 "~q              write file and quit editor\n"
 "~r file         read a file into the editor\n"
-"~t users        add users to the To: field\n"
+"~t users        add addresses to the To: field\n"
 "~u              recall the previous line\n"
 "~v              edit message with the $visual editor\n"
 "~w file         write message to file\n"
@@ -2956,7 +2956,7 @@ msgstr "(gebruik '%s' om dit gedeelte weer te geven)"
 msgid "(need 'view-attachments' bound to key!)"
 msgstr "('view-attachments' moet aan een toets gekoppeld zijn!)"
 
-#: headers.c:211
+#: headers.c:216
 #, c-format
 msgid "%s: unable to attach file"
 msgstr "%s: kan bestand niet toevoegen"
@@ -3038,7 +3038,7 @@ msgstr "unhook: onbekend 'hook'-type: %s"
 msgid "unhook: Can't delete a %s from within a %s."
 msgstr "unhook: Kan geen %s wissen binnen een %s."
 
-#: imap/auth.c:115 pop_auth.c:652 smtp.c:642
+#: imap/auth.c:115 pop_auth.c:652 smtp.c:644
 msgid "No authenticators available"
 msgstr "Geen authenticeerders beschikbaar"
 
@@ -3082,7 +3082,7 @@ msgstr "Aanmelden is mislukt..."
 #. %s is the authentication type, such as XOAUTH2 or OAUTHBEARER
 #.
 #: imap/auth_oauth.c:39 imap/auth_sasl.c:108 imap/auth_sasl_gnu.c:54
-#: pop_auth.c:234 pop_auth.c:452 smtp.c:680 smtp.c:775 smtp.c:881
+#: pop_auth.c:234 pop_auth.c:452 smtp.c:682 smtp.c:777 smtp.c:883
 #, c-format
 msgid "Authenticating (%s)..."
 msgstr "Authenticeren (%s)..."
@@ -3099,7 +3099,7 @@ msgstr "Authenticatie is mislukt."
 msgid "SASL authentication failed."
 msgstr "SASL-authenticatie is mislukt."
 
-#: imap/browse.c:60 imap/imap.c:804
+#: imap/browse.c:60 imap/imap.c:800
 #, c-format
 msgid "%s is an invalid IMAP path"
 msgstr "%s is een ongeldig IMAP-pad"
@@ -3167,24 +3167,24 @@ msgstr "Postvak %s@%s gesloten"
 msgid "CREATE failed: %s"
 msgstr "CREATE is mislukt: %s"
 
-#: imap/imap.c:199
+#: imap/imap.c:198
 #, c-format
 msgid "Closing connection to %s..."
 msgstr "Verbinding met %s wordt gesloten..."
 
-#: imap/imap.c:348
+#: imap/imap.c:347
 msgid "This IMAP server is ancient. Mutt does not work with it."
 msgstr "Mutt kan niet overweg met deze antieke IMAP-server."
 
-#: imap/imap.c:498 pop_lib.c:296 smtp.c:524
+#: imap/imap.c:497 pop_lib.c:296 smtp.c:526
 msgid "Secure connection with TLS?"
 msgstr "Beveiligde connectie met TLS?"
 
-#: imap/imap.c:508 pop_lib.c:316 smtp.c:536
+#: imap/imap.c:507 pop_lib.c:316 smtp.c:538
 msgid "Could not negotiate TLS connection"
 msgstr "Kon TLS connectie niet onderhandelen"
 
-#: imap/imap.c:524 imap/imap.c:542 pop_lib.c:337
+#: imap/imap.c:523 imap/imap.c:541 pop_lib.c:337
 msgid "Encrypted connection unavailable"
 msgstr "Versleutelde verbinding niet beschikbaar"
 
@@ -3192,7 +3192,7 @@ msgstr "Versleutelde verbinding niet beschikbaar"
 #. Message displayed when IMAP connection is lost and Mutt
 #. tries to reconnect.
 #.
-#: imap/imap.c:592 imap/imap.c:622
+#: imap/imap.c:591 imap/imap.c:621
 #, fuzzy
 msgid "Trying to reconnect..."
 msgstr "Wacht op antwoord..."
@@ -3202,7 +3202,7 @@ msgstr "Wacht op antwoord..."
 #. tries to reconnect but fails.  Mutt will try imap_reconnect_tries times
 #. and sleep imap_reconnect_sleep seconds between each retry.
 #.
-#: imap/imap.c:611
+#: imap/imap.c:610
 #, fuzzy, c-format
 msgid "Reconnect failed. Sleeping %d seconds."
 msgstr "Preconnect-commando is mislukt."
@@ -3211,7 +3211,7 @@ msgstr "Preconnect-commando is mislukt."
 #. Message when Mutt tries to reconnect to an IMAP mailbox but is
 #. unable to.
 #.
-#: imap/imap.c:719
+#: imap/imap.c:715
 #, fuzzy
 msgid "Reconnect failed.  Mailbox closed."
 msgstr "Preconnect-commando is mislukt."
@@ -3219,85 +3219,85 @@ msgstr "Preconnect-commando is mislukt."
 #. L10N:
 #. Message when Mutt reconnects to an IMAP mailbox after a fatal error.
 #.
-#: imap/imap.c:730
+#: imap/imap.c:726
 #, fuzzy
 msgid "Reconnect succeeded."
 msgstr "Preconnect-commando is mislukt."
 
-#: imap/imap.c:837
+#: imap/imap.c:833
 #, c-format
 msgid "Selecting %s..."
 msgstr "%s wordt uitgekozen..."
 
-#: imap/imap.c:1019
+#: imap/imap.c:1014
 msgid "Error opening mailbox"
 msgstr "Er is een fout opgetreden tijdens openen van het postvak"
 
-#: imap/imap.c:1076 imap/imap.c:2618 imap/message.c:1583 muttlib.c:2056
+#: imap/imap.c:1071 imap/imap.c:2583 imap/message.c:1581 muttlib.c:2069
 #, c-format
 msgid "Create %s?"
 msgstr "%s aanmaken?"
 
-#: imap/imap.c:1507
+#: imap/imap.c:1502
 msgid "Expunge failed"
 msgstr "Verwijderen is mislukt"
 
-#: imap/imap.c:1520
+#: imap/imap.c:1515
 #, c-format
 msgid "Marking %d messages deleted..."
 msgstr "%d berichten worden gemarkeerd voor verwijdering..."
 
-#: imap/imap.c:1577
+#: imap/imap.c:1547
 #, c-format
 msgid "Saving changed messages... [%d/%d]"
 msgstr "Gewijzigde berichten worden opgeslagen... [%d/%d]"
 
-#: imap/imap.c:1658
+#: imap/imap.c:1623
 msgid "Error saving flags. Close anyway?"
 msgstr "Fout bij opslaan markeringen. Toch afsluiten?"
 
-#: imap/imap.c:1666
+#: imap/imap.c:1631
 msgid "Error saving flags"
 msgstr "Fout bij opslaan markeringen"
 
-#: imap/imap.c:1690
+#: imap/imap.c:1655
 msgid "Expunging messages from server..."
 msgstr "Berichten op de server worden gewist..."
 
-#: imap/imap.c:1696
+#: imap/imap.c:1661
 msgid "imap_sync_mailbox: EXPUNGE failed"
 msgstr "imap_sync_mailbox: EXPUNGE is mislukt"
 
-#: imap/imap.c:2239
+#: imap/imap.c:2203
 #, c-format
 msgid "Header search without header name: %s"
 msgstr "Zoeken op header zonder headernaam: %s"
 
-#: imap/imap.c:2314
+#: imap/imap.c:2279
 msgid "Bad mailbox name"
 msgstr "Verkeerde postvaknaam"
 
-#: imap/imap.c:2333
+#: imap/imap.c:2298
 #, c-format
 msgid "Subscribing to %s..."
 msgstr "Aanmelden voor %s..."
 
-#: imap/imap.c:2335
+#: imap/imap.c:2300
 #, c-format
 msgid "Unsubscribing from %s..."
 msgstr "Abonnement opzeggen op %s..."
 
-#: imap/imap.c:2345
+#: imap/imap.c:2310
 #, c-format
 msgid "Subscribed to %s"
 msgstr "Geabonneerd op %s"
 
-#: imap/imap.c:2347
+#: imap/imap.c:2312
 #, c-format
 msgid "Unsubscribed from %s"
 msgstr "Abonnement op %s opgezegd"
 
-#: imap/imap.c:2603 imap/message.c:1547
+#: imap/imap.c:2568 imap/message.c:1545
 #, c-format
 msgid "Copying %d messages to %s..."
 msgstr "%d berichten worden gekopieerd naar %s..."
@@ -3329,43 +3329,43 @@ msgstr "Markering worden opgehaald..."
 #. a quick sanity check.  If that fails, Mutt reopens the mailbox
 #. using a normal download.
 #.
-#: imap/message.c:822
+#: imap/message.c:820
 #, fuzzy
 #| msgid "Reopening mailbox..."
 msgid "QRESYNC failed.  Reopening mailbox."
 msgstr "Heropenen van postvak..."
 
-#: imap/message.c:877
+#: imap/message.c:875
 msgid "Unable to fetch headers from this IMAP server version."
 msgstr "Kan berichtenoverzicht niet overhalen van deze IMAP-server."
 
-#: imap/message.c:890
+#: imap/message.c:888
 #, c-format
 msgid "Could not create temporary file %s"
 msgstr "Tijdelijk bestand %s kon niet worden aangemaakt"
 
-#: imap/message.c:898 pop.c:310
+#: imap/message.c:896 pop.c:310
 msgid "Fetching message headers..."
 msgstr "Headers worden opgehaald..."
 
-#: imap/message.c:1114 imap/message.c:1193 pop.c:623
+#: imap/message.c:1112 imap/message.c:1191 pop.c:631
 msgid "Fetching message..."
 msgstr "Bericht wordt gelezen..."
 
-#: imap/message.c:1178 pop.c:618
+#: imap/message.c:1176 pop.c:626
 msgid "The message index is incorrect. Try reopening the mailbox."
 msgstr "De berichtenindex is niet correct.  Probeer het postvak te heropenen."
 
-#: imap/message.c:1362
+#: imap/message.c:1360
 msgid "Uploading message..."
 msgstr "Bericht wordt ge-upload..."
 
-#: imap/message.c:1551
+#: imap/message.c:1549
 #, c-format
 msgid "Copying message %d to %s..."
 msgstr "Bericht %d wordt gekopieerd naar %s ..."
 
-#: imap/util.c:502
+#: imap/util.c:523
 msgid "Continue?"
 msgstr "Doorgaan?"
 
@@ -3584,7 +3584,7 @@ msgstr "te weinig argumenten"
 #. %d is the date and time of the message
 #. %n is the author's real name (or address if missing)
 #.
-#: init.h:409
+#: init.h:410
 #, c-format
 msgid "On %d, %n wrote:"
 msgstr ""
@@ -3592,14 +3592,14 @@ msgstr ""
 #. L10N:
 #. $compose_format default value
 #.
-#: init.h:688
+#: init.h:689
 msgid "-- Mutt: Compose  [Approx. msg size: %l   Atts: %a]%>-"
 msgstr ""
 
 #. L10N:
 #. $forward_attribution_intro default value
 #.
-#: init.h:1330
+#: init.h:1331
 #, c-format
 msgid "----- Forwarded message from %f -----"
 msgstr ""
@@ -3607,7 +3607,7 @@ msgstr ""
 #. L10N:
 #. $forward_attribution_trailer default value
 #.
-#: init.h:1341
+#: init.h:1342
 #, fuzzy
 msgid "----- End forwarded message -----"
 msgstr "Doorgestuurd bericht wijzigen?"
@@ -3634,7 +3634,7 @@ msgstr "Doorgestuurd bericht wijzigen?"
 #. can interfere with testing, so be sure to test with $header_cache
 #. unset.
 #.
-#: init.h:3305
+#: init.h:3327
 msgid "^(re)(\\[[0-9]+\\])*:[ \t]*"
 msgstr ""
 
@@ -3643,7 +3643,7 @@ msgstr ""
 #. See the documentation for this option for more information about all the
 #. expandos used.
 #.
-#: init.h:4526
+#: init.h:4548
 msgid ""
 "-%r-Mutt: %f [Msgs:%?M?%M/?%m%?n? New:%n?%?o? Old:%o?%?d? Del:%d?%?F? Flag:"
 "%F?%?t? Tag:%t?%?p? Post:%p?%?b? Inc:%b?%?B? Back:%B?%?l? %l?]---(%s/%?T?%T/?"
@@ -3676,7 +3676,7 @@ msgstr ""
 #. it will follow up with "AIL", printing "MAIL".  Otherwise it will
 #. follow up with "ail", printing "Mail".
 #.
-#: init.h:4765
+#: init.h:4787
 msgid "M%?n?AIL&ail?"
 msgstr ""
 
@@ -3686,7 +3686,7 @@ msgstr ""
 #. See the L10N comments about $ts_icon_format for more information about the
 #. expandos and the "if" "then" "else" format used.
 #.
-#: init.h:4785
+#: init.h:4807
 msgid "Mutt with %?m?%m messages&no messages?%?n? [%n NEW]?"
 msgstr ""
 
@@ -3986,24 +3986,24 @@ msgstr ""
 msgid "Error initializing terminal."
 msgstr "Kan terminal niet initialiseren."
 
-#: main.c:774
+#: main.c:771
 #, c-format
 msgid "Debugging at level %d.\n"
 msgstr "Debug-informatie op niveau %d.\n"
 
-#: main.c:776
+#: main.c:773
 msgid "DEBUG was not defined during compilation.  Ignored.\n"
 msgstr "DEBUG-optie is niet beschikbaar: deze wordt genegeerd.\n"
 
-#: main.c:1023
+#: main.c:1020
 msgid "Failed to parse mailto: link\n"
 msgstr "Kan mailto: koppeling niet verwerken\n"
 
-#: main.c:1038 main.c:1326
+#: main.c:1035 main.c:1325
 msgid "No recipients specified.\n"
 msgstr "Geen ontvangers opgegeven.\n"
 
-#: main.c:1068
+#: main.c:1065
 msgid "Cannot use -E flag with stdin\n"
 msgstr "Optie '-E' gaat niet samen met standaardinvoer\n"
 
@@ -4011,79 +4011,79 @@ msgstr "Optie '-E' gaat niet samen met standaardinvoer\n"
 #. Error when using -H command line argument, but reading the draft
 #. file fails for some reason.
 #.
-#: main.c:1175
+#: main.c:1174
 #, fuzzy
 #| msgid "Cannot create filter"
 msgid "Cannot parse draft file\n"
 msgstr "Filter kan niet worden aangemaakt"
 
-#: main.c:1246
+#: main.c:1245
 #, c-format
 msgid "%s: unable to attach file.\n"
 msgstr "%s: kan bestand niet bijvoegen.\n"
 
-#: main.c:1343
+#: main.c:1342
 msgid "No mailbox with new mail."
 msgstr "Geen postvak met nieuwe berichten."
 
-#: main.c:1357
+#: main.c:1356
 msgid "No incoming mailboxes defined."
 msgstr "Geen postvakken opgegeven."
 
-#: main.c:1385
+#: main.c:1384
 msgid "Mailbox is empty."
 msgstr "Postvak is leeg."
 
-#: mbox.c:130 mbox.c:294 mh.c:1298 mx.c:656
+#: mbox.c:130 mbox.c:297 mh.c:1268 mx.c:656
 #, c-format
 msgid "Reading %s..."
 msgstr "Bezig met het lezen van %s..."
 
-#: mbox.c:168 mbox.c:226 mbox.c:443
+#: mbox.c:171 mbox.c:229 mbox.c:446
 msgid "Mailbox is corrupt!"
 msgstr "Postvak is beschadigd!"
 
-#: mbox.c:525
+#: mbox.c:528
 #, c-format
 msgid "Couldn't lock %s\n"
 msgstr "Kan %s niet claimen.\n"
 
-#: mbox.c:571 mbox.c:586
+#: mbox.c:574 mbox.c:589
 msgid "Can't write message"
 msgstr "Kan bericht niet wegschrijven"
 
-#: mbox.c:827
+#: mbox.c:830
 msgid "Mailbox was corrupted!"
 msgstr "Postvak was beschadigd!"
 
-#: mbox.c:910 mbox.c:1166
+#: mbox.c:913 mbox.c:1169
 msgid "Fatal error!  Could not reopen mailbox!"
 msgstr "Fatale fout!  Kon postvak niet opnieuw openen!"
 
-#: mbox.c:962
+#: mbox.c:965
 msgid "sync: mbox modified, but no modified messages! (report this bug)"
 msgstr "sync: mbox is gewijzigd, maar geen gewijzigde berichten gevonden!"
 
 #. L10N: Displayed before/as a mailbox is being synced
-#: mbox.c:985 mh.c:2007 mx.c:762
+#: mbox.c:988 mh.c:1971 mx.c:762
 #, c-format
 msgid "Writing %s..."
 msgstr "Bezig met het schrijven van %s..."
 
-#: mbox.c:1116
+#: mbox.c:1119
 msgid "Committing changes..."
 msgstr "Wijzigingen doorvoeren..."
 
-#: mbox.c:1150
+#: mbox.c:1153
 #, c-format
 msgid "Write failed!  Saved partial mailbox to %s"
 msgstr "Opslaan is mislukt!  Deel van postvak is opgeslagen als %s"
 
-#: mbox.c:1225
+#: mbox.c:1228
 msgid "Could not reopen mailbox!"
 msgstr "Kan postvak niet opnieuw openen!"
 
-#: mbox.c:1254
+#: mbox.c:1257
 msgid "Reopening mailbox..."
 msgstr "Heropenen van postvak..."
 
@@ -4116,15 +4116,15 @@ msgstr "U bent op de eerste pagina."
 msgid "You are on the last page."
 msgstr "U bent op de laatste pagina."
 
-#: menu.c:896 pager.c:2432 pattern.c:2034
+#: menu.c:896 pager.c:2434 pattern.c:2034
 msgid "Search for: "
 msgstr "Zoek naar: "
 
-#: menu.c:896 pager.c:2432 pattern.c:2034
+#: menu.c:896 pager.c:2434 pattern.c:2034
 msgid "Reverse search for: "
 msgstr "Zoek achteruit naar: "
 
-#: menu.c:940 pager.c:2384 pager.c:2406 pager.c:2527 pattern.c:2156
+#: menu.c:940 pager.c:2386 pager.c:2408 pager.c:2529 pattern.c:2156
 msgid "Not found."
 msgstr "Niet gevonden."
 
@@ -4144,16 +4144,16 @@ msgstr "Verspringen is niet mogelijk in menu."
 msgid "Tagging is not supported."
 msgstr "Markeren wordt niet ondersteund."
 
-#: mh.c:1278
+#: mh.c:1248
 #, c-format
 msgid "Scanning %s..."
 msgstr "%s wordt geanalyseerd..."
 
-#: mh.c:1622 mh.c:1719
+#: mh.c:1592 mh.c:1689
 msgid "Could not flush message to disk"
 msgstr "Bericht kon niet naar schijf worden geschreven"
 
-#: mh.c:1673
+#: mh.c:1643
 msgid "_maildir_commit_message(): unable to set time on file"
 msgstr "_maildir_commit_message(): kan bestandstijd niet zetten"
 
@@ -4208,7 +4208,9 @@ msgid "Error setting SASL external security strength"
 msgstr "Fout bij het instellen van de SASL-beveiligingssterkte"
 
 #: mutt_sasl.c:266
-msgid "Error setting SASL external user name"
+#, fuzzy
+#| msgid "Error setting SASL external user name"
+msgid "Error setting SASL external username"
 msgstr "Fout bij het instellen van de externe SASL-gebruikersnaam"
 
 #: mutt_socket.c:187
@@ -4216,49 +4218,49 @@ msgstr "Fout bij het instellen van de externe SASL-gebruikersnaam"
 msgid "Connection to %s closed"
 msgstr "Verbinding met %s beëindigd"
 
-#: mutt_socket.c:338
+#: mutt_socket.c:340
 msgid "SSL is unavailable."
 msgstr "SSL is niet beschikbaar."
 
-#: mutt_socket.c:370
+#: mutt_socket.c:372
 msgid "Preconnect command failed."
 msgstr "Preconnect-commando is mislukt."
 
-#: mutt_socket.c:490 mutt_socket.c:513
+#: mutt_socket.c:492 mutt_socket.c:515
 #, c-format
 msgid "Error talking to %s (%s)"
 msgstr "Verbinding met %s is mislukt (%s)"
 
-#: mutt_socket.c:597 mutt_socket.c:656
+#: mutt_socket.c:599 mutt_socket.c:658
 #, c-format
 msgid "Bad IDN \"%s\"."
 msgstr "Ongeldige IDN \"%s\"."
 
-#: mutt_socket.c:605 mutt_socket.c:664
+#: mutt_socket.c:607 mutt_socket.c:666
 #, c-format
 msgid "Looking up %s..."
 msgstr "%s aan het opzoeken..."
 
-#: mutt_socket.c:615 mutt_socket.c:674
+#: mutt_socket.c:617 mutt_socket.c:676
 #, c-format
 msgid "Could not find the host \"%s\""
 msgstr "Kan adres van server \"%s\" niet achterhalen"
 
-#: mutt_socket.c:621 mutt_socket.c:680
+#: mutt_socket.c:623 mutt_socket.c:682
 #, c-format
 msgid "Connecting to %s..."
 msgstr "Bezig met verbinden met %s..."
 
-#: mutt_socket.c:704
+#: mutt_socket.c:706
 #, c-format
 msgid "Could not connect to %s (%s)."
 msgstr "Kan niet verbinden met %s (%s)."
 
-#: mutt_ssl.c:227
+#: mutt_ssl.c:244
 msgid "Unable to create SSL context"
 msgstr "Aanmaken van SSL-context is mislukt"
 
-#: mutt_ssl.c:277
+#: mutt_ssl.c:294
 msgid "Warning: error enabling ssl_verify_partial_chains"
 msgstr "Waarschuwing: fout bij het inschakelen van ssl_verify_partial_chains"
 
@@ -4267,40 +4269,40 @@ msgstr "Waarschuwing: fout bij het inschakelen van ssl_verify_partial_chains"
 #. confirming STARTTLS.  This warns the user that something
 #. weird is going on.
 #.
-#: mutt_ssl.c:332 mutt_ssl_gnutls.c:231
+#: mutt_ssl.c:349 mutt_ssl_gnutls.c:231
 msgid "Warning: clearing unexpected server data before TLS negotiation"
 msgstr ""
 
-#: mutt_ssl.c:397
+#: mutt_ssl.c:414
 msgid "Failed to find enough entropy on your system"
 msgstr "Te weinig entropie op uw systeem gevonden"
 
-#: mutt_ssl.c:426
+#: mutt_ssl.c:443
 #, c-format
 msgid "Filling entropy pool: %s...\n"
 msgstr "Aanvullen van entropieverzameling: %s...\n"
 
-#: mutt_ssl.c:434
+#: mutt_ssl.c:451
 #, c-format
 msgid "%s has insecure permissions!"
 msgstr "%s heeft onveilige rechten!"
 
-#: mutt_ssl.c:450
+#: mutt_ssl.c:467
 msgid "SSL disabled due to the lack of entropy"
 msgstr "SSL is uitgeschakeld vanwege te weinig entropie"
 
 #. L10N: This is a warning when trying to set the host name for
 #. * TLS Server Name Indication (SNI).  This allows the server to present
 #. * the correct certificate if it supports multiple hosts.
-#: mutt_ssl.c:588 mutt_ssl_gnutls.c:472
+#: mutt_ssl.c:605 mutt_ssl_gnutls.c:472
 msgid "Warning: unable to set TLS SNI host name"
 msgstr "Waarschuwing: TLS SNI-hostnaam kon niet ingesteld worden"
 
-#: mutt_ssl.c:599
+#: mutt_ssl.c:616
 msgid "I/O error"
 msgstr "Invoer-/uitvoerfout"
 
-#: mutt_ssl.c:608
+#: mutt_ssl.c:625
 #, c-format
 msgid "SSL failed: %s"
 msgstr "SSL is mislukt: %s"
@@ -4309,89 +4311,89 @@ msgstr "SSL is mislukt: %s"
 #. %1$s is version (e.g. "TLSv1.2")
 #. %2$s is cipher_version (e.g. "TLSv1/SSLv3")
 #. %3$s is cipher_name (e.g. "ECDHE-RSA-AES128-GCM-SHA256")
-#: mutt_ssl.c:618
+#: mutt_ssl.c:635
 #, c-format
 msgid "%s connection using %s (%s)"
 msgstr "%s-verbinding via %s (%s)"
 
-#: mutt_ssl.c:744
-msgid "Unknown"
-msgstr "Onbekende fout"
-
-#: mutt_ssl.c:757 mutt_ssl_gnutls.c:660
+#: mutt_ssl.c:795 mutt_ssl_gnutls.c:660
 #, c-format
 msgid "[unable to calculate]"
 msgstr "[kan niet berekend worden]"
 
-#: mutt_ssl.c:775 mutt_ssl_gnutls.c:683
+#: mutt_ssl.c:813 mutt_ssl_gnutls.c:683
 msgid "[invalid date]"
 msgstr "[ongeldige datum]"
 
-#: mutt_ssl.c:844
+#: mutt_ssl.c:887
 msgid "Server certificate is not yet valid"
 msgstr "Certificaat van de server is nog niet geldig"
 
-#: mutt_ssl.c:854
+#: mutt_ssl.c:898
 msgid "Server certificate has expired"
 msgstr "Certificaat van de server is verlopen"
 
-#: mutt_ssl.c:1001 mutt_ssl.c:1046
+#: mutt_ssl.c:1046 mutt_ssl.c:1087
 #, c-format
 msgid "certificate owner does not match hostname %s"
 msgstr "certificaateigenaar komt niet overeen met naam van de server %s"
 
-#: mutt_ssl.c:1012
+#: mutt_ssl.c:1057
 msgid "cannot get certificate subject"
 msgstr "kan onderwerp van certificaat niet verkrijgen"
 
-#: mutt_ssl.c:1022 mutt_ssl.c:1031
+#: mutt_ssl.c:1065
 msgid "cannot get certificate common name"
 msgstr "kan common name van van certificaat niet verkrijgen"
 
-#: mutt_ssl.c:1151
+#: mutt_ssl.c:1192
 #, c-format
 msgid "Certificate host check failed: %s"
 msgstr "Controle van servernaam van certificaat is mislukt: %s"
 
-#: mutt_ssl.c:1212 mutt_ssl_gnutls.c:882
+#: mutt_ssl.c:1253 mutt_ssl_gnutls.c:882
 #, fuzzy
 #| msgid "Warning: Couldn't save certificate"
 msgid "Untrusted server certificate"
 msgstr "Waarschuwing: certificaat kan niet bewaard worden"
 
-#: mutt_ssl.c:1221 mutt_ssl_gnutls.c:937
+#: mutt_ssl.c:1263 mutt_ssl_gnutls.c:937
 msgid "This certificate belongs to:"
 msgstr "Dit certificaat behoort aan:"
 
-#: mutt_ssl.c:1230 mutt_ssl_gnutls.c:979
+#: mutt_ssl.c:1269 mutt_ssl.c:1280
+msgid "Unknown"
+msgstr "Onbekende fout"
+
+#: mutt_ssl.c:1274 mutt_ssl_gnutls.c:979
 msgid "This certificate was issued by:"
 msgstr "Dit certificaat is uitgegeven door:"
 
-#: mutt_ssl.c:1239 mutt_ssl_gnutls.c:992
+#: mutt_ssl.c:1287 mutt_ssl_gnutls.c:992
 msgid "This certificate is valid"
 msgstr "Dit certificaat is geldig"
 
-#: mutt_ssl.c:1240 mutt_ssl_gnutls.c:995
+#: mutt_ssl.c:1288 mutt_ssl_gnutls.c:995
 #, c-format
 msgid "   from %s"
 msgstr "    van %s"
 
-#: mutt_ssl.c:1243 mutt_ssl_gnutls.c:1000
+#: mutt_ssl.c:1291 mutt_ssl_gnutls.c:1000
 #, c-format
 msgid "     to %s"
 msgstr "    tot %s"
 
-#: mutt_ssl.c:1250 mutt_ssl_gnutls.c:1007
+#: mutt_ssl.c:1298 mutt_ssl_gnutls.c:1007
 #, c-format
 msgid "SHA1 Fingerprint: %s"
 msgstr "SHA1-vingerafdruk: %s"
 
-#: mutt_ssl.c:1256 mutt_ssl.c:1259 mutt_ssl_gnutls.c:1013
+#: mutt_ssl.c:1304 mutt_ssl.c:1307 mutt_ssl_gnutls.c:1013
 #: mutt_ssl_gnutls.c:1016
 msgid "SHA256 Fingerprint: "
 msgstr "SHA256-vingerafdruk: "
 
-#: mutt_ssl.c:1263 mutt_ssl_gnutls.c:1037
+#: mutt_ssl.c:1311 mutt_ssl_gnutls.c:1037
 #, c-format
 msgid "SSL Certificate check (certificate %d of %d in chain)"
 msgstr "SSL-certificaatcontrole (certificaat %d van %d in keten)"
@@ -4402,31 +4404,31 @@ msgstr "SSL-certificaatcontrole (certificaat %d van %d in keten)"
 #. * These prompts are the interactive certificate confirmation prompts for
 #. * an OpenSSL connection.
 #.
-#: mutt_ssl.c:1289
+#: mutt_ssl.c:1337
 msgid "roas"
 msgstr "weao"
 
-#: mutt_ssl.c:1293
+#: mutt_ssl.c:1341
 msgid "(r)eject, accept (o)nce, (a)ccept always, (s)kip"
 msgstr "(w)eigeren, (e)enmalig toelaten, (a)ltijd toelaten, (o)verslaan"
 
-#: mutt_ssl.c:1295 mutt_ssl_gnutls.c:1046
+#: mutt_ssl.c:1343 mutt_ssl_gnutls.c:1046
 msgid "(r)eject, accept (o)nce, (a)ccept always"
 msgstr "(w)eigeren, (e)enmalig toelaten, (a)ltijd toelaten"
 
-#: mutt_ssl.c:1300
+#: mutt_ssl.c:1348
 msgid "(r)eject, accept (o)nce, (s)kip"
 msgstr "(w)eigeren, (e)enmalig toelaten, (o)verslaan"
 
-#: mutt_ssl.c:1302 mutt_ssl_gnutls.c:1057
+#: mutt_ssl.c:1350 mutt_ssl_gnutls.c:1057
 msgid "(r)eject, accept (o)nce"
 msgstr "(w)eigeren, (e)enmalig toelaten"
 
-#: mutt_ssl.c:1340 mutt_ssl_gnutls.c:1120
+#: mutt_ssl.c:1388 mutt_ssl_gnutls.c:1120
 msgid "Warning: Couldn't save certificate"
 msgstr "Waarschuwing: certificaat kan niet bewaard worden"
 
-#: mutt_ssl.c:1345 mutt_ssl_gnutls.c:1125
+#: mutt_ssl.c:1393 mutt_ssl_gnutls.c:1125
 msgid "Certificate saved"
 msgstr "Certificaat wordt bewaard"
 
@@ -4438,7 +4440,7 @@ msgstr "Certificaat wordt bewaard"
 #. When using a $ssl_client_cert, GNUTLS may prompt for the password
 #. to decrypt the cert.  %s is the hostname.
 #.
-#: mutt_ssl.c:1406 mutt_ssl_gnutls.c:1284
+#: mutt_ssl.c:1454 mutt_ssl_gnutls.c:1284
 #, fuzzy, c-format
 #| msgid "Password for %s@%s: "
 msgid "Password for %s client cert: "
@@ -4550,7 +4552,7 @@ msgstr "Fout in tunnel in communicatie met %s: %s"
 #. *   "%%%d"  which would generate "%32"
 #. *   "%d %%" which would generate "32 %"
 #.
-#: muttlib.c:1224
+#: muttlib.c:1215
 #, c-format
 msgid "%d%%"
 msgstr ""
@@ -4558,44 +4560,44 @@ msgstr ""
 #. L10N:
 #. Means "The path you specified as the destination file is a directory."
 #. See the msgid "Save to file: " (alias.c, recvattach.c)
-#: muttlib.c:1306
+#: muttlib.c:1297
 msgid "File is a directory, save under it? [(y)es, (n)o, (a)ll]"
 msgstr "Bestand is een map, daarin opslaan? [(j)a, (n)ee, (a)llen]"
 
-#: muttlib.c:1306
+#: muttlib.c:1297
 msgid "yna"
 msgstr "jna"
 
 #. L10N:
 #. Means "The path you specified as the destination file is a directory."
 #. See the msgid "Save to file: " (alias.c, recvattach.c)
-#: muttlib.c:1325
+#: muttlib.c:1316
 msgid "File is a directory, save under it?"
 msgstr "Bestand is een map, daarin opslaan?"
 
-#: muttlib.c:1330
+#: muttlib.c:1321
 msgid "File under directory: "
 msgstr "Bestandsnaam in map: "
 
-#: muttlib.c:1344
+#: muttlib.c:1335
 msgid "File exists, (o)verwrite, (a)ppend, or (c)ancel?"
 msgstr "Bestand bestaat, (o)verschrijven, (t)oevoegen, (a)nnuleren?"
 
-#: muttlib.c:1344
+#: muttlib.c:1335
 msgid "oac"
 msgstr "ota"
 
-#: muttlib.c:2018
+#: muttlib.c:2031
 msgid "Can't save message to POP mailbox."
 msgstr "Kan het bericht niet opslaan in het POP-postvak."
 
-#: muttlib.c:2028
+#: muttlib.c:2041
 #, fuzzy, c-format
 #| msgid "Append messages to %s?"
 msgid "Append message(s) to %s?"
 msgstr "Bericht aan %s toevoegen?"
 
-#: muttlib.c:2042
+#: muttlib.c:2055
 #, c-format
 msgid "%s is not a mailbox!"
 msgstr "%s is geen postvak!"
@@ -4720,23 +4722,23 @@ msgstr "Bijlagen tonen"
 msgid "Next"
 msgstr "Volgend ber."
 
-#: pager.c:2284 pager.c:2315 pager.c:2348 pager.c:2709
+#: pager.c:2286 pager.c:2317 pager.c:2350 pager.c:2711
 msgid "Bottom of message is shown."
 msgstr "Einde van bericht is weergegeven."
 
-#: pager.c:2300 pager.c:2322 pager.c:2329 pager.c:2337
+#: pager.c:2302 pager.c:2324 pager.c:2331 pager.c:2339
 msgid "Top of message is shown."
 msgstr "Begin van bericht is weergegeven."
 
-#: pager.c:2573
+#: pager.c:2575
 msgid "Help is currently being shown."
 msgstr "Hulp wordt al weergegeven."
 
-#: pager.c:2616 pager.c:2649
+#: pager.c:2618 pager.c:2651
 msgid "No more unquoted text after quoted text."
 msgstr "Geen verdere eigen text na geciteerde text."
 
-#: pager.c:2633
+#: pager.c:2635
 msgid "No more quoted text."
 msgstr "Geen verdere geciteerde text."
 
@@ -4744,7 +4746,7 @@ msgstr "Geen verdere geciteerde text."
 #. Displayed if <skip-headers> is invoked in the pager, but we are
 #. already past the headers
 #.
-#: pager.c:2670
+#: pager.c:2672
 msgid "Already skipped past headers."
 msgstr ""
 
@@ -4754,11 +4756,11 @@ msgstr ""
 #. (I don't think this is actually possible in Mutt's code, but
 #. display some kind of message in case it somehow occurs.)
 #.
-#: pager.c:2689
+#: pager.c:2691
 msgid "No text past headers."
 msgstr ""
 
-#: parse.c:720
+#: parse.c:721
 msgid "multipart message has no boundary parameter!"
 msgstr "multi-part bericht heeft geen \"boundary\" parameter!"
 
@@ -5394,25 +5396,25 @@ msgstr "voabng"
 msgid "Fetching PGP key..."
 msgstr "PGP-sleutel wordt gelezen..."
 
-#: pgpkey.c:495
+#: pgpkey.c:513
 msgid "All matching keys are expired, revoked, or disabled."
 msgstr "Alle overeenkomende sleutels zijn verlopen/ingetrokken."
 
-#: pgpkey.c:537
+#: pgpkey.c:558
 #, c-format
 msgid "PGP keys matching <%s>."
 msgstr "PGP-sleutels voor <%s>."
 
-#: pgpkey.c:539
+#: pgpkey.c:560
 #, c-format
 msgid "PGP keys matching \"%s\"."
 msgstr "PGP-sleutels voor \"%s\"."
 
-#: pgpkey.c:556 pgpkey.c:751
+#: pgpkey.c:577 pgpkey.c:772
 msgid "Can't open /dev/null"
 msgstr "Kan /dev/null niet openen"
 
-#: pgpkey.c:782
+#: pgpkey.c:803
 #, c-format
 msgid "PGP Key %s."
 msgstr "PGP-key %s."
@@ -5435,7 +5437,7 @@ msgstr "Het UIDL commando wordt niet door de server ondersteund."
 msgid "%d message(s) have been lost. Try reopening the mailbox."
 msgstr "%d berichten zijn verloren. Probeer het postvak te heropenen."
 
-#: pop.c:440 pop.c:902
+#: pop.c:440 pop.c:910
 #, c-format
 msgid "%s is an invalid POP path"
 msgstr "%s is een ongeldig POP-pad"
@@ -5444,45 +5446,45 @@ msgstr "%s is een ongeldig POP-pad"
 msgid "Fetching list of messages..."
 msgstr "Berichtenlijst ophalen..."
 
-#: pop.c:678
+#: pop.c:686
 msgid "Can't write message to temporary file!"
 msgstr "Kan het bericht niet naar een tijdelijk bestand wegschrijven!"
 
-#: pop.c:763
+#: pop.c:771
 msgid "Marking messages deleted..."
 msgstr "Berichten worden gemarkeerd voor verwijdering..."
 
-#: pop.c:841 pop.c:922
+#: pop.c:849 pop.c:932
 msgid "Checking for new messages..."
 msgstr "Controleren op nieuwe berichten..."
 
-#: pop.c:886
+#: pop.c:894
 msgid "POP host is not defined."
 msgstr "Er is geen POP-server gespecificeerd."
 
-#: pop.c:950
+#: pop.c:960
 msgid "No new mail in POP mailbox."
 msgstr "Geen nieuwe berichten op de POP-server."
 
-#: pop.c:957
+#: pop.c:967
 msgid "Delete messages from server?"
 msgstr "Berichten op de server verwijderen?"
 
-#: pop.c:959
+#: pop.c:969
 #, c-format
 msgid "Reading new messages (%d bytes)..."
 msgstr "Bezig met het lezen van nieuwe berichten (%d bytes)..."
 
-#: pop.c:1001
+#: pop.c:1011
 msgid "Error while writing mailbox!"
 msgstr "Er is een fout opgetreden tijdens het schrijven van het postvak!"
 
-#: pop.c:1005
+#: pop.c:1015
 #, c-format
 msgid "%s [%d of %d messages read]"
 msgstr "%s [%d van de %d berichten gelezen]"
 
-#: pop.c:1029 pop_lib.c:379
+#: pop.c:1039 pop_lib.c:379
 msgid "Server closed connection!"
 msgstr "Server heeft verbinding gesloten!"
 
@@ -5552,11 +5554,11 @@ msgstr "Ongeldige crypto header"
 msgid "Illegal S/MIME header"
 msgstr "Ongeldige S/MIME header"
 
-#: postpone.c:629 postpone.c:744 postpone.c:767
+#: postpone.c:632 postpone.c:747 postpone.c:770
 msgid "Decrypting message..."
 msgstr "Bericht wordt ontsleuteld..."
 
-#: postpone.c:633 postpone.c:749 postpone.c:772
+#: postpone.c:636 postpone.c:752 postpone.c:775
 msgid "Decryption failed."
 msgstr "Ontsleuteling is mislukt."
 
@@ -5715,11 +5717,16 @@ msgstr "Doorsturen als bijlagen?"
 msgid "Can't decode all tagged attachments.  MIME-forward the others?"
 msgstr "Kan niet alle bijlagen decoderen. De rest doorsturen met MIME?"
 
-#: recvcmd.c:663
+#. L10N: Used for the $forward_references prompt
+#: recvcmd.c:660 send.c:894
+msgid "Include References header in forward?"
+msgstr ""
+
+#: recvcmd.c:686
 msgid "Forward MIME encapsulated?"
 msgstr "Doorsturen als MIME-bijlage?"
 
-#: recvcmd.c:673 recvcmd.c:975
+#: recvcmd.c:696 recvcmd.c:1004
 #, c-format
 msgid "Can't create %s."
 msgstr "Kan bestand %s niet aanmaken."
@@ -5727,19 +5734,19 @@ msgstr "Kan bestand %s niet aanmaken."
 #. L10N: You will see this error message if you invoke <compose-to-sender>
 #. when you are on a normal attachment.
 #.
-#: recvcmd.c:773
+#: recvcmd.c:796
 msgid "You may only compose to sender with message/rfc822 parts."
 msgstr "U kunt alleen message/rfc882-gedeelten doorsturen."
 
-#: recvcmd.c:852
+#: recvcmd.c:875
 msgid "Can't find any tagged messages."
 msgstr "Kan geen geselecteerde berichten vinden."
 
-#: recvcmd.c:873 send.c:881
+#: recvcmd.c:896 send.c:881
 msgid "No mailing lists found!"
 msgstr "Geen mailing-lists gevonden!"
 
-#: recvcmd.c:956
+#: recvcmd.c:985
 msgid "Can't decode all tagged attachments.  MIME-encapsulate the others?"
 msgstr "Kan niet alle bijlagen decoderen. De rest inpakken met MIME?"
 
@@ -5843,7 +5850,7 @@ msgstr "score: te veel argumenten"
 msgid "Error: score: invalid number"
 msgstr "Fout: score: ongeldig getal"
 
-#: send.c:240 send.c:2435
+#: send.c:240 send.c:2443
 msgid "No recipients were specified."
 msgstr "Er werden geen geadresseerden opgegeven."
 
@@ -5884,23 +5891,23 @@ msgstr "Reactie sturen naar %s%s?"
 msgid "No tagged messages are visible!"
 msgstr "Geen gemarkeerde berichten zichtbaar!"
 
-#: send.c:910
+#: send.c:918
 msgid "Include message in reply?"
 msgstr "Bericht in antwoord citeren?"
 
-#: send.c:915
+#: send.c:923
 msgid "Including quoted message..."
 msgstr "Geciteerde bericht wordt toegevoegd..."
 
-#: send.c:925 send.c:953 send.c:970
+#: send.c:933 send.c:961 send.c:978
 msgid "Could not include all requested messages!"
 msgstr "Kon niet alle berichten citeren!"
 
-#: send.c:939
+#: send.c:947
 msgid "Forward as attachment?"
 msgstr "Doorsturen als bijlage?"
 
-#: send.c:943
+#: send.c:951
 msgid "Preparing forwarded message..."
 msgstr "Voorbereiden door te sturen bericht..."
 
@@ -5909,7 +5916,7 @@ msgstr "Voorbereiden door te sturen bericht..."
 #. Answering yes generates an alternative content using
 #. $send_multipart_alternative_filter
 #.
-#: send.c:1149
+#: send.c:1157
 msgid "Generate multipart/alternative content?"
 msgstr "Genereer multipart/alternative-inhoud?"
 
@@ -5917,7 +5924,7 @@ msgstr "Genereer multipart/alternative-inhoud?"
 #. Message when saving fcc after sending.
 #. %s is the mailbox name.
 #.
-#: send.c:1257
+#: send.c:1265
 #, c-format
 msgid "Saving Fcc to %s"
 msgstr "Fcc wordt bewaard in %s"
@@ -5927,7 +5934,7 @@ msgstr "Fcc wordt bewaard in %s"
 #. if $fcc_before_send is set.
 #. %s is the mailbox name.
 #.
-#: send.c:1274
+#: send.c:1282
 #, fuzzy, c-format
 #| msgid "Saving Fcc to %s"
 msgid "Warning: Fcc to %s failed"
@@ -5939,7 +5946,7 @@ msgstr "Fcc wordt bewaard in %s"
 #. alternate (m)ailbox prompts for a different mailbox to try.
 #. (s)kip aborts saving.
 #.
-#: send.c:1289
+#: send.c:1297
 msgid "Fcc failed. (r)etry, alternate (m)ailbox, or (s)kip? "
 msgstr "Fcc mislukt. (n)ogmaal proberen, ander (p)ostvak, of (o)verslaan? "
 
@@ -5948,7 +5955,7 @@ msgstr "Fcc mislukt. (n)ogmaal proberen, ander (p)ostvak, of (o)verslaan? "
 #. (r)etry, alternate (m)ailbox, or (s)kip.
 #. Any similarity to famous leaders of the FSF is coincidental.
 #.
-#: send.c:1295
+#: send.c:1303
 msgid "rms"
 msgstr "npo"
 
@@ -5956,61 +5963,61 @@ msgstr "npo"
 #. This is the prompt to enter an "alternate (m)ailbox" when the
 #. initial Fcc fails.
 #.
-#: send.c:1303
+#: send.c:1311
 msgid "Fcc mailbox"
 msgstr "Fcc postvak"
 
-#: send.c:1369
+#: send.c:1377
 msgid "Save attachments in Fcc?"
 msgstr "Bijlages opslaan in Fcc?"
 
-#: send.c:1616
+#: send.c:1624
 msgid "Cannot postpone.  $postponed is unset"
 msgstr "Kan niet uitstellen.  $postponed is niet ingeschakeld"
 
-#: send.c:1859
+#: send.c:1867
 msgid "Recall postponed message?"
 msgstr "Uigesteld bericht hervatten?"
 
-#: send.c:2168
+#: send.c:2176
 msgid "Edit forwarded message?"
 msgstr "Doorgestuurd bericht wijzigen?"
 
-#: send.c:2232
+#: send.c:2240
 msgid "Abort unmodified message?"
 msgstr "Uitgesteld bericht afbreken?"
 
-#: send.c:2234
+#: send.c:2242
 msgid "Aborted unmodified message."
 msgstr "Bericht werd niet veranderd. Operatie afgebroken."
 
-#: send.c:2352
+#: send.c:2360
 msgid "No crypto backend configured.  Disabling message security setting."
 msgstr ""
 "Geen versleutelmogelijkheden zijn ingesteld.  Beveiligingsinstellingen voor "
 "berichten wordt uitgeschakeld."
 
-#: send.c:2421
+#: send.c:2429
 msgid "Message postponed."
 msgstr "Bericht uitgesteld."
 
-#: send.c:2443
+#: send.c:2451
 msgid "No subject, abort sending?"
 msgstr "Geen onderwerp. Versturen afbreken?"
 
-#: send.c:2447
+#: send.c:2455
 msgid "No subject specified."
 msgstr "Geen onderwerp."
 
-#: send.c:2461
+#: send.c:2469
 msgid "No attachments, abort sending?"
 msgstr "Geen bijlagen, versturen afbreken?"
 
-#: send.c:2464
+#: send.c:2472
 msgid "Attachment referenced in message is missing"
 msgstr "Bijlage waar in het bericht aan gerefereerd wordt ontbreekt"
 
-#: send.c:2544 smtp.c:245
+#: send.c:2552 smtp.c:245
 msgid "Sending message..."
 msgstr "Versturen van bericht..."
 
@@ -6018,11 +6025,11 @@ msgstr "Versturen van bericht..."
 #. In batch mode with $fcc_before_send set, Mutt will abort if any of
 #. the Fcc's fails.
 #.
-#: send.c:2555
+#: send.c:2563
 msgid "Fcc failed.  Aborting sending."
 msgstr ""
 
-#: send.c:2564
+#: send.c:2572
 msgid "Could not send the message."
 msgstr "Bericht kon niet verstuurd worden."
 
@@ -6032,15 +6039,15 @@ msgstr "Bericht kon niet verstuurd worden."
 #. Background sending may cause the original mailbox to be reopened,
 #. so this message was added in case that takes some time.
 #.
-#: send.c:2622 send.c:2648
+#: send.c:2630 send.c:2656
 msgid "Setting reply flags."
 msgstr "Antwoord-vlaggen worden ingesteld."
 
-#: send.c:2693
+#: send.c:2701
 msgid "Mail sent."
 msgstr "Bericht verstuurd."
 
-#: send.c:2693
+#: send.c:2701
 msgid "Sending in background."
 msgstr "Bericht wordt op de achtergrond verstuurd."
 
@@ -6048,7 +6055,7 @@ msgstr "Bericht wordt op de achtergrond verstuurd."
 #. Message displayed when the user chooses to background
 #. editing from the landing page.
 #.
-#: send.c:2758
+#: send.c:2766
 msgid "Editing backgrounded."
 msgstr "Bericht wordt op de achtergrond bewerkt."
 
@@ -6066,14 +6073,14 @@ msgstr "%s bestaat niet meer!"
 msgid "%s isn't a regular file."
 msgstr "%s is geen normaal bestand."
 
-#: sendlib.c:1116
+#: sendlib.c:1117
 #, c-format
 msgid "Could not open %s"
 msgstr "Kan %s niet openen"
 
 #. L10N: Prompt for $forward_decrypt when attaching or forwarding
 #. a message
-#: sendlib.c:1351
+#: sendlib.c:1377
 #, fuzzy
 #| msgid "Print tagged attachment(s)?"
 msgid "Decrypt message attachment?"
@@ -6084,7 +6091,7 @@ msgstr "Gemarkeerde bericht(en) afdrukken?"
 #. the message.  If they answer yes the message will be
 #. forwarded without decoding.
 #.
-#: sendlib.c:1432
+#: sendlib.c:1458
 msgid ""
 "There was a problem decoding the message for attachment.  Try again with "
 "decoding turned off?"
@@ -6095,7 +6102,7 @@ msgstr ""
 #. the message.  If they answer yes the message will be attached
 #. without decrypting it.
 #.
-#: sendlib.c:1440
+#: sendlib.c:1466
 msgid ""
 "There was a problem decrypting the message for attachment.  Try again with "
 "decryption turned off?"
@@ -6106,7 +6113,7 @@ msgstr ""
 #. should be a mime type, e.g. text/html.  This error is generated
 #. if that is missing.
 #.
-#: sendlib.c:1525
+#: sendlib.c:1551
 #, c-format
 msgid "Missing mime type from output of \"%s\"!"
 msgstr "Ontbrekend mime-type in de uitvoer van \"%s\"!"
@@ -6116,7 +6123,7 @@ msgstr "Ontbrekend mime-type in de uitvoer van \"%s\"!"
 #. should be a blank line.  This error is generated if the blank line
 #. is missing.
 #.
-#: sendlib.c:1537
+#: sendlib.c:1563
 #, c-format
 msgid "Missing blank line separator from output of \"%s\"!"
 msgstr "Missende lege regel in de uitvoer van \"%s\"!"
@@ -6129,7 +6136,7 @@ msgstr "Missende lege regel in de uitvoer van \"%s\"!"
 #. reports, this error is displayed, and the generation is blocked
 #. at the filter level.
 #.
-#: sendlib.c:1571
+#: sendlib.c:1597
 msgid ""
 "$send_multipart_alternative_filter does not support multipart type "
 "generation."
@@ -6137,20 +6144,20 @@ msgstr ""
 "$send_multipart_alternative_filter ondersteund niet het aanmaken van "
 "multipart-type."
 
-#: sendlib.c:2759
+#: sendlib.c:2798
 msgid "$sendmail must be set in order to send mail."
 msgstr "$sendmail moet ingesteld zijn om mail te kunnen versturen."
 
-#: sendlib.c:2860
+#: sendlib.c:2899
 #, c-format
 msgid "Error sending message, child exited %d (%s)."
 msgstr "Fout %d opgetreden tijdens versturen van bericht: %s."
 
-#: sendlib.c:2866
+#: sendlib.c:2905
 msgid "Output of the delivery process"
 msgstr "Uitvoer van het afleveringsproces"
 
-#: sendlib.c:3038
+#: sendlib.c:3077
 #, c-format
 msgid "Bad IDN %s while preparing resent-from."
 msgstr "Ongeldige IDN %s tijdens maken resent-from header."
@@ -6379,42 +6386,42 @@ msgstr "SMTP-sessie is mislukt: kan %s niet openen"
 msgid "SMTP session failed: unable to open %s"
 msgstr "SMTP-sessie is mislukt: kan %s niet openen"
 
-#: smtp.c:357
+#: smtp.c:359
 msgid "No from address given"
 msgstr "Geen van-adres opgegeven"
 
-#: smtp.c:414
+#: smtp.c:416
 msgid "SMTP session failed: read error"
 msgstr "SMTP-sessie is mislukt: leesfout"
 
-#: smtp.c:416
+#: smtp.c:418
 msgid "SMTP session failed: write error"
 msgstr "SMTP-sessie is mislukt: schrijffout"
 
-#: smtp.c:418
+#: smtp.c:420
 msgid "Invalid server response"
 msgstr "Ongeldige reactie van server"
 
-#: smtp.c:441
+#: smtp.c:443
 #, c-format
 msgid "Invalid SMTP URL: %s"
 msgstr "Ongeldig SMTP-URL: %s"
 
-#: smtp.c:603
+#: smtp.c:605
 #, c-format
 msgid "SMTP authentication method %s requires SASL"
 msgstr "SMTP-authenticatiemethode %s vereist SASL"
 
-#: smtp.c:610
+#: smtp.c:612
 #, c-format
 msgid "%s authentication failed, trying next method"
 msgstr "%s-authenticatie is mislukt; volgende methode wordt geprobeerd"
 
-#: smtp.c:626
+#: smtp.c:628
 msgid "SMTP authentication requires SASL"
 msgstr "SMTP-authenticatie vereist SASL"
 
-#: smtp.c:637
+#: smtp.c:639
 msgid "SASL authentication failed"
 msgstr "SASL-authenticatie is mislukt"
 
