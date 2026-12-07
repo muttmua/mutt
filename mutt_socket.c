@@ -600,7 +600,7 @@ int raw_socket_open(CONNECTION *conn)
     return -1;
   }
 # else
-  host_idna = conn->account.host;
+  host_idna = NONULL(conn->account.host);
 # endif
 
   if (!option(OPTNOCURSES))
@@ -653,17 +653,17 @@ int raw_socket_open(CONNECTION *conn)
   sin.sin_family = AF_INET;
 
 # if defined(HAVE_LIBIDN) || defined(HAVE_LIBIDN2)
-  if (idna_to_ascii_lz(conn->account.host, &host_idna, 1) != IDNA_SUCCESS)
+  if (idna_to_ascii_lz(NONULL(conn->account.host), &host_idna, 1) != IDNA_SUCCESS)
   {
-    mutt_error(_("Bad IDN \"%s\"."), conn->account.host);
+    mutt_error(_("Bad IDN \"%s\"."), NONULL(conn->account.host));
     return -1;
   }
 # else
-  host_idna = conn->account.host;
+  host_idna = NONULL(conn->account.host);
 # endif
 
   if (!option(OPTNOCURSES))
-    mutt_message(_("Looking up %s..."), conn->account.host);
+    mutt_message(_("Looking up %s..."), NONULL(conn->account.host));
 
   he = gethostbyname(host_idna);
 
@@ -673,13 +673,13 @@ int raw_socket_open(CONNECTION *conn)
 
   if (! he)
   {
-    mutt_error(_("Could not find the host \"%s\""), conn->account.host);
+    mutt_error(_("Could not find the host \"%s\""), NONULL(conn->account.host));
 
     return -1;
   }
 
   if (!option(OPTNOCURSES))
-    mutt_message(_("Connecting to %s..."), conn->account.host);
+    mutt_message(_("Connecting to %s..."), NONULL(conn->account.host));
 
   rc = -1;
   for (i = 0; he->h_addr_list[i] != NULL; i++)

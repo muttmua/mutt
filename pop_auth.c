@@ -414,7 +414,7 @@ static pop_auth_res_t pop_auth_user(POP_DATA *pop_data, const char *method)
 
   if (ret == 0)
   {
-    snprintf(buf, sizeof(buf), "PASS %s\r\n", pop_data->conn->account.pass);
+    snprintf(buf, sizeof(buf), "PASS %s\r\n", NONULL(pop_data->conn->account.pass));
     ret = pop_query_d(pop_data, buf, sizeof(buf),
 #ifdef DEBUG
                       /* don't print the password unless we're at the ungodly debugging level */

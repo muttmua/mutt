@@ -292,7 +292,7 @@ imap_auth_res_t imap_auth_gss(IMAP_DATA *idata, const char *method)
   mutt_buffer_addch(buf1, GSS_AUTH_P_NONE);
   mutt_buffer_addstr_n(buf1, ((char *)&buf_size) + 1, 3);
   /* server decides if principal can log in as user */
-  mutt_buffer_addstr(buf1, idata->conn->account.user);
+  mutt_buffer_addstr(buf1, NONULL(idata->conn->account.user));
   request_buf.value = buf1->data;
   request_buf.length = mutt_buffer_len(buf1);
   maj_stat = gss_wrap(&min_stat, context, 0, GSS_C_QOP_DEFAULT, &request_buf,
