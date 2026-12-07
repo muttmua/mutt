@@ -28,7 +28,7 @@
 #include "mutt_curses.h"
 
 /* Accounts aren't independently allocated.  They are members of the
- * CONNECTION and IMAP_DATA structs.  This function frees the char*
+ * CONNECTION and IMAP_MBOX structs.  This function frees the char*
  * members of the ACCOUNT and resets the integer values in case the
  * structure is reused in a loop.
  */
