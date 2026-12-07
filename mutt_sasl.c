@@ -226,7 +226,7 @@ int mutt_sasl_client_new(CONNECTION *conn, sasl_conn_t **saslconn)
   muttdbg(2, "SASL local ip: %s, remote ip:%s", NONULL(plp),
           NONULL(prp));
 
-  rc = sasl_client_new(service, conn->account.host, plp, prp,
+  rc = sasl_client_new(service, NONULL(conn->account.host), plp, prp,
                        mutt_sasl_get_callbacks(&conn->account), 0, saslconn);
 
   if (rc != SASL_OK)
@@ -258,7 +258,7 @@ int mutt_sasl_client_new(CONNECTION *conn, sasl_conn_t **saslconn)
       return -1;
     }
   }
-  if (conn->account.user[0])
+  if (conn->account.user)
   {
     muttdbg(2, "External authentication name: %s", conn->account.user);
     if (sasl_setprop(*saslconn, SASL_AUTH_EXTERNAL, conn->account.user) != SASL_OK)
