@@ -657,7 +657,7 @@ static int smtp_auth_sasl(CONNECTION *conn, const char *mechlist)
   const char *data = NULL;
   unsigned int data_len;
   BUFFER *temp_buf = NULL, *output_buf = NULL, *smtp_response_buf = NULL;
-  int rc = SMTP_AUTH_FAIL, sasl_rc, smtp_rc;
+  int rc = SMTP_AUTH_FAIL, sasl_rc, smtp_rc, pending_data = 0;
 
   if (mutt_sasl_client_new(conn, &saslconn) < 0)
     return SMTP_AUTH_FAIL;
@@ -688,9 +688,16 @@ static int smtp_auth_sasl(CONNECTION *conn, const char *mechlist)
   mutt_buffer_printf(output_buf, "AUTH %s", mech);
   if (data_len)
   {
-    mutt_buffer_addch(output_buf, ' ');
     mutt_buffer_to_base64(temp_buf, (const unsigned char *)data, data_len);
-    mutt_buffer_addstr(output_buf, mutt_b2s(temp_buf));
+    /* For gssapi, 'data' is often bigger than the max allowed SMTP line.
+     * If that's the case, don't include it in the initial response */
+    if (mutt_buffer_len(output_buf) + 1 + mutt_buffer_len(temp_buf) > 998)
+      pending_data = 1;
+    else
+    {
+      mutt_buffer_addch(output_buf, ' ');
+      mutt_buffer_addstr(output_buf, mutt_b2s(temp_buf));
+    }
   }
   mutt_buffer_addstr(output_buf, "\r\n");
 
@@ -705,26 +712,35 @@ static int smtp_auth_sasl(CONNECTION *conn, const char *mechlist)
     if (smtp_rc != smtp_ready)
       break;
 
-    if (mutt_buffer_from_base64(temp_buf, mutt_b2s(smtp_response_buf)) < 0)
+    /* This sends the AUTH token if it was too big to fit above */
+    if (pending_data)
     {
-      muttdbg(1, "error base64-decoding server response.");
-      goto fail;
-    }
-
-    do
-    {
-      sasl_rc = sasl_client_step(saslconn, mutt_b2s(temp_buf),
-                                 mutt_buffer_len(temp_buf),
-                                 &interaction, &data, &data_len);
-      if (sasl_rc == SASL_INTERACT)
-        mutt_sasl_interact(interaction);
-    }
-    while (sasl_rc == SASL_INTERACT);
-
-    if (data_len)
       mutt_buffer_to_base64(output_buf, (const unsigned char *)data, data_len);
+      pending_data = 0;
+    }
     else
-      mutt_buffer_clear(output_buf);
+    {
+      if (mutt_buffer_from_base64(temp_buf, mutt_b2s(smtp_response_buf)) < 0)
+      {
+        muttdbg(1, "error base64-decoding server response.");
+        goto fail;
+      }
+
+      do
+      {
+        sasl_rc = sasl_client_step(saslconn, mutt_b2s(temp_buf),
+                                   mutt_buffer_len(temp_buf),
+                                   &interaction, &data, &data_len);
+        if (sasl_rc == SASL_INTERACT)
+          mutt_sasl_interact(interaction);
+      }
+      while (sasl_rc == SASL_INTERACT);
+
+      if (data_len)
+        mutt_buffer_to_base64(output_buf, (const unsigned char *)data, data_len);
+      else
+        mutt_buffer_clear(output_buf);
+    }
     mutt_buffer_addstr(output_buf, "\r\n");
   }
   while (sasl_rc != SASL_FAIL);
