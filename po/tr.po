@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Mutt 2.2\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/muttmua/mutt/-/issues\n"
-"POT-Creation-Date: 2026-12-04 19:10+0800\n"
+"POT-Creation-Date: 2026-05-30 17:03+0300\n"
 "PO-Revision-Date: 2026-05-25 15:00+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: https://gitlab.com/bitigchi/mutt\n"
@@ -1930,19 +1930,19 @@ msgstr "[-- S/MIME ile imzalanmış bilginin sonu --]\n"
 msgid "[-- End of S/MIME encrypted data --]\n"
 msgstr "[-- S/MIME ile şifrelenmiş bilginin sonu --]\n"
 
-#: crypt-gpgme.c:3843
+#: crypt-gpgme.c:3817
 #, fuzzy
 #| msgid "[Can't display this user ID(unknown encoding)]"
 msgid "[Can't display this user ID (unknown encoding)]"
 msgstr "[Bu kullanıcı kimliği görüntülenemiyor (bilinmeyen kodlama)]"
 
-#: crypt-gpgme.c:3845
+#: crypt-gpgme.c:3819
 #, fuzzy
 #| msgid "[Can't display this user ID(invalid encoding)]"
 msgid "[Can't display this user ID (invalid encoding)]"
 msgstr "[Bu kullanıcı kimliği görüntülenemiyor (geçersiz kodlama)]"
 
-#: crypt-gpgme.c:3850
+#: crypt-gpgme.c:3824
 #, fuzzy
 #| msgid "[Can't display this user ID(invalid DN)]"
 msgid "[Can't display this user ID (invalid DN)]"
