@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Mutt 2.4.0\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/muttmua/mutt/-/issues\n"
 "POT-Creation-Date: 2026-12-04 19:10+0800\n"
-"PO-Revision-Date: 2026-05-30 16:08+0200\n"
+"PO-Revision-Date: 2026-12-07 14:52+0100\n"
 "Last-Translator: Grzegorz Szymaszek <gszymaszek@short.pl>\n"
 "Language-Team: Polish <mutt-po@mutt.org>\n"
 "Language: pl\n"
@@ -1935,24 +1935,18 @@ msgid "[-- End of S/MIME encrypted data --]\n"
 msgstr "[-- Koniec danych zaszyfrowanych S/MIME. --]\n"
 
 #: crypt-gpgme.c:3843
-#, fuzzy
-#| msgid "[Can't display this user ID(unknown encoding)]"
 msgid "[Can't display this user ID (unknown encoding)]"
 msgstr ""
-"[Nie można wyświetlić identyfikatora tego użytkownika (nieznane kodowanie)]"
+"[Nie można wyświetlić tego identyfikatora użytkownika (nieznane kodowanie)]"
 
 #: crypt-gpgme.c:3845
-#, fuzzy
-#| msgid "[Can't display this user ID(invalid encoding)]"
 msgid "[Can't display this user ID (invalid encoding)]"
 msgstr ""
-"[Nie można wyświetlić identyfikatora tego użytkownika (błędne kodowanie)]"
+"[Nie można wyświetlić tego identyfikatora użytkownika (błędne kodowanie)]"
 
 #: crypt-gpgme.c:3850
-#, fuzzy
-#| msgid "[Can't display this user ID(invalid DN)]"
 msgid "[Can't display this user ID (invalid DN)]"
-msgstr "[Nie można wyświetlić identyfikatora tego użytkownika (błędny DN)]"
+msgstr "[Nie można wyświetlić tego identyfikatora użytkownika (błędny DN)]"
 
 #. L10N:
 #. * The following are the headers for the "verify key" output from the
@@ -2709,17 +2703,6 @@ msgstr ""
 "~p              drukuj list\n"
 
 #: edit.c:53
-#, fuzzy
-#| msgid ""
-#| "~q              write file and quit editor\n"
-#| "~r file         read a file into the editor\n"
-#| "~t users        add users to the To: field\n"
-#| "~u              recall the previous line\n"
-#| "~v              edit message with the $visual editor\n"
-#| "~w file         write message to file\n"
-#| "~x              abort changes and quit editor\n"
-#| "~?              this message\n"
-#| ".               on a line by itself ends input\n"
 msgid ""
 "~q              write file and quit editor\n"
 "~r file         read a file into the editor\n"
@@ -2733,7 +2716,7 @@ msgid ""
 msgstr ""
 "~q              zapisz plik i wyjdź z edytora\n"
 "~r plik         wczytaj plik do edytora\n"
-"~t użytkownicy  dodaj użytkowników do pola Do:\n"
+"~t użytkownicy  dodaj adresy do pola Do:\n"
 "~u              odtwórz poprzednią linię\n"
 "~v              edytuj list edytorem zdefiniowanym w $visual\n"
 "~w plik         zapisz list do pliku\n"
@@ -3079,7 +3062,7 @@ msgstr "Uwierzytelnienie %s nie powiodło się."
 
 #: imap/auth_sasl.c:235 imap/auth_sasl_gnu.c:134 pop_auth.c:202 pop_auth.c:303
 msgid "SASL authentication failed."
-msgstr "Uwierzytelnienie SASL nie powiodło się."
+msgstr "Uwierzytelnienie SASL‑em nie powiodło się."
 
 #: imap/browse.c:60 imap/imap.c:800
 #, c-format
@@ -4161,11 +4144,11 @@ msgstr "MuttLisp: brak funkcji %s"
 
 #: mutt_sasl.c:198
 msgid "Unknown SASL profile"
-msgstr "SASL: błędny profil"
+msgstr "SASL: nieznany profil"
 
 #: mutt_sasl.c:234
 msgid "Error allocating SASL connection"
-msgstr "SASL: błąd ustanawiania połączenia"
+msgstr "SASL: błąd alokacji połączenia"
 
 #: mutt_sasl.c:245
 msgid "Error setting SASL security properties"
@@ -4173,11 +4156,9 @@ msgstr "SASL: błąd konfigurowania parametrów zabezpieczeń"
 
 #: mutt_sasl.c:256
 msgid "Error setting SASL external security strength"
-msgstr "SASL: błąd konfigurowania SSF hosta zdalnego"
+msgstr "SASL: błąd konfigurowania SSF‑a hosta zdalnego"
 
 #: mutt_sasl.c:266
-#, fuzzy
-#| msgid "Error setting SASL external user name"
 msgid "Error setting SASL external username"
 msgstr "SASL: błąd konfigurowania nazwy użytkownika hosta zdalnego"
 
@@ -6349,7 +6330,7 @@ msgstr "Błędny URL SMTP: %s"
 #: smtp.c:605
 #, c-format
 msgid "SMTP authentication method %s requires SASL"
-msgstr "Metoda uwierzytelniania SMTP %s wymaga SASL"
+msgstr "Metoda uwierzytelniania SMTP %s wymaga SASL‑a"
 
 #: smtp.c:612
 #, c-format
@@ -6358,11 +6339,11 @@ msgstr "Uwierzytelnianie %s nie powiodło się, próbuję kolejnej metody"
 
 #: smtp.c:628
 msgid "SMTP authentication requires SASL"
-msgstr "Uwierzytelnianie SMTP wymaga SASL"
+msgstr "Uwierzytelnianie SMTP wymaga SASL‑a"
 
 #: smtp.c:639
 msgid "SASL authentication failed"
-msgstr "Uwierzytelnianie SASL nie powiodło się"
+msgstr "Uwierzytelnianie SASL‑em nie powiodło się"
 
 #: sort.c:266
 msgid "Could not find sorting function! [report this bug]"
