@@ -12,20 +12,16 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Mutt 2.2\n"
+"Project-Id-Version: Mutt 2.4.3\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/muttmua/mutt/-/issues\n"
 "POT-Creation-Date: 2026-12-04 19:10+0800\n"
-"PO-Revision-Date: 2026-05-31 08:40+0200\n"
+"PO-Revision-Date: 2026-12-07 18:13+0100\n"
 "Last-Translator: Helge Kreutzmann <debian@helgefjell.de>\n"
 "Language-Team: German <mutt-po@mutt.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 2.2.1\n"
-"X-Poedit-Basepath: .\n"
-"X-Poedit-SearchPath-0: .\n"
-"X-Poedit-SearchPathExcluded-0: .git\n"
 
 # (to) tag → Auswählen
 # Art der Anführungszeichen: „“
@@ -2723,20 +2719,8 @@ msgstr ""
 "~M Nachrichten Wie ~m, mit Nachrichtenkopf\n"
 "~p             Nachricht ausdrucken\n"
 
-# FIXME users → adresses
 # #: edit.c:53
 #: edit.c:53
-#, fuzzy
-#| msgid ""
-#| "~q              write file and quit editor\n"
-#| "~r file         read a file into the editor\n"
-#| "~t users        add users to the To: field\n"
-#| "~u              recall the previous line\n"
-#| "~v              edit message with the $visual editor\n"
-#| "~w file         write message to file\n"
-#| "~x              abort changes and quit editor\n"
-#| "~?              this message\n"
-#| ".               on a line by itself ends input\n"
 msgid ""
 "~q              write file and quit editor\n"
 "~r file         read a file into the editor\n"
@@ -4202,8 +4186,6 @@ msgid "Error setting SASL external security strength"
 msgstr "Fehler beim Setzen der externen SASL-Sicherheitsstärke"
 
 #: mutt_sasl.c:266
-#, fuzzy
-#| msgid "Error setting SASL external user name"
 msgid "Error setting SASL external username"
 msgstr "Fehler beim Setzen des externen SASL-Benutzernamens"
 
@@ -5696,7 +5678,7 @@ msgstr ""
 #. L10N: Used for the $forward_references prompt
 #: recvcmd.c:660 send.c:894
 msgid "Include References header in forward?"
-msgstr ""
+msgstr "Beim Weiterleiten Referenz-Kopfzeilen einschließen?"
 
 #: recvcmd.c:686
 msgid "Forward MIME encapsulated?"
