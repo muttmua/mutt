@@ -54,7 +54,7 @@ msgstr ""
 "Project-Id-Version: mutt 2.4.0\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/muttmua/mutt/-/issues\n"
 "POT-Creation-Date: 2026-12-04 19:10+0800\n"
-"PO-Revision-Date: 2026-06-02 21:04+0200\n"
+"PO-Revision-Date: 2026-12-08 16:20+0100\n"
 "Last-Translator: Ivan Vilata i Balaguer <ivan@selidor.net>\n"
 "Language-Team: Catalan <ca@dodds.net>\n"
 "Language: ca\n"
@@ -2887,17 +2887,6 @@ msgstr ""
 "~p                     Imprimeix el missatge.\n"
 
 #: edit.c:53
-#, fuzzy
-#| msgid ""
-#| "~q              write file and quit editor\n"
-#| "~r file         read a file into the editor\n"
-#| "~t users        add users to the To: field\n"
-#| "~u              recall the previous line\n"
-#| "~v              edit message with the $visual editor\n"
-#| "~w file         write message to file\n"
-#| "~x              abort changes and quit editor\n"
-#| "~?              this message\n"
-#| ".               on a line by itself ends input\n"
 msgid ""
 "~q              write file and quit editor\n"
 "~r file         read a file into the editor\n"
@@ -2911,7 +2900,7 @@ msgid ""
 msgstr ""
 "~q                     Escriu el fitxer i abandona l’editor.\n"
 "~r FITXER              Llegeix un FITXER a l’editor.\n"
-"~t USUARIS             Afegeix els USUARIS al camp «To:».\n"
+"~t ADRECES             Afegeix les ADRECES al camp «To:».\n"
 "~u                     Retorna a la línia anterior.\n"
 "~v                     Edita el missatge amb l’editor $visual.\n"
 "~w FITXER              Escriu el missatge al FITXER.\n"
@@ -4418,8 +4407,6 @@ msgid "Error setting SASL external security strength"
 msgstr "Error en establir el nivell de seguretat extern de SASL."
 
 #: mutt_sasl.c:266
-#, fuzzy
-#| msgid "Error setting SASL external user name"
 msgid "Error setting SASL external username"
 msgstr "Error en establir el nom d’usuari extern de SASL."
 
@@ -5990,7 +5977,7 @@ msgstr "Reenviar amb MIME les adjuncions marcades no descodificables?"
 #. L10N: Used for the $forward_references prompt
 #: recvcmd.c:660 send.c:894
 msgid "Include References header in forward?"
-msgstr ""
+msgstr "Voleu incloure la capçalera «References:» al reenviament?"
 
 #: recvcmd.c:686
 msgid "Forward MIME encapsulated?"
