@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Mutt 2.2\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/muttmua/mutt/-/issues\n"
-"POT-Creation-Date: 2026-05-30 17:03+0300\n"
-"PO-Revision-Date: 2026-05-25 15:00+0300\n"
+"POT-Creation-Date: 2026-12-07 13:15+0300\n"
+"PO-Revision-Date: 2026-12-09 20:30+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: https://gitlab.com/bitigchi/mutt\n"
 "Language: tr\n"
@@ -338,7 +338,7 @@ msgstr "%s için (geçerli) autocrypt anahtarı bulunamadı."
 #.
 #: autocrypt/autocrypt.c:862
 msgid "Scan a mailbox for autocrypt headers?"
-msgstr "Bir posta kutusu autocrypt üstbilgisi için taransın mı?"
+msgstr "Bir posta kutusu autocrypt üst bilgisi için taransın mı?"
 
 #. L10N:
 #. The prompt for a mailbox to scan for Autocrypt: headers
@@ -356,7 +356,7 @@ msgstr "Posta kutusu tara"
 #.
 #: autocrypt/autocrypt.c:891
 msgid "Scan another mailbox for autocrypt headers?"
-msgstr "Başka bir posta kutusu autocrypt üstbilgisi için taransın mı?"
+msgstr "Başka bir posta kutusu autocrypt üst bilgisi için taransın mı?"
 
 #. L10N: Autocrypt Account Menu Help line:
 #. create new account
@@ -734,7 +734,7 @@ msgstr "%s: Böyle bir nesne yok"
 #: color.c:647
 #, c-format
 msgid "%s: command valid only for index, body, header objects"
-msgstr "%s: Komut yalnızca indeks, gövde, üstbilgi nesneleri için geçerlidir"
+msgstr "%s: Komut yalnızca indeks, gövde, üst bilgi nesneleri için geçerlidir"
 
 #: color.c:655
 #, c-format
@@ -764,7 +764,7 @@ msgstr "argüman sayısı pek fazla"
 
 #: color.c:1037
 msgid "default colors not supported"
-msgstr "öntanımlı renkler desteklenmiyor"
+msgstr "varsayılan renkler desteklenmiyor"
 
 #. L10N: Used for the $crypt_verify_sig prompt
 #: commands.c:189
@@ -824,7 +824,7 @@ msgstr "Komut: "
 
 #: commands.c:381 commands.c:391 recvcmd.c:190 recvcmd.c:203
 msgid "Warning: message contains no From: header"
-msgstr "Uyarı: İleti Kimden: üstbilgisi içermiyor"
+msgstr "Uyarı: İleti Kimden: üst bilgisi içermiyor"
 
 #: commands.c:399 recvcmd.c:213
 msgid "Bounce message to: "
@@ -1209,7 +1209,7 @@ msgstr "Hiçbiri"
 
 #: compose.c:325
 msgid " (inline PGP)"
-msgstr " (satıriçi PGP)"
+msgstr " (satır içi PGP)"
 
 #: compose.c:327
 msgid " (PGP/MIME)"
@@ -1225,7 +1225,7 @@ msgstr " (OppEnc kipi)"
 
 #: compose.c:348 compose.c:358
 msgid "<default>"
-msgstr "<öntanımlı>"
+msgstr "<varsayılan>"
 
 #: compose.c:371
 msgid "Encrypt with: "
@@ -1505,20 +1505,20 @@ msgstr "Anahtar parolaları unutuldu."
 #: crypt.c:189
 msgid "Inline PGP can't be used with attachments.  Revert to PGP/MIME?"
 msgstr ""
-"Satıriçi PGP eklerle birlikte kullanılamaz. PGP/MIME'a geri dönülsün mü?"
+"Satır içi PGP eklerle birlikte kullanılamaz. PGP/MIME'a geri dönülsün mü?"
 
 #: crypt.c:191
 msgid "Mail not sent: inline PGP can't be used with attachments."
-msgstr "E-posta gönderilmedi: Satıriçi PGP eklerle birlikte kullanılamaz."
+msgstr "E-posta gönderilmedi: Satır içi PGP eklerle birlikte kullanılamaz."
 
 #: crypt.c:199
 msgid "Inline PGP can't be used with format=flowed.  Revert to PGP/MIME?"
 msgstr ""
-"Satıriçi PGP format=flowed ile kullanılamaz. PGP/MIME'a geri dönülsün mü?"
+"Satır içi PGP format=flowed ile kullanılamaz. PGP/MIME'a geri dönülsün mü?"
 
 #: crypt.c:201
 msgid "Mail not sent: inline PGP can't be used with format=flowed."
-msgstr "E-posta gönderilmedi: Satıriçi PGP format=flowed ile kullanılamaz."
+msgstr "E-posta gönderilmedi: Satır içi PGP format=flowed ile kullanılamaz."
 
 #: crypt.c:208 cryptglue.c:124 pgpkey.c:591 pgpkey.c:778
 msgid "Invoking PGP..."
@@ -1526,7 +1526,7 @@ msgstr "PGP çağrılıyor..."
 
 #: crypt.c:218
 msgid "Message can't be sent inline.  Revert to using PGP/MIME?"
-msgstr "İleti satıriçi olarak gönderilemez. PGP/MIME'a geri dönülsün mü?"
+msgstr "İleti satır içi olarak gönderilemez. PGP/MIME'a geri dönülsün mü?"
 
 #: crypt.c:220 send.c:2422
 msgid "Mail not sent."
@@ -1671,7 +1671,7 @@ msgstr "veri imzalanırken hata: %s\n"
 #: crypt-gpgme.c:1238
 msgid "$pgp_sign_as unset and no default key specified in ~/.gnupg/gpg.conf"
 msgstr ""
-"pgp_sign_as ayarlanmamış ve ~/.gnupg/gpg.conf içinde öntanımlı anahtar "
+"pgp_sign_as ayarlanmamış ve ~/.gnupg/gpg.conf içinde varsayılan anahtar "
 "belirtilmemiş"
 
 #: crypt-gpgme.c:1420
@@ -1930,21 +1930,15 @@ msgstr "[-- S/MIME ile imzalanmış bilginin sonu --]\n"
 msgid "[-- End of S/MIME encrypted data --]\n"
 msgstr "[-- S/MIME ile şifrelenmiş bilginin sonu --]\n"
 
-#: crypt-gpgme.c:3817
-#, fuzzy
-#| msgid "[Can't display this user ID(unknown encoding)]"
+#: crypt-gpgme.c:3843
 msgid "[Can't display this user ID (unknown encoding)]"
 msgstr "[Bu kullanıcı kimliği görüntülenemiyor (bilinmeyen kodlama)]"
 
-#: crypt-gpgme.c:3819
-#, fuzzy
-#| msgid "[Can't display this user ID(invalid encoding)]"
+#: crypt-gpgme.c:3845
 msgid "[Can't display this user ID (invalid encoding)]"
 msgstr "[Bu kullanıcı kimliği görüntülenemiyor (geçersiz kodlama)]"
 
-#: crypt-gpgme.c:3824
-#, fuzzy
-#| msgid "[Can't display this user ID(invalid DN)]"
+#: crypt-gpgme.c:3850
 msgid "[Can't display this user ID (invalid DN)]"
 msgstr "[Bu kullanıcı kimliği görüntülenemiyor (geçersiz DN)]"
 
@@ -2365,7 +2359,7 @@ msgstr "İleti yok."
 
 #: curs_main.c:68 mx.c:1227 pager.c:58 recvattach.c:46
 msgid "Mailbox is read-only."
-msgstr "Posta kutusu saltokunur."
+msgstr "Posta kutusu salt okunur."
 
 #: curs_main.c:69 pager.c:59 recvattach.c:1373
 msgid "Function not permitted in attach-message mode."
@@ -2383,7 +2377,7 @@ msgstr "%s: İşleme ACL tarafından izin verilmiyor"
 
 #: curs_main.c:367
 msgid "Cannot toggle write on a readonly mailbox!"
-msgstr "Saltokunur bir posta kutusu yazılabilir yapılamaz!"
+msgstr "Salt okunur bir posta kutusu yazılabilir yapılamaz!"
 
 #: curs_main.c:374
 msgid "Changes to folder will be written on folder exit."
@@ -2511,7 +2505,7 @@ msgstr "IMAP sunucularından çıkış yapıldı."
 
 #: curs_main.c:1340
 msgid "Open mailbox in read-only mode"
-msgstr "Posta kutusunu saltokunur kipte aç"
+msgstr "Posta kutusunu salt okunur kipte aç"
 
 #: curs_main.c:1342
 msgid "Open mailbox"
@@ -2550,7 +2544,7 @@ msgstr "İlmekler bağlanamıyor"
 
 #: curs_main.c:1588
 msgid "No Message-ID: header available to link thread"
-msgstr "İlmeği bağlamada kullanılabilecek bir \"Message-ID:\" üstbilgisi yok"
+msgstr "İlmeği bağlamada kullanılabilecek bir \"Message-ID:\" üst bilgisi yok"
 
 #: curs_main.c:1590
 msgid "First, please tag a message to be linked here"
@@ -2699,24 +2693,13 @@ msgstr ""
 "~b adresler\tGizli kopya: alanına adresler ekle\n"
 "~c adresler\tKopya: alanına adresler ekle\n"
 "~f iletiler\tiletileri içer\n"
-"~F iletiler\t~f ile aynı, ek olarak üstbilgiyi de içer\n"
-"~h\t\tileti üstbilgisini düzenle\n"
+"~F iletiler\t~f ile aynı, ek olarak üst bilgiyi de içer\n"
+"~h\t\tileti üst bilgisini düzenle\n"
 "~m iletiler\tiletileri içer ve alıntıla\n"
-"~M iletiler\t~m ile aynı, ek olarak üstbilgiyi de içer\n"
+"~M iletiler\t~m ile aynı, ek olarak üst bilgiyi de içer\n"
 "~p\t\tiletiyi yazdır\n"
 
 #: edit.c:53
-#, fuzzy
-#| msgid ""
-#| "~q              write file and quit editor\n"
-#| "~r file         read a file into the editor\n"
-#| "~t users        add users to the To: field\n"
-#| "~u              recall the previous line\n"
-#| "~v              edit message with the $visual editor\n"
-#| "~w file         write message to file\n"
-#| "~x              abort changes and quit editor\n"
-#| "~?              this message\n"
-#| ".               on a line by itself ends input\n"
 msgid ""
 "~q              write file and quit editor\n"
 "~r file         read a file into the editor\n"
@@ -2728,15 +2711,15 @@ msgid ""
 "~?              this message\n"
 ".               on a line by itself ends input\n"
 msgstr ""
-"~q\t\tdosyayı kaydedip metin düzenleyicisinden çık\n"
-"~r dosya\t\tdosyayı metin düzenleyicisiyle aç\n"
-"~t adlar\tadları gönderilenler (To:) listesine ekle\n"
-"~u\t\tönceki satırı yeniden çağır\n"
-"~v\t\tiletiyi $visual metin düzenleyiciyle düzenle\n"
-"~w dosya\t\tiletiyi dosyaya kaydet\n"
-"~x\t\tdeğişiklikleri iptal et ve metin düzenleyiciden çık\n"
-"~?\t\tbu ileti\n"
-".\t\ttek '.' içeren bir satır girdiyi sonlandırır\n"
+"~q              dosyayı yaz ve düzenleyiciden çık\n"
+"~r dosya        dosyayı metin düzenleyicisiyle aç\n"
+"~t kullanıcılar To: alanına adresler ekle\n"
+"~u              önceki satırı yeniden çağır\n"
+"~v              iletiyi $visual düzenleyicisiyle düzenle\n"
+"~w dosya        iletiyi dosyaya yaz\n"
+"~x              değişiklikleri at ve düzenleyiciden çık\n"
+"~?              bu ileti\n"
+".               tek \".\", girişi sonlandırır\n"
 
 #: edit.c:192
 #, c-format
@@ -3248,7 +3231,7 @@ msgstr "imap_sync_mailbox: EXPUNGE başarısız"
 #: imap/imap.c:2203
 #, c-format
 msgid "Header search without header name: %s"
-msgstr "Üstbilgi adı olmadan üstbilgi araması: %s"
+msgstr "Üstbilgi adı olmadan üst bilgi araması: %s"
 
 #: imap/imap.c:2279
 msgid "Bad mailbox name"
@@ -3293,7 +3276,7 @@ msgstr "Tamsayı taşması -- bellek ayrılamıyor."
 #. Comparing the cached data with the IMAP server's data
 #: imap/message.c:461
 msgid "Evaluating cache..."
-msgstr "Önbellek inceleniyor..."
+msgstr "Ön bellek inceleniyor..."
 
 #. L10N:
 #. Fetching IMAP flag changes, using the CONDSTORE extension
@@ -3312,7 +3295,7 @@ msgstr "QRESYNC başarısız oldu. Posta kutusu yeniden açılıyor."
 
 #: imap/message.c:875
 msgid "Unable to fetch headers from this IMAP server version."
-msgstr "Bu IMAP sunucusu sürümünden üstbilgi alınamıyor."
+msgstr "Bu IMAP sunucusu sürümünden üst bilgi alınamıyor."
 
 #: imap/message.c:888
 #, c-format
@@ -3321,7 +3304,7 @@ msgstr "Geçici dosya %s oluşturulamadı!"
 
 #: imap/message.c:896 pop.c:310
 msgid "Fetching message headers..."
-msgstr "İleti üstbilgisi alınıyor..."
+msgstr "İleti üst bilgisi alınıyor..."
 
 #: imap/message.c:1112 imap/message.c:1191 pop.c:631
 msgid "Fetching message..."
@@ -3402,7 +3385,7 @@ msgstr "Uyarı: '%2$s' adresindeki '%1$s' IDN'si hatalı.\n"
 
 #: init.c:1796
 msgid "invalid header field"
-msgstr "geçersiz üstbilgi alanı"
+msgstr "geçersiz üst bilgi alanı"
 
 #: init.c:1822
 #, c-format
@@ -3426,7 +3409,7 @@ msgstr "%s: Bilinmeyen değişken"
 
 #: init.c:2302
 msgid "prefix is illegal with reset"
-msgstr "\"reset\" komutunda önek kullanılamaz"
+msgstr "\"reset\" komutunda ön ek kullanılamaz"
 
 #: init.c:2308
 msgid "value is illegal with reset"
@@ -3906,9 +3889,9 @@ msgstr ""
 "  -e <komut>\tbaşlangıçta çalıştırılacak komut\n"
 "  -f <dosya>\tokunacak posta kutusu\n"
 "  -F <dosya>\tyapılandırma dosyası (muttrc'ye alternatif)\n"
-"  -H <dosya>\tüstbilgi ve gövdenin okunacağı örnek dosya\n"
+"  -H <dosya>\tüst bilgi ve gövdenin okunacağı örnek dosya\n"
 "  -i <dosya>\tileti gövdesine eklenecek dosya\n"
-"  -m <tür>\t öntanımlı posta kutusu\n"
+"  -m <tür>\t varsayılan posta kutusu\n"
 "  -n\t\tsistem geneli Muttrc dosyasını okuma\n"
 "  -p\t\tgönderilmesi ertelenmiş iletiyi çağır"
 
@@ -3925,7 +3908,7 @@ msgid ""
 "  -h\t\tthis help message"
 msgstr ""
 "  -Q <değişken> yapılandırma değişkenini sorgula\n"
-"  -R\t\tposta kutusunu saltokunur aç\n"
+"  -R\t\tposta kutusunu salt okunur aç\n"
 "  -s <konu>\tileti konusu (boşluk içeriyorsa çift tırnak içine alınmalı)\n"
 "  -v\t\tsürüm ve inşa bilgilerini gösterir\n"
 "  -x\t\tmailx gönderme kipini taklit et\n"
@@ -4168,8 +4151,6 @@ msgid "Error setting SASL external security strength"
 msgstr "SASL dış güvenlik kuvveti ayarlanırken hata"
 
 #: mutt_sasl.c:266
-#, fuzzy
-#| msgid "Error setting SASL external user name"
 msgid "Error setting SASL external username"
 msgstr "SASL dış kullanıcı adı ayarlanırken hata"
 
@@ -4734,14 +4715,14 @@ msgstr "gövdesi İFADE ile eşleşen iletiler"
 #.
 #: pattern.c:80
 msgid "messages whose body or headers match EXPR"
-msgstr "gövdesi veya üstbilgisi İFADE ile eşleşen iletiler"
+msgstr "gövdesi veya üst bilgisi İFADE ile eşleşen iletiler"
 
 #. L10N:
 #. Pattern Completion Menu description for ~c
 #.
 #: pattern.c:85
 msgid "messages whose CC header matches EXPR"
-msgstr "Kopya üstbilgisi İFADE ile eşleşen iletiler"
+msgstr "Kopya üst bilgisi İFADE ile eşleşen iletiler"
 
 #. L10N:
 #. Pattern Completion Menu description for ~C
@@ -4769,7 +4750,7 @@ msgstr "silinen iletiler"
 #.
 #: pattern.c:105
 msgid "messages whose Sender header matches EXPR"
-msgstr "Gönderen üstbilgisi İFADE ile eşleşen iletiler"
+msgstr "Gönderen üst bilgisi İFADE ile eşleşen iletiler"
 
 #. L10N:
 #. Pattern Completion Menu description for ~E
@@ -4783,7 +4764,7 @@ msgstr "süresi dolmuş iletiler"
 #.
 #: pattern.c:115
 msgid "messages whose From header matches EXPR"
-msgstr "Kimden üstbilgisi İFADE ile eşleşen iletiler"
+msgstr "Kimden üst bilgisi İFADE ile eşleşen iletiler"
 
 #. L10N:
 #. Pattern Completion Menu description for ~F
@@ -4811,7 +4792,7 @@ msgstr "şifrelenmiş iletiler"
 #.
 #: pattern.c:135
 msgid "messages whose header matches EXPR"
-msgstr "üstbilgisi İFADE ile eşleşen iletiler"
+msgstr "üst bilgisi İFADE ile eşleşen iletiler"
 
 #. L10N:
 #. Pattern Completion Menu description for ~H
@@ -4924,7 +4905,7 @@ msgstr "halihazırda okunmuş iletiler"
 #.
 #: pattern.c:215
 msgid "messages whose Subject header matches EXPR"
-msgstr "konu üstbilgisi İFADE ile eşleşen iletiler"
+msgstr "konu üst bilgisi İFADE ile eşleşen iletiler"
 
 #. L10N:
 #. Pattern Completion Menu description for ~S
@@ -4946,7 +4927,7 @@ msgstr "yerine başkası gelen iletiler"
 #.
 #: pattern.c:233
 msgid "messages whose To header matches EXPR"
-msgstr "kime üstbilgisi İFADE ile eşleşen iletiler"
+msgstr "kime üst bilgisi İFADE ile eşleşen iletiler"
 
 #. L10N:
 #. Pattern Completion Menu description for ~T
@@ -4988,7 +4969,7 @@ msgstr "şifreli olarak doğrulanan iletiler"
 #.
 #: pattern.c:263
 msgid "messages whose References header matches EXPR"
-msgstr "Başvurular üstbilgisi İFADE ile eşleşen iletiler"
+msgstr "Başvurular üst bilgisi İFADE ile eşleşen iletiler"
 
 #. L10N:
 #. Pattern Completion Menu description for ~X
@@ -5364,7 +5345,7 @@ msgstr "TOP komutu sunucu tarafından desteklenmiyor."
 
 #: pop.c:150
 msgid "Can't write header to temporary file!"
-msgstr "Geçici dosyaya üstbilgi yazılamıyor!"
+msgstr "Geçici dosyaya üst bilgi yazılamıyor!"
 
 #: pop.c:305 pop_lib.c:213
 msgid "Command UIDL is not supported by server."
@@ -5486,11 +5467,11 @@ msgstr "Ertelenen ileti yok."
 
 #: postpone.c:490 postpone.c:511 postpone.c:545
 msgid "Illegal crypto header"
-msgstr "İzin verilmeyen kripto üstbilgisi"
+msgstr "İzin verilmeyen kripto üst bilgisi"
 
 #: postpone.c:531
 msgid "Illegal S/MIME header"
-msgstr "Geçersiz S/MIME üstbilgisi"
+msgstr "Geçersiz S/MIME üst bilgisi"
 
 #: postpone.c:632 postpone.c:747 postpone.c:770
 msgid "Decrypting message..."
@@ -5729,7 +5710,7 @@ msgstr "Zincirin zaten son elemanını seçmiş durumdasınız."
 
 #: remailer.c:713
 msgid "Mixmaster doesn't accept Cc or Bcc headers."
-msgstr "Mixmaster Cc veya Bcc üstbilgisini kabul etmez."
+msgstr "Mixmaster Cc veya Bcc üst bilgisini kabul etmez."
 
 #: remailer.c:737
 msgid ""
@@ -5986,7 +5967,7 @@ msgstr "E-posta gönderildi."
 
 #: send.c:2701
 msgid "Sending in background."
-msgstr "Ardalanda gönderiliyor."
+msgstr "Arka planda gönderiliyor."
 
 #. L10N:
 #. Message displayed when the user chooses to background
@@ -5994,7 +5975,7 @@ msgstr "Ardalanda gönderiliyor."
 #.
 #: send.c:2766
 msgid "Editing backgrounded."
-msgstr "Düzenleme ardalana alındı."
+msgstr "Düzenleme arka plana alındı."
 
 #: sendlib.c:472
 msgid "No boundary parameter found! [report this error]"
@@ -6466,7 +6447,7 @@ msgstr "geçerli hesabın prefer-encrypt bayrağını aç/kapat"
 #.
 #: OPS:75
 msgid "list and select backgrounded compose sessions"
-msgstr "ardalana alınmış oluşturma oturumlarını listele ve seç"
+msgstr "Arka plana alınmış oluşturma oturumlarını listele ve seç"
 
 #. L10N: Help screen description for OP_BOTTOM_PAGE
 #. generic menu: <bottom-page>
@@ -6625,7 +6606,7 @@ msgstr "gönderen alanını düzenle"
 #.
 #: OPS:189
 msgid "edit the message with headers"
-msgstr "iletiyi üstbilgiyle birlikte düzenle"
+msgstr "iletiyi üst bilgiyle birlikte düzenle"
 
 #. L10N: Help screen description for OP_COMPOSE_EDIT_MESSAGE
 #. compose menu: <edit-message>
@@ -6763,7 +6744,7 @@ msgstr "geçerli ileti göndericisine yeni ileti yaz"
 #.
 #: OPS:289
 msgid "toggle disposition between inline/attachment"
-msgstr "satıriçi/ek olarak dispozisyon kipleri arasında geçiş yap"
+msgstr "satır içi/ek olarak dispozisyon kipleri arasında geçiş yap"
 
 #. L10N: Help screen description for OP_COMPOSE_TOGGLE_UNLINK
 #. compose menu: <toggle-unlink>
@@ -6921,7 +6902,7 @@ msgstr "gönderen tam adresini görüntüle"
 #.
 #: OPS:405
 msgid "display message and toggle header weeding"
-msgstr "iletiyi görüntüle ve üstbilgi görüntülemesini aç/kapat"
+msgstr "iletiyi görüntüle ve üst bilgi görüntülemesini aç/kapat"
 
 #. L10N: Help screen description for OP_DISPLAY_MESSAGE
 #. index menu: <display-message>
@@ -7328,7 +7309,7 @@ msgstr "tarayıcıdan yeni bir posta kutusu seç"
 #.
 #: OPS:702
 msgid "select a new mailbox from the browser in read only mode"
-msgstr "tarayıcıdan yeni bir posta kutusunu saltokunur kipte seç"
+msgstr "tarayıcıdan yeni bir posta kutusunu salt okunur kipte seç"
 
 #. L10N: Help screen description for OP_MAIN_CHANGE_FOLDER
 #. index menu: <change-folder>
@@ -7344,7 +7325,7 @@ msgstr "başka bir dizin aç"
 #.
 #: OPS:714
 msgid "open a different folder in read only mode"
-msgstr "başka bir dizini saltokunur aç"
+msgstr "başka bir dizini salt okunur aç"
 
 #. L10N: Help screen description for OP_MAIN_CLEAR_FLAG
 #. index menu: <clear-flag>
@@ -7634,7 +7615,7 @@ msgstr "alıntı metni atla"
 #.
 #: OPS:928
 msgid "skip beyond headers"
-msgstr "üstbilgiden sonrasını atla"
+msgstr "üst bilgiden sonrasını atla"
 
 #. L10N: Help screen description for OP_PAGER_TOP
 #. pager menu: <top>
