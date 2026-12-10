@@ -1,12 +1,13 @@
 # Swedish messages for Mutt.
-# Copyright (C) Johan Svedberg 2004-2007 <johan@svedberg.com>
-# Daniel Nylander <po@danielnylander.se>, 2025.
+# Copyright (C) Free Software Foundation 
+# Johan Svedberg 2004-2007 <johan@svedberg.com>
+# Daniel Nylander <po@danielnylander.se>, 2025, 2026.
 msgid ""
 msgstr ""
-"Project-Id-Version: Mutt 2.3.0\n"
+"Project-Id-Version: Mutt 2.5.0\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/muttmua/mutt/-/issues\n"
-"POT-Creation-Date: 2026-12-04 19:10+0800\n"
-"PO-Revision-Date: 2026-01-09 07:04+0100\n"
+"POT-Creation-Date: 2026-12-09 03:21+0100\n"
+"PO-Revision-Date: 2026-12-09 00:00+0100\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
@@ -148,7 +149,7 @@ msgstr "Fel uppstod vid körning av \"%s\"!"
 
 #: attach.c:149
 msgid "Failure to open file to parse headers."
-msgstr "Misslyckades med att öpppna fil för att tolka huvuden."
+msgstr "Misslyckades med att öppna filen för att tolka rubrikerna."
 
 #: attach.c:181
 msgid "Failure to open file to strip headers."
@@ -2309,7 +2310,7 @@ msgstr "Felhistorik"
 #: curs_lib.c:788
 #, c-format
 msgid "%1$s %2$s/%3$s (%4$d%%)"
-msgstr ""
+msgstr "%1$s %2$s/%3$s (%4$d%%)"
 
 #. L10N:
 #. * This is a progress status message, printed as longer-running actions
@@ -2328,7 +2329,7 @@ msgstr ""
 #: curs_lib.c:811
 #, c-format
 msgid "%1$s %2$s (%3$d%%)"
-msgstr ""
+msgstr "%1$s %2$s (%3$d%%)"
 
 #: curs_lib.c:1039 mutt_socket.c:707 mutt_ssl.c:622
 msgid "unknown error"
@@ -2671,17 +2672,6 @@ msgid "Cannot undelete message"
 msgstr "Kan inte återställa meddelandet"
 
 #: edit.c:42
-#, fuzzy
-#| msgid ""
-#| "~~\t\tinsert a line beginning with a single ~\n"
-#| "~b addresses\tadd addresses to the Bcc: field\n"
-#| "~c addresses\tadd addresses to the Cc: field\n"
-#| "~f messages\tinclude messages\n"
-#| "~F messages\tsame as ~f, except also include headers\n"
-#| "~h\t\tedit the message header\n"
-#| "~m messages\tinclude and quote messages\n"
-#| "~M messages\tsame as ~m, except include headers\n"
-#| "~p\t\tprint the message\n"
 msgid ""
 "~~              insert a line beginning with a single ~\n"
 "~b addresses    add addresses to the Bcc: field\n"
@@ -2693,28 +2683,17 @@ msgid ""
 "~M messages     same as ~m, except include headers\n"
 "~p              print the message\n"
 msgstr ""
-"~~\t\tinfoga en rad som börjar med ett enda ~\n"
+"~~\tinfoga en rad som börjar med ett enda ~\n"
 "~b adresser\tlägg till adresser i fältet Bcc:\n"
 "~c adresser\tlägg till adresser i fältet Cc:\n"
 "~f meddelanden\tinkludera meddelanden\n"
-"~F meddelanden\tsamma som ~f, men inkluderar även rubriker\n"
-"~h\t\tredigera meddelandets rubrik\n"
+"~F meddelanden\tsamma som ~f, men inkludera även rubriker\n"
+"~h\tredigera meddelanderubriken\n"
 "~m meddelanden\tinkludera och citera meddelanden\n"
-"~M meddelanden\tsamma som ~m, men inkluderar rubriker\n"
-"~p\t\tskriv ut meddelandet\n"
+"~M meddelanden\tsamma som ~m, men inkludera rubriker\n"
+"~p\tskriv ut meddelandet\n"
 
 #: edit.c:53
-#, fuzzy
-#| msgid ""
-#| "~q\t\twrite file and quit editor\n"
-#| "~r file\t\tread a file into the editor\n"
-#| "~t users\tadd users to the To: field\n"
-#| "~u\t\trecall the previous line\n"
-#| "~v\t\tedit message with the $visual editor\n"
-#| "~w file\t\twrite message to file\n"
-#| "~x\t\tabort changes and quit editor\n"
-#| "~?\t\tthis message\n"
-#| ".\t\ton a line by itself ends input\n"
 msgid ""
 "~q              write file and quit editor\n"
 "~r file         read a file into the editor\n"
@@ -2726,15 +2705,15 @@ msgid ""
 "~?              this message\n"
 ".               on a line by itself ends input\n"
 msgstr ""
-"~q\t\tskriv fil och avsluta redigerare\n"
-"~r fil\tläs in en fil till redigeraren\n"
-"~t adresser\tlägg till adresser till To:-fältet\n"
-"~u\t\thämta föregående rad\n"
-"~v\t\tredigera meddelande med $visual-redigeraren\n"
-"~w fil\tskriv meddelande till fil\n"
-"~x\t\tavbryt ändringar och avsluta redigerare\n"
-"~?\t\tdet här meddelandet\n"
-".\t\tensam på en rad avslutar inmatning\n"
+"~q\tspara filen och avsluta redigeraren\n"
+"~r fil\tläs in en fil i redigeraren\n"
+"~t användare\tlägg till adresser i fältet Till:\n"
+"~u\thämta föregående rad\n"
+"~v\tredigera meddelandet med redigeraren $visual\n"
+"~w fil\tskriv meddelandet till en fil\n"
+"~x\tångra ändringarna och avsluta redigeraren\n"
+"~?\tvisa det här meddelandet\n"
+".\tavsluta inmatningen med en ensam punkt på raden\n"
 
 #: edit.c:192
 #, c-format
@@ -3815,19 +3794,15 @@ msgid ""
 "    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
 "    GNU General Public License for more details.\n"
 msgstr ""
-"    Följande text är en informell översättning som enbart tillhandahålls i\n"
-"    informativt syfte. För alla juridiska tolkningar gäller den engelska\n"
-"    originaltexten.\n"
+"    Obs: Den svenska texten är en informell översättning. Vid juridisk tolkning gäller den engelska originaltexten.\n"
 "\n"
-"    Detta program är fri mjukvara. Du kan distribuera det och/eller\n"
-"    modifiera det under villkoren i GNU General Public License, publicerad\n"
-"    av Free Software Foundation, antingen version 2 eller (om du så vill)\n"
-"    någon senare version.\n"
+"    Detta program är fri programvara. Du får distribuera och/eller ändra det\n"
+"    enligt villkoren i GNU General Public License, publicerad av Free Software\n"
+"    Foundation, antingen enligt version 2 eller (om du vill) en senare version.\n"
 "\n"
-"    Detta program distribueras i hopp om att det ska vara användbart, men\n"
-"    UTAN NÅGON SOM HELST GARANTI, även utan underförstådd garanti om\n"
-"    SÄLJBARHET eller LÄMPLIGHET FÖR NÅGOT SPECIELLT ÄNDAMÅL. Se GNU\n"
-"    General Public License för ytterligare information.\n"
+"    Detta program distribueras i hopp om att det ska vara användbart, men UTAN NÅGON SOM HELST GARANTI,\n"
+"    inte ens underförstådd garanti om SÄLJBARHET eller LÄMPLIGHET FÖR NÅGOT SÄRSKILT ÄNDAMÅL.\n"
+"    Se GNU General Public License för ytterligare information.\n"
 
 #: main.c:119
 msgid ""
@@ -4171,10 +4146,8 @@ msgid "Error setting SASL external security strength"
 msgstr "Fel vid sättning av SASL:s externa säkerhetsstyrka"
 
 #: mutt_sasl.c:266
-#, fuzzy
-#| msgid "Error setting SASL external user name"
 msgid "Error setting SASL external username"
-msgstr "Fel vid sättning av SASL:s externa användarnamn"
+msgstr "Det gick inte att ange externt användarnamn för SASL"
 
 #: mutt_socket.c:187
 #, c-format
@@ -4511,7 +4484,7 @@ msgstr "Tunnelfel vid förbindelsen till %s: %s"
 #: muttlib.c:1215
 #, c-format
 msgid "%d%%"
-msgstr ""
+msgstr "%d%%"
 
 #. L10N:
 #. Means "The path you specified as the destination file is a directory."
@@ -4847,10 +4820,8 @@ msgstr "meddelanden adresserade till kända sändlistor"
 #. Pattern Completion Menu description for ~L
 #.
 #: pattern.c:160
-#, fuzzy
-#| msgid "messages whose From/Sender/To/CC matches EXPR"
 msgid "messages whose From/Sender/To/CC/BCC matches EXPR"
-msgstr "meddelanden vars Från/Avsändare/Till/CC matchar UTTR"
+msgstr "meddelanden där något av fälten Från, Avsändare, Till, CC eller BCC matchar UTTR"
 
 #. L10N:
 #. Pattern Completion Menu description for ~m
@@ -5654,7 +5625,7 @@ msgstr "Kan inte avkoda alla märkta bilagor. MIME-vidarebefordra de övriga?"
 #. L10N: Used for the $forward_references prompt
 #: recvcmd.c:660 send.c:894
 msgid "Include References header in forward?"
-msgstr ""
+msgstr "Ta med referensrubriken vid vidarebefordran?"
 
 #: recvcmd.c:686
 msgid "Forward MIME encapsulated?"
@@ -6212,13 +6183,11 @@ msgstr "[-- Fel: kunde inte skapa OpenSSL-underprocess! --]\n"
 msgid "[-- The following data is S/MIME encrypted --]\n"
 msgstr ""
 "[-- Följande data är S/MIME-krypterad --]\n"
-"\n"
 
 #: smime.c:1951
 msgid "[-- The following data is S/MIME signed --]\n"
 msgstr ""
 "[-- Följande data är S/MIME-signerad --]\n"
-"\n"
 
 #: smime.c:2048
 msgid ""
@@ -7997,37 +7966,29 @@ msgstr "komprimera/expandera alla trådar"
 #. index menu: <open-thread>
 #.
 #: OPS:1200
-#, fuzzy
-#| msgid "collapse/uncollapse current thread"
 msgid "uncollapse current thread"
-msgstr "komprimera/expandera aktuell tråd"
+msgstr "expandera aktuell tråd"
 
 #. L10N: Help screen description for OP_MAIN_OPEN_ALL_THREADS
 #. index menu: <open-all-threads>
 #.
 #: OPS:1205
-#, fuzzy
-#| msgid "collapse/uncollapse all threads"
 msgid "uncollapse all threads"
-msgstr "komprimera/expandera alla trådar"
+msgstr "expandera alla trådar"
 
 #. L10N: Help screen description for OP_MAIN_CLOSE_THREAD
 #. index menu: <close-thread>
 #.
 #: OPS:1210
-#, fuzzy
-#| msgid "collapse/uncollapse current thread"
 msgid "collapse current thread"
-msgstr "komprimera/expandera aktuell tråd"
+msgstr "fäll ihop aktuell tråd"
 
 #. L10N: Help screen description for OP_MAIN_CLOSE_ALL_THREADS
 #. index menu: <close-all-threads>
 #.
 #: OPS:1215
-#, fuzzy
-#| msgid "collapse/uncollapse all threads"
 msgid "collapse all threads"
-msgstr "komprimera/expandera alla trådar"
+msgstr "fäll ihop alla trådar"
 
 #. L10N: Help screen description for OP_DESCEND_DIRECTORY
 #. browser menu: <descend-directory>
