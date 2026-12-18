@@ -6,10 +6,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Mutt 2.4.0\n"
+"Project-Id-Version: Mutt 2.5.0\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/muttmua/mutt/-/issues\n"
-"POT-Creation-Date: 2026-12-04 19:10+0800\n"
-"PO-Revision-Date: 2026-06-11 16:56+0300\n"
+"POT-Creation-Date: 2026-12-10 05:19+0200\n"
+"PO-Revision-Date: 2026-12-18 15:11+0200\n"
 "Last-Translator: Vsevolod Volkov <mutt@vvv.kyiv.ua>\n"
 "Language-Team: \n"
 "Language: uk\n"
@@ -2689,17 +2689,6 @@ msgstr ""
 "~p              друкувати лист\n"
 
 #: edit.c:53
-#, fuzzy
-#| msgid ""
-#| "~q              write file and quit editor\n"
-#| "~r file         read a file into the editor\n"
-#| "~t users        add users to the To: field\n"
-#| "~u              recall the previous line\n"
-#| "~v              edit message with the $visual editor\n"
-#| "~w file         write message to file\n"
-#| "~x              abort changes and quit editor\n"
-#| "~?              this message\n"
-#| ".               on a line by itself ends input\n"
 msgid ""
 "~q              write file and quit editor\n"
 "~r file         read a file into the editor\n"
@@ -2714,6 +2703,7 @@ msgstr ""
 "~q              записати файл та вийти з редактора\n"
 "~r файл         додати текст з файлу в лист\n"
 "~t адреси       додати адреси до To:\n"
+"~t адреси       додати вказані адреси до поля To:\n"
 "~u              повторити попередній рядок\n"
 "~v              редагувати лист редактором $visual\n"
 "~w файл         записати лист до файлу\n"
@@ -3042,7 +3032,7 @@ msgstr "Помилка реєстрації."
 #. %s is the authentication type, such as XOAUTH2 or OAUTHBEARER
 #.
 #: imap/auth_oauth.c:39 imap/auth_sasl.c:108 imap/auth_sasl_gnu.c:54
-#: pop_auth.c:234 pop_auth.c:452 smtp.c:682 smtp.c:777 smtp.c:883
+#: pop_auth.c:234 pop_auth.c:452 smtp.c:682 smtp.c:793 smtp.c:899
 #, c-format
 msgid "Authenticating (%s)..."
 msgstr "Аутентифікація (%s)..."
@@ -4147,8 +4137,6 @@ msgid "Error setting SASL external security strength"
 msgstr "Помилка встановлення рівня зовнішньої безпеки"
 
 #: mutt_sasl.c:266
-#, fuzzy
-#| msgid "Error setting SASL external user name"
 msgid "Error setting SASL external username"
 msgstr "Помилка встановлення зовнішнього імені користувача SASL"
 
@@ -5623,7 +5611,7 @@ msgstr "Неможливо декодувати всі виділені дода
 #. L10N: Used for the $forward_references prompt
 #: recvcmd.c:660 send.c:894
 msgid "Include References header in forward?"
-msgstr ""
+msgstr "Включити заголовок References при пересиланні?"
 
 #: recvcmd.c:686
 msgid "Forward MIME encapsulated?"
