@@ -378,6 +378,7 @@ void mutt_env_to_local(ENVELOPE *e)
   mutt_addrlist_to_local(e->bcc);
   mutt_addrlist_to_local(e->reply_to);
   mutt_addrlist_to_local(e->mail_followup_to);
+  mutt_addrlist_to_local(e->delivered_to);
 }
 
 /* Note that `a' in the `env->a' expression is macro argument, not
@@ -404,6 +405,7 @@ int mutt_env_to_intl(ENVELOPE *env, char **tag, char **err)
   H_TO_INTL(bcc);
   H_TO_INTL(reply_to);
   H_TO_INTL(mail_followup_to);
+  H_TO_INTL(delivered_to);
   return e;
 }
 

@@ -736,6 +736,7 @@ typedef struct envelope
   ADDRESS *sender;
   ADDRESS *reply_to;
   ADDRESS *mail_followup_to;
+  ADDRESS *delivered_to;
   char *list_post;
   char *subject;
   char *real_subj;      /* offset of the real subject */

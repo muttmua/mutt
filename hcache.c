@@ -525,6 +525,7 @@ dump_envelope(ENVELOPE * e, unsigned char *d, int *off, int convert)
   d = dump_address(e->sender, d, off, convert);
   d = dump_address(e->reply_to, d, off, convert);
   d = dump_address(e->mail_followup_to, d, off, convert);
+  d = dump_address(e->delivered_to, d, off, convert);
 
   d = dump_char(e->list_post, d, off, convert);
   d = dump_char(e->subject, d, off, convert);
@@ -561,6 +562,7 @@ restore_envelope(ENVELOPE * e, const unsigned char *d, int *off, int convert)
   restore_address(&e->sender, d, off, convert);
   restore_address(&e->reply_to, d, off, convert);
   restore_address(&e->mail_followup_to, d, off, convert);
+  restore_address(&e->delivered_to, d, off, convert);
 
   restore_char(&e->list_post, d, off, convert);
 
