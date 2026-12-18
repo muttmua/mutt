@@ -8,10 +8,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Mutt 2.4.0\n"
+"Project-Id-Version: Mutt 2.5.0\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/muttmua/mutt/-/issues\n"
-"POT-Creation-Date: 2026-12-04 19:10+0800\n"
-"PO-Revision-Date: 2026-06-11 17:05+0300\n"
+"POT-Creation-Date: 2026-12-10 05:19+0200\n"
+"PO-Revision-Date: 2026-12-18 15:05+0200\n"
 "Last-Translator: Vsevolod Volkov <mutt@vvv.kyiv.ua>\n"
 "Language-Team: \n"
 "Language: ru\n"
@@ -2705,17 +2705,6 @@ msgstr ""
 "~p              напечатать это сообщение\n"
 
 #: edit.c:53
-#, fuzzy
-#| msgid ""
-#| "~q              write file and quit editor\n"
-#| "~r file         read a file into the editor\n"
-#| "~t users        add users to the To: field\n"
-#| "~u              recall the previous line\n"
-#| "~v              edit message with the $visual editor\n"
-#| "~w file         write message to file\n"
-#| "~x              abort changes and quit editor\n"
-#| "~?              this message\n"
-#| ".               on a line by itself ends input\n"
 msgid ""
 "~q              write file and quit editor\n"
 "~r file         read a file into the editor\n"
@@ -2729,7 +2718,7 @@ msgid ""
 msgstr ""
 "~q              записать файл и выйти из редактора\n"
 "~r файл         включить данный файл\n"
-"~t получатели   добавить данных пользователей в список адресатов\n"
+"~t получатели   добавить указанные адреса в поле To:\n"
 "~u              использовать предыдущую строку\n"
 "~v              редактировать сообщение при помощи внешнего редактора\n"
 "~w файл         сохранить сообщение в файле\n"
@@ -3062,7 +3051,7 @@ msgstr "Регистрация не удалась."
 #. %s is the authentication type, such as XOAUTH2 or OAUTHBEARER
 #.
 #: imap/auth_oauth.c:39 imap/auth_sasl.c:108 imap/auth_sasl_gnu.c:54
-#: pop_auth.c:234 pop_auth.c:452 smtp.c:682 smtp.c:777 smtp.c:883
+#: pop_auth.c:234 pop_auth.c:452 smtp.c:682 smtp.c:793 smtp.c:899
 #, c-format
 msgid "Authenticating (%s)..."
 msgstr "Аутентификация (%s)..."
@@ -4177,8 +4166,6 @@ msgid "Error setting SASL external security strength"
 msgstr "SASL: ошибка установки уровня внешней безопасности"
 
 #: mutt_sasl.c:266
-#, fuzzy
-#| msgid "Error setting SASL external user name"
 msgid "Error setting SASL external username"
 msgstr "SASL: ошибка установки внешнего имени пользователя"
 
@@ -5658,7 +5645,7 @@ msgstr ""
 #. L10N: Used for the $forward_references prompt
 #: recvcmd.c:660 send.c:894
 msgid "Include References header in forward?"
-msgstr ""
+msgstr "Включить заголовок References в пересылаемое сообщение?"
 
 #: recvcmd.c:686
 msgid "Forward MIME encapsulated?"
