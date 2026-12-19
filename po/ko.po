@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Mutt 1.5.6i\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/muttmua/mutt/-/issues\n"
-"POT-Creation-Date: 2026-12-04 19:10+0800\n"
+"POT-Creation-Date: 2026-12-10 11:19+0800\n"
 "PO-Revision-Date: 2004-03-03 10:25+900\n"
 "Last-Translator: Im Eunjea <eunjea@kldp.org>\n"
 "Language-Team: Im Eunjea <eunjea@kldp.org>\n"
@@ -3130,7 +3130,7 @@ msgstr "접속 실패."
 #. %s is the authentication type, such as XOAUTH2 or OAUTHBEARER
 #.
 #: imap/auth_oauth.c:39 imap/auth_sasl.c:108 imap/auth_sasl_gnu.c:54
-#: pop_auth.c:234 pop_auth.c:452 smtp.c:682 smtp.c:777 smtp.c:883
+#: pop_auth.c:234 pop_auth.c:452 smtp.c:682 smtp.c:793 smtp.c:899
 #, c-format
 msgid "Authenticating (%s)..."
 msgstr "인증 중 (%s)..."

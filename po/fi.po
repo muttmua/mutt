@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Mutt\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/muttmua/mutt/-/issues\n"
-"POT-Creation-Date: 2026-12-04 19:10+0800\n"
+"POT-Creation-Date: 2026-12-10 11:19+0800\n"
 "PO-Revision-Date: 2022-01-31 06:30+0100\n"
 "Last-Translator: Flammie A Pirinen <flammie@iki.fi>\n"
 "Language-Team: Finnish\n"
@@ -3076,7 +3076,7 @@ msgstr "Kirjautuminen epäonnistui."
 #. %s is the authentication type, such as XOAUTH2 or OAUTHBEARER
 #.
 #: imap/auth_oauth.c:39 imap/auth_sasl.c:108 imap/auth_sasl_gnu.c:54
-#: pop_auth.c:234 pop_auth.c:452 smtp.c:682 smtp.c:777 smtp.c:883
+#: pop_auth.c:234 pop_auth.c:452 smtp.c:682 smtp.c:793 smtp.c:899
 #, c-format
 msgid "Authenticating (%s)..."
 msgstr "Autentikoidaan (%s)..."

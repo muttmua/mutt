@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Mutt 2.5.0\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/muttmua/mutt/-/issues\n"
-"POT-Creation-Date: 2026-12-09 03:21+0100\n"
+"POT-Creation-Date: 2026-12-10 11:19+0800\n"
 "PO-Revision-Date: 2026-12-09 00:00+0100\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
@@ -3038,7 +3038,7 @@ msgstr "Inloggning misslyckades."
 #. %s is the authentication type, such as XOAUTH2 or OAUTHBEARER
 #.
 #: imap/auth_oauth.c:39 imap/auth_sasl.c:108 imap/auth_sasl_gnu.c:54
-#: pop_auth.c:234 pop_auth.c:452 smtp.c:682 smtp.c:777 smtp.c:883
+#: pop_auth.c:234 pop_auth.c:452 smtp.c:682 smtp.c:793 smtp.c:899
 #, c-format
 msgid "Authenticating (%s)..."
 msgstr "Verifierar (%s)..."
@@ -3794,14 +3794,20 @@ msgid ""
 "    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
 "    GNU General Public License for more details.\n"
 msgstr ""
-"    Obs: Den svenska texten är en informell översättning. Vid juridisk tolkning gäller den engelska originaltexten.\n"
+"    Obs: Den svenska texten är en informell översättning. Vid juridisk "
+"tolkning gäller den engelska originaltexten.\n"
 "\n"
-"    Detta program är fri programvara. Du får distribuera och/eller ändra det\n"
-"    enligt villkoren i GNU General Public License, publicerad av Free Software\n"
-"    Foundation, antingen enligt version 2 eller (om du vill) en senare version.\n"
+"    Detta program är fri programvara. Du får distribuera och/eller ändra "
+"det\n"
+"    enligt villkoren i GNU General Public License, publicerad av Free "
+"Software\n"
+"    Foundation, antingen enligt version 2 eller (om du vill) en senare "
+"version.\n"
 "\n"
-"    Detta program distribueras i hopp om att det ska vara användbart, men UTAN NÅGON SOM HELST GARANTI,\n"
-"    inte ens underförstådd garanti om SÄLJBARHET eller LÄMPLIGHET FÖR NÅGOT SÄRSKILT ÄNDAMÅL.\n"
+"    Detta program distribueras i hopp om att det ska vara användbart, men "
+"UTAN NÅGON SOM HELST GARANTI,\n"
+"    inte ens underförstådd garanti om SÄLJBARHET eller LÄMPLIGHET FÖR NÅGOT "
+"SÄRSKILT ÄNDAMÅL.\n"
 "    Se GNU General Public License för ytterligare information.\n"
 
 #: main.c:119
@@ -4821,7 +4827,9 @@ msgstr "meddelanden adresserade till kända sändlistor"
 #.
 #: pattern.c:160
 msgid "messages whose From/Sender/To/CC/BCC matches EXPR"
-msgstr "meddelanden där något av fälten Från, Avsändare, Till, CC eller BCC matchar UTTR"
+msgstr ""
+"meddelanden där något av fälten Från, Avsändare, Till, CC eller BCC matchar "
+"UTTR"
 
 #. L10N:
 #. Pattern Completion Menu description for ~m
@@ -6181,13 +6189,11 @@ msgstr "[-- Fel: kunde inte skapa OpenSSL-underprocess! --]\n"
 
 #: smime.c:1948
 msgid "[-- The following data is S/MIME encrypted --]\n"
-msgstr ""
-"[-- Följande data är S/MIME-krypterad --]\n"
+msgstr "[-- Följande data är S/MIME-krypterad --]\n"
 
 #: smime.c:1951
 msgid "[-- The following data is S/MIME signed --]\n"
-msgstr ""
-"[-- Följande data är S/MIME-signerad --]\n"
+msgstr "[-- Följande data är S/MIME-signerad --]\n"
 
 #: smime.c:2048
 msgid ""

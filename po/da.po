@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Mutt 2.0\n"
 "Report-Msgid-Bugs-To: https://gitlab.com/muttmua/mutt/-/issues\n"
-"POT-Creation-Date: 2026-12-04 19:10+0800\n"
+"POT-Creation-Date: 2026-12-10 11:19+0800\n"
 "PO-Revision-Date: 2020-11-19 23:05+0100\n"
 "Last-Translator: Keld Simonsen <keld@keldix.com>\n"
 "Language-Team: Danish <dansk@dansk-gruppen.dk>\n"
@@ -3066,7 +3066,7 @@ msgstr "Login mislykkedes."
 #. %s is the authentication type, such as XOAUTH2 or OAUTHBEARER
 #.
 #: imap/auth_oauth.c:39 imap/auth_sasl.c:108 imap/auth_sasl_gnu.c:54
-#: pop_auth.c:234 pop_auth.c:452 smtp.c:682 smtp.c:777 smtp.c:883
+#: pop_auth.c:234 pop_auth.c:452 smtp.c:682 smtp.c:793 smtp.c:899
 #, c-format
 msgid "Authenticating (%s)..."
 msgstr "Godkender (%s) ..."
