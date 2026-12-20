@@ -682,7 +682,7 @@ static int rfc2047_decode_word(BUFFER *d, const char *s, char **charset)
 
   pd = d0 = safe_malloc(strlen(s));
 
-  for (pp = s; (pp1 = strchr(pp, '?')); pp = pp1 + 1)
+  for (pp = s; (count < 4) && (pp1 = strchr(pp, '?')); pp = pp1 + 1)
   {
     count++;
 
