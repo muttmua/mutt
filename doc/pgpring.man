@@ -17,7 +17,7 @@
 .\"     along with this program; if not, write to the Free Software
 .\"     Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.
 .\"
-.TH mutt_pgpring 1 "May 2013" Mutt
+.TH mutt_pgpring 1 2013-05 Mutt
 .SH NAME
 mutt_pgpring \- Mutt key ring dumper
 
