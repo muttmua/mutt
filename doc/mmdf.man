@@ -5,7 +5,7 @@
 .\" Updated   :
 .\" Notes     : needs a lot of work
 .\"
-.TH mmdf 5 "February 18th, 2002" "Unix"
+.TH mmdf 5 "February 18th, 2002" Mutt
 .\"
 .SH NAME
 MMDF \- Multi\-channel Memorandum Distribution Facility mailbox format
