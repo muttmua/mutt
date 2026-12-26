@@ -35,7 +35,7 @@ mimics the one used by the GNU Privacy Guard (GPG).
 
 .SH OPTIONS
 .TP
-.BI \-k " keyring"
+.BI \-k\~ keyring
 Dump the contents of the specified keyring.
 .TP
 .B \-2
