@@ -22,12 +22,10 @@
 mutt_pgpring \- Mutt key ring dumper
 
 .SH SYNTAX
-.PP
 \fBmutt_pgpring\fP [ \fB\-k\fP \fIkeyring\fP ] [ \fB\-2\fP | \fB\-5\fP ]
 [ \fB\-s\fP ] [ \fB\-S\fP ] [ \fB\-f\fP ]
 
 .SH DESCRIPTION
-.PP
 mutt_pgpring is a key ring dumper.  It extracts information from PGP's
 binary key ring and emits it in an (almost) readable output format
 understood by mutt's key selection routines.  This output format
@@ -54,7 +52,6 @@ Dump signatures.
 Dump fingerprints.
 
 .SH ENVIRONMENT
-.PP
 .IP "HOME"
 Full path of the user's home directory.
 .IP "PGPPATH"

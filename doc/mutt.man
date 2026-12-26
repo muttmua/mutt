@@ -78,7 +78,6 @@ mutt \- The Mutt Mail User Agent
 .B mutt
 \fB\-D
 .SH DESCRIPTION
-.PP
 Mutt is a small but very powerful text based program for reading and sending electronic
 mail under unix operating systems, including support for color terminals, MIME,
 OpenPGP, and a threaded sorting mode.
@@ -288,10 +287,8 @@ The privileged dotlocking program.
 .I @docdir@/manual.txt
 The Mutt manual.
 .SH BUGS
-.PP
 None.  Mutts have fleas, not bugs.
 .SH FLEAS
-.PP
 Suspend/resume while editing a file with an external editor does not work
 under SunOS 4.x if you use the curses lib in /usr/5lib.  It \fIdoes\fP work
 with the S-Lang library, however.
@@ -315,7 +312,6 @@ but WITHOUT ANY WARRANTY; without even the implied warranty of
 MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 GNU General Public License for more details.
 .SH SEE ALSO
-.PP
 .BR mutt_dotlock (1),
 .BR mutt_pgpring (1),
 .BR pgpewrap (1),
@@ -337,6 +333,5 @@ The Mutt manual
 RFC5322 \(em Internet Message Format: https://tools.ietf.org/rfcmarkup/5322
 (obsoletes RFC2822 and RFC822)
 .SH AUTHOR
-.PP
 Michael Elkins, and others.
 Use <mutt-dev@mutt.org> to contact the developers.

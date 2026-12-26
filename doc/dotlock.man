@@ -22,18 +22,15 @@
 .SH NAME
 mutt_dotlock \- Lock mail spool files.
 .SH SYNOPSIS
-.PP
 .B mutt_dotlock 
 [\-t|\-f|\-u|\-d] [\-p] [\-r \fIretries\fP] \fIfile\fP
 .SH DESCRIPTION
-.PP
 .B mutt_dotlock
 implements the traditional mail spool file locking method:
 To lock \fIfile\fP, a file named \fIfile\fP.lock is
 created. The program operates with group mail privileges
 if necessary.
 .SH OPTIONS
-.PP
 .IP "-t"
 Just try.
 .B mutt_dotlock
@@ -69,19 +66,16 @@ command line option) break a lock.  The default value is 5.
 .B mutt_dotlock
 waits one second between successive locking attempts.  
 .SH FILES
-.PP
 .IP "\fIfile\fP.lock"
 The lock file 
 .B mutt_dotlock
 generates.
 .SH SEE ALSO
-.PP
 .BR fcntl (2),
 .BR flock (2),
 .BR lockfile (1),
 .BR mutt (1)
 .SH DIAGNOSTICS
-.PP
 .B mutt_dotlock
 gives all diagnostics in its return values:
 .TP
@@ -125,7 +119,6 @@ command line option.  It means that
 is unable to lock \fIfile\fP even with group mail
 privileges.
 .SH NOTES
-.PP
 .B mutt_dotlock
 tries to implement an NFS-safe dotlocking method which was
 borrowed from 
@@ -142,7 +135,6 @@ spool files. The code carefully avoids race conditions
 when checking permissions; for details of all this see the
 comments in dotlock.c.
 .SH HISTORY
-.PP
 .B mutt_dotlock
 is part of the Mutt mail user agent package.  It has been
 created to avoid running mutt with group mail privileges.
