@@ -19,7 +19,12 @@
 pgpewrap \- Mutt command line munging tool
 
 .SH SYNTAX
-\fBpgpewrap\fP [ \fBflags\fP ] \-\- \fBprefix\fP [ \fBrecipients\fP ]
+.SY pgpewrap
+.RI \%[ flags ]
+.B \-\-
+.I \%prefix
+.RI \%[ recipients ]
+.YS
 
 .SH DESCRIPTION
 This is a little C program which does some command line munging: The

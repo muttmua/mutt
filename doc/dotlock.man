@@ -19,8 +19,12 @@
 .SH NAME
 mutt_dotlock \- Lock mail spool files.
 .SH SYNOPSIS
-.B mutt_dotlock 
-[\-t|\-f|\-u|\-d] [\-p] [\-r \fIretries\fP] \fIfile\fP
+.SY mutt_dotlock
+.RB [ \-t | \-f | \-u | \-d ]
+.RB [ \-p ]
+.RB \%[ \-r\~\fIretries\fP ]
+.I file
+.YS
 .SH DESCRIPTION
 .B mutt_dotlock
 implements the traditional mail spool file locking method:

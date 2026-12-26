@@ -18,62 +18,67 @@
 .SH NAME
 mutt \- The Mutt Mail User Agent
 .SH SYNOPSIS
-.TP 6
-.B mutt
-[\fB\-nRyzZ\fR]
-[\fB\-e \fIcommand\fR]
-[\fB\-F \fIrcfile\fR]
-[\fB\-m \fItype\fR]
-[\fB\-f \fImailbox\fR]
-.TP 6
-.B mutt
-[\fB\-Enx\fR]
-[\fB\-e \fIcommand\fR]
-[\fB\-F \fIrcfile\fR]
-[\fB\-H \fIdraft\fR]
-[\fB\-i \fIinclude\fR]
-.br
-[\fB\-b \fIbcc-addr\fR]
-[\fB\-c \fIcc-addr\fR]
-[\fB\-s \fIsubject\fR]
-.br
-[\fB\-a \fIfile ... \fB\-\-\fR]
-\fIto-addr ...
-.TP 6
-.B mutt
-[\fB\-nx\fR]
-[\fB\-e \fIcommand\fR]
-[\fB\-F \fIrcfile\fR]
-[\fB\-b \fIbcc-addr\fR]
-[\fB\-c \fIcc-addr\fR]
-.br
-[\fB\-s \fIsubject\fR]
-[\fB\-a \fIfile ... \fB\-\-\fR]
-\fIto-addr ... \fR< message
-.TP 6
-.B mutt
-[\fB\-n\fR]
-[\fB\-e \fIcommand\fR]
-[\fB\-F \fIrcfile\fR]
-\fB\-p
-.TP 6
-.B mutt
-[\fB\-n\fR]
-[\fB\-e \fIcommand\fR]
-[\fB\-F \fIrcfile\fR]
-\fB\-A \fIalias
-.TP 6
-.B mutt
-[\fB\-n\fR]
-[\fB\-e \fIcommand\fR]
-[\fB\-F \fIrcfile\fR]
-\fB\-Q \fIvariable
-.TP 6
-.B mutt
-\fB\-v\fR[\fBv\fR]
-.TP 6
-.B mutt
-\fB\-D
+.SY mutt
+.RB [ \-nRyzZ ]
+.RB \%[ \-e\~\fIcommand\fP ]
+.RB \%[ \-F\~\fIrcfile\fP ]
+.RB \%[ \-m\~\fItype\fP ]
+.RB \%[ \-f\~\fImailbox\fP ]
+.YS
+.PP
+.SY mutt
+.RB [ \-Enx ]
+.RB \%[ \-e\~\fIcommand\fP ]
+.RB \%[ \-F\~\fIrcfile\fP ]
+.RB \%[ \-H\~\fIdraft\fP ]
+.RB \%[ \-i\~\fIinclude\fP ]
+.RB \%[ \-b\~\fIbcc-addr\fP ]
+.RB \%[ \-c\~\fIcc-addr\fP ]
+.RB \%[ \-s\~\fIsubject\fP ]
+.RB \%[ \-a\~\fIfile\fP \~.\|.\|.\&\~ \-\- ]
+.IR \%to-addr \~.\|.\|.\&
+.YS
+.PP
+.SY mutt
+.RB [ \-nx ]
+.RB \%[ \-e\~\fIcommand\fP ]
+.RB \%[ \-F\~\fIrcfile\fP ]
+.RB \%[ \-b\~\fIbcc-addr\fP ]
+.RB \%[ \-c\~\fIcc-addr\fP ]
+.RB \%[ \-s\~\fIsubject\fP ]
+.RB \%[ \-a\~\fIfile\fP \~.\|.\|.\&\~ \-\- ]
+.IR \%to-addr \~.\|.\|.\&
+.BI \%<\~ message
+.YS
+.PP
+.SY mutt
+.RB [ \-n ]
+.RB \%[ \-e\~\fIcommand\fP ]
+.RB \%[ \-F\~\fIrcfile\fP ]
+.B \-p
+.YS
+.PP
+.SY mutt
+.RB [ \-n ]
+.RB \%[ \-e\~\fIcommand\fP ]
+.RB \%[ \-F\~\fIrcfile\fP ]
+.BI \-A\~ alias
+.YS
+.PP
+.SY mutt
+.RB [ \-n\fR]
+.RB \%[ \-e\~\fIcommand\fP ]
+.RB \%[ \-F\~\fIrcfile\fP ]
+.BI \%\-Q\~ variable
+.YS
+.PP
+.SY mutt
+.BR \-v [ v ]
+.YS
+.PP
+.SY mutt
+.B \-D
+.YS
 .SH DESCRIPTION
 Mutt is a small but very powerful text based program for reading and sending electronic
 mail under unix operating systems, including support for color terminals, MIME,

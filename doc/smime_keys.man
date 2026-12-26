@@ -21,8 +21,11 @@
 .SH "NAME"
 smime_keys \- Utility to add S/MIME certificate to the internal database used by mutt
 .SH SYNOPSIS
-.B smime_keys
-<operation>  [file(s) | keyID [file(s)]]
+.SY smime_keys
+.I \%operation
+.RI \%[ keyID ]
+.RI \%[ file \~.\|.\|.\&]
+.YS
 .SH "DESCRIPTION"
 The purpose of this tool is to manipulate the internal database of S/MIME certificates
 used by mutt to sign mail messages which will be sent or to verify mail messages received

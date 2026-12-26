@@ -19,8 +19,13 @@
 mutt_pgpring \- Mutt key ring dumper
 
 .SH SYNTAX
-\fBmutt_pgpring\fP [ \fB\-k\fP \fIkeyring\fP ] [ \fB\-2\fP | \fB\-5\fP ]
-[ \fB\-s\fP ] [ \fB\-S\fP ] [ \fB\-f\fP ]
+.SY mutt_pgpring
+.RB \%[ \-k\~\fIkeyring\fP ]
+.RB [ \-2 | \-5 ]
+.RB [ \-s ]
+.RB [ \-S ]
+.RB [ \-f ]
+.YS
 
 .SH DESCRIPTION
 mutt_pgpring is a key ring dumper.  It extracts information from PGP's
