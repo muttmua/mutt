@@ -54,9 +54,11 @@ Dump signatures.
 Dump fingerprints.
 
 .SH ENVIRONMENT
-.IP "HOME"
+.TP
+.I HOME
 Full path of the user's home directory.
-.IP "PGPPATH"
+.TP
+.I PGPPATH
 Directory in which the user's PGP public keyring can be found.
 
 .SH AUTHORS
