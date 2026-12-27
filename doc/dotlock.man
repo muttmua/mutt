@@ -33,7 +33,8 @@ To lock
 a file named
 .IR file .lock
 is
-created. The program operates with group mail privileges
+created.
+The program operates with group mail privileges
 if necessary.
 .SH OPTIONS
 .TP
@@ -153,7 +154,8 @@ normal privileges,
 will return the
 .B DL_EX_ERROR
 exit value to avoid certain attacks against other users'
-spool files. The code carefully avoids race conditions
+spool files.
+The code carefully avoids race conditions
 when checking permissions; for details of all this see the
 comments in dotlock.c.
 .SH HISTORY

@@ -138,9 +138,12 @@ If Mutt was compiled with
 log debugging output to
 .IR ~/.muttdebug0 .
 .I Level
-can range from \-5 to 5 and affects verbosity. A value of
-zero disables debugging. A value less than zero disables automatic log
-file rotation; the log level is then its absolute value. A value of 2
+can range from \-5 to 5 and affects verbosity.
+A value of
+zero disables debugging.
+A value less than zero disables automatic log
+file rotation; the log level is then its absolute value.
+A value of 2
 (\-2) is recommended for most diagnosis.
 .TP
 .B \-D

@@ -25,11 +25,13 @@ formatted according to
 .BR RFC822 ,
 .BR RFC2822 .
 The file format
-is line-oriented. Lines are separated by line feed characters (ASCII 10).
+is line-oriented.
+Lines are separated by line feed characters (ASCII 10).
 .PP
 A postmark line consists of the four characters "From", followed by
 a space character, followed by the message's envelope sender
-address, followed by whitespace, and followed by a time stamp. This
+address, followed by whitespace, and followed by a time stamp.
+This
 line is often called From_ line.
 .PP
 The sender address is expected to be
@@ -44,7 +46,8 @@ as output by
 For compatibility reasons with legacy software, two-digit years
 greater than or equal to 70 should be interpreted as the years
 1970+, while two-digit years less than 70 should be interpreted as
-the years 2000-2069. Software reading files in this format should
+the years 2000-2069.
+Software reading files in this format should
 also be prepared to accept non-numeric timezone information such as
 "CET DST" for Central European Time, daylight saving time.
 .PP
@@ -68,7 +71,8 @@ quotes plain "From " lines in the body by prepending a '>' to the
 line; the second
 .RB ( MBOXRD )
 also quotes already quoted "From "
-lines by prepending a '>' (i.e. ">From ", ">>From ", ...). The later
+lines by prepending a '>' (i.e. ">From ", ">>From ", ...).
+The later
 has the advantage that lines like
 .PP
 .in +4n
@@ -88,7 +92,8 @@ into
 .EE
 .in
 .PP
-before storing it. Besides
+before storing it.
+Besides
 .B MBOXO
 and
 .B MBOXRD
@@ -114,7 +119,8 @@ If the modification-time (usually determined via
 .BR stat (2))
 of a nonempty
 .B mbox
-file is greater than the access-time the file has new mail. Many MUAs
+file is greater than the access-time the file has new mail.
+Many MUAs
 place a Status: header in each message to indicate which messages have
 already been read.
 .\"
@@ -129,7 +135,8 @@ Three different locking mechanisms (and combinations thereof) are in
 general use:
 .IP \[bu]
 .BR fcntl (2)
-locking is mostly used on recent, POSIX-compliant systems. Use of
+locking is mostly used on recent, POSIX-compliant systems.
+Use of
 this locking method is, in particular, advisable if
 .B mbox
 files are accessed through the Network File System (NFS), since it
@@ -138,23 +145,28 @@ seems the only way to reliably invalidate NFS clients' caches.
 .BR flock (2)
 locking is mostly used on BSD-based systems.
 .IP \[bu]
-Dotlocking is used on all kinds of systems. In order to lock an
+Dotlocking is used on all kinds of systems.
+In order to lock an
 .B mbox
 file named
 .IR folder ,
 an application first creates a temporary file
 with a unique name in the directory in which the
 .I folder
-resides. The application then tries to use the
+resides.
+The application then tries to use the
 .BR link (2)
 system call to create a hard link named
 .IR folder .lock
-to the temporary file. The success of the
+to the temporary file.
+The success of the
 .BR link (2)
 system call should be additionally verified using
 .BR stat (2)
-calls. If the link has succeeded, the mail folder is considered
-dotlocked. The temporary file can then safely be unlinked.
+calls.
+If the link has succeeded, the mail folder is considered
+dotlocked.
+The temporary file can then safely be unlinked.
 .IP
 In order to release the lock, an application just unlinks the
 .IR folder .lock
@@ -170,7 +182,8 @@ system calls in order to avoid deadlocks.
 If multiple methods are combined, an
 .B mbox
 file must not be considered to have been successfully locked before
-all individual locks were obtained. When one of the individual
+all individual locks were obtained.
+When one of the individual
 locking methods fails, an application should release all locks it
 acquired successfully, and restart the entire locking procedure from
 the beginning, after a suitable delay.
@@ -179,7 +192,8 @@ The locking mechanism used on a particular system is a matter of
 local policy, and should be consistently used by all applications
 installed on the system which access
 .B mbox
-files. Failure to do so may result in loss of e-mail data, and in
+files.
+Failure to do so may result in loss of e-mail data, and in
 corrupted
 .B mbox
 files.
