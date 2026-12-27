@@ -25,7 +25,7 @@ according to \fBRFC822\fP / \fBRFC2822\fP, followed by a postmark. The file
 format is line-oriented. Lines are separated by line feed characters (ASCII
 10). A postmark line consists of the four characters "^A^A^A^A" (Control-A;
 ASCII 1).
-.TP
+.PP
 Example of a \fBMMDF\fP mailbox holding two mails:
 .RS
 .nf
