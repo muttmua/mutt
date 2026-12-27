@@ -31,35 +31,46 @@ The purpose of this tool is to manipulate the internal database of S/MIME certif
 used by mutt to sign mail messages which will be sent or to verify mail messages received
 and signed with S/MIME.
 .SH OPTIONS
-.IP \fBinit\fP
+.TP
+.B init
 no files needed, inits directory structure.
-.IP \fBrefresh\fP
+.TP
+.B refresh
 no files needed. refreshes index files, including
 trust flag/expiration.
-.IP \fBlist\fP
+.TP
+.B list
 lists the certificates stored in database.
-.IP \fBlabel\fP
+.TP
+.B label
 keyID required. changes/removes/adds label.
-.IP \fBremove\fP
+.TP
+.B remove
 keyID required.
-.IP \fBverify\fP
+.TP
+.BI verify
 1=keyID and optionally 2=CRL.
 Verifies the certificate chain, and optionally whether
 this certificate is included in supplied CRL (PEM format).
 Note: to verify all certificates at the same time,
 replace keyID with "all".
-.IP \fBadd_cert\fP
+.TP
+.B add_cert
 certificate required.
-.IP \fBadd_chain\fP
+.TP
+.B add_chain
 three files reqd: 1=Key, 2=certificate
 plus 3=intermediate certificate(s).
-.IP \fBadd_p12\fP
+.TP
+.B add_p12
 one file reqd. Adds keypair to database.
 file is PKCS12 (e.g. export from netscape).
-.IP \fBadd_pem\fP
+.TP
+.B add_pem
 one file reqd. Adds keypair to database.
 (file was converted from e.g. PKCS12).
-.IP \fBadd_root\fP
+.TP
+.B add_root
 one file reqd. Adds PEM root certificate to the location
 specified within muttrc (smime_verify_* command).
 .SH NO WARRANTIES
