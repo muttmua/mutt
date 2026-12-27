@@ -49,8 +49,12 @@ also be prepared to accept non-numeric timezone information such as
 "CET DST" for Central European Time, daylight saving time.
 .PP
 Example:
-.IP "" 1
+.PP
+.in +4n
+.EX
 >From example@example.com Fri Jun 23 02:56:55 2000
+.EE
+.in
 .PP
 In order to avoid misinterpretation of lines in message bodies
 which begin with the four characters "From", followed by a space
@@ -66,15 +70,23 @@ line; the second
 also quotes already quoted "From "
 lines by prepending a '>' (i.e. ">From ", ">>From ", ...). The later
 has the advantage that lines like
-.IP "" 1
+.PP
+.in +4n
+.EX
 >From the command line you can use the '\-p' option
+.EE
+.in
 .PP
 aren't dequoted wrongly as a
 .BR MBOXRD -MDA
 would turn the line
 into
-.IP "" 1
+.PP
+.in +4n
+.EX
 >>From the command line you can use the '\-p' option
+.EE
+.in
 .PP
 before storing it. Besides
 .B MBOXO

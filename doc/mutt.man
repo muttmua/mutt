@@ -114,14 +114,14 @@ arguments with
 is
 mandatory.
 For example:
-.sp
-.in +4m
-.nf
+.IP
+.in +4n
+.EX
 mutt \-a image.jpg \-\- to-addr
 mutt \-a img.jpg *.png \-\- to-addr-1 to-addr-2
-.fi
+.EE
 .in
-.sp
+.IP
 The
 .B \-a
 option must be placed at the end of command line options.
