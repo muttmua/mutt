@@ -21,7 +21,10 @@ An
 .B mbox
 is a text file containing an arbitrary number of e-mail messages.
 Each message consists of a postmark, followed by an e-mail message
-formatted according to \fBRFC822\fP, \fBRFC2822\fP. The file format
+formatted according to
+.BR RFC822 ,
+.BR RFC2822 .
+The file format
 is line-oriented. Lines are separated by line feed characters (ASCII 10).
 .PP
 A postmark line consists of the four characters "From", followed by
@@ -31,7 +34,10 @@ line is often called From_ line.
 .PP
 The sender address is expected to be
 .B addr-spec
-as defined in \fBRFC2822\fP 3.4.1. The date is expected to be
+as defined in
+.B RFC2822
+3.4.1.
+The date is expected to be
 .B date-time
 as output by
 .BR asctime (3).
@@ -51,25 +57,45 @@ which begin with the four characters "From", followed by a space
 character, the mail delivery agent must quote any occurrence
 of "From " at the start of a body line.
 .sp
-There are two different quoting schemes, the first (\fBMBOXO\fP) only
+There are two different quoting schemes, the first
+.RB ( MBOXO )
+only
 quotes plain "From " lines in the body by prepending a '>' to the
-line; the second (\fBMBOXRD\fP) also quotes already quoted "From "
+line; the second
+.RB ( MBOXRD )
+also quotes already quoted "From "
 lines by prepending a '>' (i.e. ">From ", ">>From ", ...). The later
 has the advantage that lines like
 .IP "" 1
 >From the command line you can use the '\-p' option
 .PP
-aren't dequoted wrongly as a \fBMBOXRD\fP-MDA would turn the line
+aren't dequoted wrongly as a
+.BR MBOXRD -MDA
+would turn the line
 into
 .IP "" 1
 >>From the command line you can use the '\-p' option
 .PP
-before storing it. Besides \fBMBOXO\fP and \fBMBOXRD\fP there is also
-\fBMBOXCL\fP which is \fBMBOXO\fP with a "Content-Length:"\-field with the
+before storing it. Besides
+.B MBOXO
+and
+.B MBOXRD
+there is also
+.B MBOXCL
+which is
+.B MBOXO
+with a "Content-Length:"\-field with the
 number of bytes in the message body; some MUAs (like
 .BR mutt (1))
-do automatically transform \fBMBOXO\fP mailboxes into \fBMBOXCL\fP ones when
-ever they write them back as \fBMBOXCL\fP can be read by any \fBMBOXO\fP-MUA
+do automatically transform
+.B MBOXO
+mailboxes into
+.B MBOXCL
+ones when
+ever they write them back as
+.B MBOXCL
+can be read by any
+.BR MBOXO -MUA
 without any problems.
 .PP
 If the modification-time (usually determined via
@@ -102,11 +128,15 @@ locking is mostly used on BSD-based systems.
 .IP "\(bu"
 Dotlocking is used on all kinds of systems. In order to lock an
 .B mbox
-file named \fIfolder\fR, an application first creates a temporary file
+file named
+.IR folder ,
+an application first creates a temporary file
 with a unique name in the directory in which the
-\fIfolder\fR resides. The application then tries to use the
+.I folder
+resides. The application then tries to use the
 .BR link (2)
-system call to create a hard link named \fIfolder.lock\fR
+system call to create a hard link named
+.IR folder .lock
 to the temporary file. The success of the
 .BR link (2)
 system call should be additionally verified using
@@ -115,7 +145,8 @@ calls. If the link has succeeded, the mail folder is considered
 dotlocked. The temporary file can then safely be unlinked.
 .IP ""
 In order to release the lock, an application just unlinks the
-\fIfolder.lock\fR file.
+.IR folder .lock
+file.
 .PP
 If multiple methods are combined, implementors should make sure to
 use the non-blocking variants of the
@@ -144,17 +175,22 @@ files.
 .SH FILES
 .IR /var/spool/mail/$LOGNAME
 .RS
-\fB$LOGNAME\fP's incoming mail folder.
+.BR $LOGNAME 's
+incoming mail folder.
 .RE
 .PP
 .IR $HOME/mbox
 .RS
-user's archived mail messages, in his \fB$HOME\fP directory.
+user's archived mail messages, in his
+.B $HOME
+directory.
 .RE
 .PP
 .IR $HOME/Mail/
 .RS
-A directory in user's \fB$HOME\fP directory which is commonly used to hold
+A directory in user's
+.B $HOME
+directory which is commonly used to hold
 .B mbox
 format folders.
 .RE
@@ -181,4 +217,5 @@ The
 .B mbox
 format occurred in Version 6 AT&T Unix.
 .br
-A variant of this format was documented in \fBRFC976\fP.
+A variant of this format was documented in
+.BR RFC976 .

@@ -85,19 +85,33 @@ mail under unix operating systems, including support for color terminals, MIME,
 OpenPGP, and a threaded sorting mode.
 .PP
 .BR Note :
-This manual page gives a brief overview of the \fBmutt\fP executable command
+This manual page gives a brief overview of the
+.B mutt
+executable command
 line options.
-A copy of the full manual is located in \fI@docdir@\fP, in text, HTML, and/or
+A copy of the full manual is located in
+.IR @docdir@ ,
+in text, HTML, and/or
 PDF format.
 Please refer to the manual to learn how to use and configure Mutt.
 .SH OPTIONS
 .TP
 .BI \-A\~ alias
-Print an expanded version of the given \fIalias\fP and exit.
+Print an expanded version of the given
+.I alias
+and exit.
 .TP
 .BI \-a\~ file \fR\~.\|.\|.\&\fP
-Attach a \fIfile\fP using MIME.
-Separating \fIfile\fP and \fIto-addr\fP arguments with \*(lq\fB\-\-\fP\*(rq is
+Attach a
+.I file
+using MIME.
+Separating
+.I file
+and
+.I to-addr
+arguments with
+.RB \*(lq \-\- \*(rq
+is
 mandatory.
 For example:
 .sp
@@ -108,7 +122,9 @@ mutt \-a img.jpg *.png \-\- to-addr-1 to-addr-2
 .fi
 .in
 .sp
-The \fB\-a\fP option must be placed at the end of command line options.
+The
+.B \-a
+option must be placed at the end of command line options.
 .TP
 .BI \-b\~ bcc-addr
 Specify a blind carbon copy (BCC) address.
@@ -117,9 +133,12 @@ Specify a blind carbon copy (BCC) address.
 Specify a carbon copy (CC) address.
 .TP
 .BI \-d\~ level
-If Mutt was compiled with \fB+DEBUG\fP log debugging output to
-\fI~/.muttdebug0\fP.
-\fILevel\fP can range from -5 to 5 and affects verbosity. A value of
+If Mutt was compiled with
+.B +DEBUG
+log debugging output to
+.IR ~/.muttdebug0 .
+.I Level
+can range from -5 to 5 and affects verbosity. A value of
 zero disables debugging. A value less than zero disables automatic log
 file rotation; the log level is then its absolute value. A value of 2
 (-2) is recommended for most diagnosis.
@@ -128,41 +147,75 @@ file rotation; the log level is then its absolute value. A value of 2
 Print the value of all configuration options to stdout.
 .TP
 .B \-E
-Edit the \fIdraft\fP file specified by \fB\-H\fP or \fIinclude\fP file
-specified by \fB-i\fP during message composition.
+Edit the
+.I draft
+file specified by
+.B \-H
+or
+.I include
+file
+specified by
+.B -i
+during message composition.
 .TP
 .BI \-e\~ command
-Specify a configuration \fIcommand\fP to be run after processing of
+Specify a configuration
+.I command
+to be run after processing of
 initialization files.
 .TP
 .BI \-f\~ mailbox
-Specify a \fImailbox\fP to load.
+Specify a
+.I mailbox
+to load.
 .TP
 .BI \-F\~ rcfile
-Use \fIrcfile\fP instead of the user configuration file.
+Use
+.I rcfile
+instead of the user configuration file.
 .TP
 .B \-h
 Display a short option summary and exit.
 .TP
 .BI \-H\~ draft
-Specify a \fIdraft\fP file which contains header and body to use to
-send a message.  If \fIdraft\fP is \*(lq\fB\-\fP\*(rq, then data is
+Specify a
+.I draft
+file which contains header and body to use to
+send a message.  If
+.I draft
+is
+.RB \*(lq \- \*(rq,
+then data is
 read from stdin.  The draft file is expected to contain just an RFC822
 email \(em headers and a body.  Although it is not an mbox file, if an
-mbox "\fBFrom\~\fP" line is present, it will be silently discarded.
+mbox
+.RB \(lq From\~ \(rq
+line is present, it will be silently discarded.
 Draft files are processed the same in interactive and batch mode; they
 are not passed through untouched.  For example, encrypted draft files
 will be decrypted.
 .TP
 .BI \-i\~ include
-Specify an \fIinclude\fP file to be inserted into the body of a message.
-Ignored if \fB\-H\fP is set.
-If \fIinclude\fP is \*(lq\fB\-\fP\*(rq, then data is read from stdin.
+Specify an
+.I include
+file to be inserted into the body of a message.
+Ignored if
+.B \-H
+is set.
+If
+.I include
+is
+.RB \*(lq \- \*(rq,
+then data is read from stdin.
 .TP
 .BI \-m\~ type
-Specify a default mailbox \fItype\fP for newly created folders.
+Specify a default mailbox
+.I type
+for newly created folders.
 Can be one of the following: mbox, MMDF, MH or Maildir.
-See also \fB$mbox_type\fP in the manual.
+See also
+.B $mbox_type
+in the manual.
 .TP
 .B \-n
 Do not read the system-wide Muttrc configuration file.
@@ -172,15 +225,19 @@ Resume a postponed message.
 Exit immediately if there are no postponed messages.
 .TP
 .BI \-Q\~ variable
-Query a configuration \fIvariable\fP.
+Query a configuration
+.IR variable .
 The query is performed after all configuration files have been parsed, and any
-\fIcommands\fP given on the command line have been executed.
+.I commands
+given on the command line have been executed.
 .TP
 .B \-R
 Open a mailbox in read-only mode.
 .TP
 .BI \-s\~ subject
-Specify the \fIsubject\fP of the message.
+Specify the
+.I subject
+of the message.
 Must be enclosed in quotes if it contains spaces.
 .TP
 .B \-v
@@ -195,22 +252,34 @@ Emulate the
 compose mode.
 .TP
 .B \-y
-Start Mutt with a listing of all mailboxes specified by the \fImailboxes\fP
+Start Mutt with a listing of all mailboxes specified by the
+.I mailboxes
 configuration command.
 .TP
 .B \-z
-Exit immediately with code 1 if \fImailbox\fP specified by \fB\-f\fP does not
+Exit immediately with code 1 if
+.I mailbox
+specified by
+.B \-f
+does not
 contain any messages.
 .TP
 .B \-Z
-Open the first mailbox specified by the \fImailboxes\fP configuration command
+Open the first mailbox specified by the
+.I mailboxes
+configuration command
 which contains new mail.
 Exit immediately with code 1 if there is no new mail in any of them.
 .TP
 .B \-\-
-Treat remaining arguments as \fIto-addr\fP even if they start with a dash.
-See also \fB\-a\fP above.
-\fITo-addr\fP can be a local or network mail address as well as mailto: URL.
+Treat remaining arguments as
+.I to-addr
+even if they start with a dash.
+See also
+.B \-a
+above.
+.I To-addr
+can be a local or network mail address as well as mailto: URL.
 .SH ENVIRONMENT
 .TP
 .I EDITOR
@@ -257,8 +326,11 @@ rely on this being set.
 Default Reply-To address.
 .TP
 .I TMPDIR
-Directory in which temporary files are created.  If unset, \fI/tmp\fP
-is used for $tmpdir, and \fI/var/tmp\fP is used for $tmpdraftdir.  See
+Directory in which temporary files are created.  If unset,
+.I /tmp
+is used for $tmpdir, and
+.I /var/tmp
+is used for $tmpdraftdir.  See
 also the $tmpdir and $tmpdraftdir configuration variables.
 .TP
 .I LC_ALL
@@ -289,8 +361,12 @@ Temporary files created by Mutt.
 .TP
 .I ~/.muttdebug0
 File containing debugging output.
-Log files are automatically rotated by \fBmutt\fP changing the number at the end.
-See \fB\-d\fP option above.
+Log files are automatically rotated by
+.B mutt
+changing the number at the end.
+See
+.B \-d
+option above.
 .TP
 .I ~/.mailcap
 User definition for handling non-text MIME types.
@@ -313,7 +389,9 @@ The Mutt manual.
 None.  Mutts have fleas, not bugs.
 .SH FLEAS
 Suspend/resume while editing a file with an external editor does not work
-under SunOS 4.x if you use the curses lib in /usr/5lib.  It \fIdoes\fP work
+under SunOS 4.x if you use the curses lib in /usr/5lib.  It
+.I does
+work
 with the S-Lang library, however.
 .PP
 Resizing the screen while using an external pager causes Mutt to go haywire

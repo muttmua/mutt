@@ -28,7 +28,11 @@ mutt_dotlock \- Lock mail spool files.
 .SH DESCRIPTION
 .B mutt_dotlock
 implements the traditional mail spool file locking method:
-To lock \fIfile\fP, a file named \fIfile\fP.lock is
+To lock
+.IR file ,
+a file named
+.IR file .lock
+is
 created. The program operates with group mail privileges
 if necessary.
 .SH OPTIONS
@@ -36,21 +40,27 @@ if necessary.
 Just try.
 .B mutt_dotlock
 won't actually lock a file, but inform the invoking
-process if it's at all possible to lock \fIfile\fP.
+process if it's at all possible to lock
+.IR file .
 .IP "-f"
 Force the lock.  If another process holds a lock on
-\fIfile\fP longer than a certain amount of time, 
+.I file
+longer than a certain amount of time,
 .B mutt_dotlock
 will break that lock by removing the lockfile.
 .IP "-u"
 Unlock.
 .B mutt_dotlock 
-will remove \fIfile\fP.lock.
+will remove
+.IR file .lock.
 .IP "-d"
 Delete.
 .B mutt_dotlock
-will lock \fIfile\fP, remove it if it has length 0, and afterwards
-remove \fIfile\fP.lock.
+will lock
+.IR file ,
+remove it if it has length 0, and afterwards
+remove
+.IR file .lock.
 .IP "-p"
 Use privileges.  If given this option, 
 .B mutt_dotlock
@@ -60,7 +70,8 @@ deleting lock files.
 This command line option tells 
 .B mutt_dotlock 
 to try locking
-\fIretries\fP times before giving up or (if invoked with
+.I retries
+times before giving up or (if invoked with
 the 
 .B -f
 command line option) break a lock.  The default value is 5.
@@ -108,7 +119,7 @@ with the
 command line option.  It means that
 .B mutt_dotlock
 will have to use its group mail privileges to lock
-\fIfile\fP.
+.IR file .
 .TP
 .B "5 \- DL_EX_IMPOSSIBLE"
 This return value only occurs if
@@ -117,7 +128,9 @@ has been invoked with the
 .B -t
 command line option.  It means that
 .B mutt_dotlock 
-is unable to lock \fIfile\fP even with group mail
+is unable to lock
+.I file
+even with group mail
 privileges.
 .SH NOTES
 .B mutt_dotlock
@@ -126,7 +139,9 @@ borrowed from
 .B lockfile
 (1).  
 .PP
-If the user can't open \fIfile\fP for reading with his
+If the user can't open
+.I file
+for reading with his
 normal privileges, 
 .B mutt_dotlock 
 will return the
