@@ -36,24 +36,28 @@ is
 created. The program operates with group mail privileges
 if necessary.
 .SH OPTIONS
-.IP \-t
+.TP
+.B \-t
 Just try.
 .B mutt_dotlock
 won't actually lock a file, but inform the invoking
 process if it's at all possible to lock
 .IR file .
-.IP \-f
+.TP
+.B \-f
 Force the lock.  If another process holds a lock on
 .I file
 longer than a certain amount of time,
 .B mutt_dotlock
 will break that lock by removing the lockfile.
-.IP \-u
+.TP
+.B \-u
 Unlock.
 .B mutt_dotlock 
 will remove
 .IR file .lock.
-.IP \-d
+.TP
+.B \-d
 Delete.
 .B mutt_dotlock
 will lock
@@ -61,12 +65,14 @@ will lock
 remove it if it has length 0, and afterwards
 remove
 .IR file .lock.
-.IP \-p
+.TP
+.B \-p
 Use privileges.  If given this option, 
 .B mutt_dotlock
 will operate with group mail privileges when creating and
 deleting lock files.
-.IP "\-r \fIretries\fP"
+.TP
+.BI \-r\~ retries
 This command line option tells 
 .B mutt_dotlock 
 to try locking
@@ -78,7 +84,8 @@ command line option) break a lock.  The default value is 5.
 .B mutt_dotlock
 waits one second between successive locking attempts.  
 .SH FILES
-.IP "\fIfile\fP.lock"
+.TP
+.IR file .lock
 The lock file 
 .B mutt_dotlock
 generates.
