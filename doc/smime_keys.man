@@ -22,9 +22,48 @@
 smime_keys \- Utility to add S/MIME certificate to the internal database used by mutt
 .SH SYNOPSIS
 .SY smime_keys
-.I \%operation
-.RI \%[ keyID ]
-.RI \%[ file \~.\|.\|.\&]
+.B \%init
+.YS
+.SY smime_keys
+.B \%refresh
+.YS
+.SY smime_keys
+.B \%list
+.YS
+.SY smime_keys
+.B \%label
+.I \%keyID
+.YS
+.SY smime_keys
+.B \%remove
+.I \%keyID
+.YS
+.SY smime_keys
+.B \%verify
+.I \%keyID
+.RI \%[ crl-file ]
+.YS
+.SY smime_keys
+.B \%add_cert
+.I \%cert-file
+.YS
+.SY smime_keys
+.B \%add_chain
+.I \%key-file
+.I \%cert-file
+.I \%intermediate-cert-file
+.YS
+.SY smime_keys
+.B \%add_p12
+.I \%file
+.YS
+.SY smime_keys
+.B \%add_pem
+.I \%file
+.YS
+.SY smime_keys
+.B \%add_root
+.I \%cert-file
 .YS
 .SH "DESCRIPTION"
 The purpose of this tool is to manipulate the internal database of S/MIME certificates
