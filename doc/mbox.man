@@ -127,17 +127,17 @@ files should generally not be accessed without locking.
 .PP
 Three different locking mechanisms (and combinations thereof) are in
 general use:
-.IP \(bu
+.IP \[bu]
 .BR fcntl (2)
 locking is mostly used on recent, POSIX-compliant systems. Use of
 this locking method is, in particular, advisable if
 .B mbox
 files are accessed through the Network File System (NFS), since it
 seems the only way to reliably invalidate NFS clients' caches.
-.IP \(bu
+.IP \[bu]
 .BR flock (2)
 locking is mostly used on BSD-based systems.
-.IP \(bu
+.IP \[bu]
 Dotlocking is used on all kinds of systems. In order to lock an
 .B mbox
 file named

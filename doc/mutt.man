@@ -187,9 +187,9 @@ is
 .RB \*(lq \- \*(rq,
 then data is
 read from stdin.  The draft file is expected to contain just an RFC822
-email \(em headers and a body.  Although it is not an mbox file, if an
+email \[em] headers and a body.  Although it is not an mbox file, if an
 mbox
-.RB \(lq From\~ \(rq
+.RB \[lq] From\~ \[rq]
 line is present, it will be silently discarded.
 Draft files are processed the same in interactive and batch mode; they
 are not passed through untouched.  For example, encrypted draft files
@@ -431,7 +431,7 @@ Mutt Home Page: http://www.mutt.org/
 .PP
 The Mutt manual
 .PP
-RFC5322 \(em Internet Message Format: https://tools.ietf.org/rfcmarkup/5322
+RFC5322 \[em] Internet Message Format: https://tools.ietf.org/rfcmarkup/5322
 (obsoletes RFC2822 and RFC822)
 .SH AUTHOR
 Michael Elkins, and others.
