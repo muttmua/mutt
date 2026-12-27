@@ -32,8 +32,7 @@ To lock
 .IR file ,
 a file named
 .IR file .lock
-is
-created.
+is created.
 The program operates with group mail privileges
 if necessary.
 .SH OPTIONS
@@ -41,12 +40,14 @@ if necessary.
 .B \-t
 Just try.
 .B mutt_dotlock
-won't actually lock a file, but inform the invoking
-process if it's at all possible to lock
+won't actually lock a file,
+but inform the invoking process
+if it's at all possible to lock
 .IR file .
 .TP
 .B \-f
-Force the lock.  If another process holds a lock on
+Force the lock.
+If another process holds a lock on
 .I file
 longer than a certain amount of time,
 .B mutt_dotlock
@@ -63,25 +64,28 @@ Delete.
 .B mutt_dotlock
 will lock
 .IR file ,
-remove it if it has length 0, and afterwards
-remove
+remove it if it has length 0,
+and afterwards remove
 .IR file .lock.
 .TP
 .B \-p
-Use privileges.  If given this option, 
+Use privileges.
+If given this option, 
 .B mutt_dotlock
-will operate with group mail privileges when creating and
-deleting lock files.
+will operate with group mail privileges
+when creating and deleting lock files.
 .TP
 .BI \-r\~ retries
 This command line option tells 
 .B mutt_dotlock 
 to try locking
 .I retries
-times before giving up or (if invoked with
-the 
+times before giving up or
+(if invoked with the 
 .B \-f
-command line option) break a lock.  The default value is 5.
+command line option)
+break a lock.
+The default value is 5.
 .B mutt_dotlock
 waits one second between successive locking attempts.  
 .SH FILES
@@ -103,20 +107,22 @@ gives all diagnostics in its return values:
 The program was successful.
 .TP 
 .B "1 \- DL_EX_ERROR"
-An unspecified error such as bad command line parameters,
-lack of system memory and the like has occurred.
+An unspecified error
+such as bad command line parameters,
+lack of system memory
+and the like has occurred.
 .TP 
 .B "3 \- DL_EX_EXIST"
-The 
-user wants to lock a file which has been locked by
-another process already.  If 
+The user wants to lock a file
+which has been locked by another process already.
+If 
 .B mutt_dotlock
 is invoked with the
 .B \-f
 command line option, 
 .B mutt_dotlock
-won't generate this error, but break other processes'
-locks.
+won't generate this error,
+but break other processes' locks.
 .TP 
 .B "4 \- DL_EX_NEED_RPIVS"
 This return value only occurs if 
@@ -124,7 +130,8 @@ This return value only occurs if
 has been invoked
 with the 
 .B \-t
-command line option.  It means that
+command line option.
+It means that
 .B mutt_dotlock
 will have to use its group mail privileges to lock
 .IR file .
@@ -134,33 +141,32 @@ This return value only occurs if
 .B mutt_dotlock
 has been invoked with the
 .B \-t
-command line option.  It means that
+command line option.
+It means that
 .B mutt_dotlock 
 is unable to lock
 .I file
-even with group mail
-privileges.
+even with group mail privileges.
 .SH NOTES
 .B mutt_dotlock
-tries to implement an NFS-safe dotlocking method which was
-borrowed from 
+tries to implement an NFS-safe dotlocking method
+which was borrowed from 
 .BR lockfile (1).
 .PP
 If the user can't open
 .I file
-for reading with his
-normal privileges, 
+for reading with his normal privileges, 
 .B mutt_dotlock 
 will return the
 .B DL_EX_ERROR
-exit value to avoid certain attacks against other users'
-spool files.
+exit value
+to avoid certain attacks against other users' spool files.
 The code carefully avoids race conditions
-when checking permissions; for details of all this see the
-comments in dotlock.c.
+when checking permissions;
+for details of all this see the comments in dotlock.c.
 .SH HISTORY
 .B mutt_dotlock
-is part of the Mutt mail user agent package.  It has been
-created to avoid running mutt with group mail privileges.
+is part of the Mutt mail user agent package.
+It has been created to avoid running mutt with group mail privileges.
 .SH AUTHOR
 Thomas Roessler <roessler@does\-not\-exist.org>

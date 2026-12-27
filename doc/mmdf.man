@@ -13,25 +13,26 @@ MMDF \- Multi\-channel Memorandum Distribution Facility mailbox format
 .SH DESCRIPTION
 This document describes the
 .B MMDF
-mailbox format used by some MTAs and MUAs (i.e.
+mailbox format used by some MTAs and MUAs
+(i.e.
 .BR scomail (1))
 to store mail messages locally.
 .PP
 An
 .B MMDF
-mailbox is a text file containing an arbitrary number of e-mail messages.
-Each message consists of a postmark, followed by an e-mail message formatted
-according to
+mailbox is a text file
+containing an arbitrary number of e-mail messages.
+Each message consists of a postmark,
+followed by an e-mail message
+formatted according to
 .B RFC822
 /
 .BR RFC2822 ,
 followed by a postmark.
-The file
-format is line-oriented.
-Lines are separated by line feed characters (ASCII
-10).
-A postmark line consists of the four characters "^A^A^A^A" (Control-A;
-ASCII 1).
+The file format is line-oriented.
+Lines are separated by line feed characters (ASCII 10).
+A postmark line consists of the four characters "^A^A^A^A"
+(Control-A; ASCII 1).
 .PP
 Example of a
 .B MMDF
@@ -56,20 +57,23 @@ bar
 .EE
 .in
 .PP
-In contrast to most other single file mailbox formats like
-MBOXO and MBOXRD (see
+In contrast to most other single file mailbox formats
+like MBOXO and MBOXRD
+(see
 .BR mbox (5))
 there is no need to quote/dequote "From "\-lines in
 .B MMDF
-mailboxes as such lines have no special meaning in this format.
+mailboxes
+as such lines have no special meaning in this format.
 .PP
-If the modification-time (usually determined via
+If the modification-time
+(usually determined via
 .BR stat (2))
-of a nonempty mailbox file is greater than the access-time
+of a nonempty mailbox file
+is greater than the access-time
 the file has new mail.
-Many MUAs place a Status: header in
-each message to indicate which messages have already been
-read.
+Many MUAs place a Status: header in each message
+to indicate which messages have already been read.
 .\"
 .SH LOCKING
 Since
@@ -78,16 +82,18 @@ files are frequently accessed by multiple programs in parallel,
 .B MMDF
 files should generally not be accessed without locking.
 .PP
-Three different locking mechanisms (and combinations thereof) are in
-general use:
+Three different locking mechanisms
+(and combinations thereof)
+are in general use:
 .IP \[bu]
 .BR fcntl (2)
 locking is mostly used on recent, POSIX-compliant systems.
-Use of
-this locking method is, in particular, advisable if
+Use of this locking method is,
+in particular,
+advisable if
 .B MMDF
-files are accessed through the Network File System (NFS), since it
-seems the only way to reliably invalidate NFS clients' caches.
+files are accessed through the Network File System (NFS),
+since it seems the only way to reliably invalidate NFS clients' caches.
 .IP \[bu]
 .BR flock (2)
 locking is mostly used on BSD-based systems.
@@ -97,8 +103,8 @@ In order to lock an
 .B MMDF
 file named
 .IR folder ,
-an application first creates a temporary file
-with a unique name in the directory in which the
+an application first creates a temporary file with a unique name
+in the directory in which the
 .I folder
 resides.
 The application then tries to use the
@@ -111,37 +117,41 @@ The success of the
 system call should be additionally verified using
 .BR stat (2)
 calls.
-If the link has succeeded, the mail folder is considered
-dotlocked.
+If the link has succeeded,
+the mail folder is considered dotlocked.
 The temporary file can then safely be unlinked.
 .IP
-In order to release the lock, an application just unlinks the
+In order to release the lock,
+an application just unlinks the
 .IR folder .lock
 file.
 .PP
-If multiple methods are combined, implementors should make sure to
+If multiple methods are combined,
+implementors should make sure to
 use the non-blocking variants of the
 .BR fcntl (2)
 and
 .BR flock (2)
 system calls in order to avoid deadlocks.
 .PP
-If multiple methods are combined, an
+If multiple methods are combined,
+an
 .B MMDF
-file must not be considered to have been successfully locked before
-all individual locks were obtained.
-When one of the individual
-locking methods fails, an application should release all locks it
-acquired successfully, and restart the entire locking procedure from
-the beginning, after a suitable delay.
+file must not be considered to have been successfully locked
+before all individual locks were obtained.
+When one of the individual locking methods fails,
+an application should release all locks it acquired successfully,
+and restart the entire locking procedure from the beginning,
+after a suitable delay.
 .PP
-The locking mechanism used on a particular system is a matter of
-local policy, and should be consistently used by all applications
-installed on the system which access
+The locking mechanism used on a particular system
+is a matter of local policy,
+and should be consistently used by
+all applications installed on the system which access
 .B MMDF
 files.
-Failure to do so may result in loss of e-mail data, and in
-corrupted
+Failure to do so may result in loss of e-mail data,
+and in corrupted
 .B MMDF
 files.
 .\"

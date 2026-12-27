@@ -9,30 +9,34 @@
 mbox \- Format for mail message storage.
 .\"
 .SH DESCRIPTION
-This document describes the format traditionally used by Unix hosts
+This document describes the format
+traditionally used by Unix hosts
 to store mail messages locally.
 .B mbox
-files typically reside in the system's mail spool, under various
-names in users' Mail directories, and under the name
+files typically reside in the system's mail spool,
+under various names in users' Mail directories,
+and under the name
 .B mbox
 in users' home directories.
 .PP
 An
 .B mbox
-is a text file containing an arbitrary number of e-mail messages.
-Each message consists of a postmark, followed by an e-mail message
+is a text file
+containing an arbitrary number of e-mail messages.
+Each message consists of a postmark,
+followed by an e-mail message
 formatted according to
 .BR RFC822 ,
 .BR RFC2822 .
-The file format
-is line-oriented.
+The file format is line-oriented.
 Lines are separated by line feed characters (ASCII 10).
 .PP
-A postmark line consists of the four characters "From", followed by
-a space character, followed by the message's envelope sender
-address, followed by whitespace, and followed by a time stamp.
-This
-line is often called From_ line.
+A postmark line consists of the four characters "From",
+followed by a space character,
+followed by the message's envelope sender address,
+followed by whitespace,
+and followed by a time stamp.
+This line is often called From_ line.
 .PP
 The sender address is expected to be
 .B addr-spec
@@ -43,13 +47,14 @@ The date is expected to be
 .B date-time
 as output by
 .BR asctime (3).
-For compatibility reasons with legacy software, two-digit years
-greater than or equal to 70 should be interpreted as the years
-1970+, while two-digit years less than 70 should be interpreted as
-the years 2000-2069.
-Software reading files in this format should
-also be prepared to accept non-numeric timezone information such as
-"CET DST" for Central European Time, daylight saving time.
+For compatibility reasons with legacy software,
+two-digit years greater than or equal to 70
+should be interpreted as the years 1970+,
+while two-digit years less than 70
+should be interpreted as the years 2000-2069.
+Software reading files in this format
+should also be prepared to accept non-numeric timezone information
+such as "CET DST" for Central European Time, daylight saving time.
 .PP
 Example:
 .PP
@@ -60,20 +65,22 @@ Example:
 .in
 .PP
 In order to avoid misinterpretation of lines in message bodies
-which begin with the four characters "From", followed by a space
-character, the mail delivery agent must quote any occurrence
-of "From " at the start of a body line.
+which begin with the four characters "From",
+followed by a space character,
+the mail delivery agent must quote
+any occurrence of "From " at the start of a body line.
 .sp
-There are two different quoting schemes, the first
+There are two different quoting schemes,
+the first
 .RB ( MBOXO )
-only
-quotes plain "From " lines in the body by prepending a '>' to the
-line; the second
+only quotes plain "From " lines in the body
+by prepending a '>' to the line;
+the second
 .RB ( MBOXRD )
-also quotes already quoted "From "
-lines by prepending a '>' (i.e. ">From ", ">>From ", ...).
-The later
-has the advantage that lines like
+also quotes already quoted "From " lines
+by prepending a '>'
+(i.e. ">From ", ">>From ", ...).
+The later has the advantage that lines like
 .PP
 .in +4n
 .EX
@@ -83,8 +90,7 @@ has the advantage that lines like
 .PP
 aren't dequoted wrongly as a
 .BR MBOXRD -MDA
-would turn the line
-into
+would turn the line into
 .PP
 .in +4n
 .EX
@@ -101,8 +107,10 @@ there is also
 .B MBOXCL
 which is
 .B MBOXO
-with a "Content\-Length:"-field with the
-number of bytes in the message body; some MUAs (like
+with a "Content\-Length:"-field
+with the number of bytes in the message body;
+some MUAs
+(like
 .BR mutt (1))
 do automatically transform
 .B MBOXO
@@ -115,14 +123,15 @@ can be read by any
 .BR MBOXO -MUA
 without any problems.
 .PP
-If the modification-time (usually determined via
+If the modification-time
+(usually determined via
 .BR stat (2))
 of a nonempty
 .B mbox
-file is greater than the access-time the file has new mail.
-Many MUAs
-place a Status: header in each message to indicate which messages have
-already been read.
+file is greater than the access-time
+the file has new mail.
+Many MUAs place a Status: header in each message
+to indicate which messages have already been read.
 .\"
 .SH LOCKING
 Since
@@ -131,16 +140,17 @@ files are frequently accessed by multiple programs in parallel,
 .B mbox
 files should generally not be accessed without locking.
 .PP
-Three different locking mechanisms (and combinations thereof) are in
-general use:
+Three different locking mechanisms (and combinations thereof)
+are in general use:
 .IP \[bu]
 .BR fcntl (2)
 locking is mostly used on recent, POSIX-compliant systems.
-Use of
-this locking method is, in particular, advisable if
+Use of this locking method is,
+in particular,
+advisable if
 .B mbox
-files are accessed through the Network File System (NFS), since it
-seems the only way to reliably invalidate NFS clients' caches.
+files are accessed through the Network File System (NFS),
+since it seems the only way to reliably invalidate NFS clients' caches.
 .IP \[bu]
 .BR flock (2)
 locking is mostly used on BSD-based systems.
@@ -150,8 +160,8 @@ In order to lock an
 .B mbox
 file named
 .IR folder ,
-an application first creates a temporary file
-with a unique name in the directory in which the
+an application first creates a temporary file with a unique name
+in the directory in which the
 .I folder
 resides.
 The application then tries to use the
@@ -164,37 +174,41 @@ The success of the
 system call should be additionally verified using
 .BR stat (2)
 calls.
-If the link has succeeded, the mail folder is considered
-dotlocked.
+If the link has succeeded,
+the mail folder is considered dotlocked.
 The temporary file can then safely be unlinked.
 .IP
-In order to release the lock, an application just unlinks the
+In order to release the lock,
+an application just unlinks the
 .IR folder .lock
 file.
 .PP
-If multiple methods are combined, implementors should make sure to
+If multiple methods are combined,
+implementors should make sure to
 use the non-blocking variants of the
 .BR fcntl (2)
 and
 .BR flock (2)
 system calls in order to avoid deadlocks.
 .PP
-If multiple methods are combined, an
+If multiple methods are combined,
+an
 .B mbox
-file must not be considered to have been successfully locked before
-all individual locks were obtained.
-When one of the individual
-locking methods fails, an application should release all locks it
-acquired successfully, and restart the entire locking procedure from
-the beginning, after a suitable delay.
+file must not be considered to have been successfully locked
+before all individual locks were obtained.
+When one of the individual locking methods fails,
+an application should release all locks it acquired successfully,
+and restart the entire locking procedure from the beginning,
+after a suitable delay.
 .PP
-The locking mechanism used on a particular system is a matter of
-local policy, and should be consistently used by all applications
-installed on the system which access
+The locking mechanism used on a particular system
+is a matter of local policy,
+and should be consistently used by
+all applications installed on the system which access
 .B mbox
 files.
-Failure to do so may result in loss of e-mail data, and in
-corrupted
+Failure to do so may result in loss of e-mail data,
+and in corrupted
 .B mbox
 files.
 .\"
@@ -207,7 +221,8 @@ incoming mail folder.
 .PP
 .IR $HOME/mbox
 .RS
-user's archived mail messages, in his
+user's archived mail messages,
+in his
 .B $HOME
 directory.
 .RE

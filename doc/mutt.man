@@ -80,19 +80,21 @@ mutt \- The Mutt Mail User Agent
 .B \-D
 .YS
 .SH DESCRIPTION
-Mutt is a small but very powerful text based program for reading and sending electronic
-mail under unix operating systems, including support for color terminals, MIME,
-OpenPGP, and a threaded sorting mode.
+Mutt is a small but very powerful text based program
+for reading and sending electronic mail
+under unix operating systems,
+including support for color terminals,
+MIME,
+OpenPGP,
+and a threaded sorting mode.
 .PP
 .BR Note :
 This manual page gives a brief overview of the
 .B mutt
-executable command
-line options.
+executable command line options.
 A copy of the full manual is located in
 .IR @docdir@ ,
-in text, HTML, and/or
-PDF format.
+in text, HTML, and/or PDF format.
 Please refer to the manual to learn how to use and configure Mutt.
 .SH OPTIONS
 .TP
@@ -139,12 +141,10 @@ log debugging output to
 .IR ~/.muttdebug0 .
 .I Level
 can range from \-5 to 5 and affects verbosity.
-A value of
-zero disables debugging.
-A value less than zero disables automatic log
-file rotation; the log level is then its absolute value.
-A value of 2
-(\-2) is recommended for most diagnosis.
+A value of zero disables debugging.
+A value less than zero disables automatic log file rotation;
+the log level is then its absolute value.
+A value of 2 (\-2) is recommended for most diagnosis.
 .TP
 .B \-D
 Print the value of all configuration options to stdout.
@@ -156,16 +156,14 @@ file specified by
 .B \-H
 or
 .I include
-file
-specified by
+file specified by
 .B \-i
 during message composition.
 .TP
 .BI \-e\~ command
 Specify a configuration
 .I command
-to be run after processing of
-initialization files.
+to be run after processing of initialization files.
 .TP
 .BI \-f\~ mailbox
 Specify a
@@ -183,20 +181,23 @@ Display a short option summary and exit.
 .BI \-H\~ draft
 Specify a
 .I draft
-file which contains header and body to use to
-send a message.  If
+file which contains header and body to use to send a message.
+If
 .I draft
 is
 .RB \*(lq \- \*(rq,
-then data is
-read from stdin.  The draft file is expected to contain just an RFC822
-email \[em] headers and a body.  Although it is not an mbox file, if an
-mbox
+then data is read from stdin.
+The draft file is expected to contain just an RFC822 email
+\[em] headers and a body.
+Although it is not an mbox file,
+if an mbox
 .RB \[lq] From\~ \[rq]
-line is present, it will be silently discarded.
-Draft files are processed the same in interactive and batch mode; they
-are not passed through untouched.  For example, encrypted draft files
-will be decrypted.
+line is present,
+it will be silently discarded.
+Draft files are processed the same in interactive and batch mode;
+they are not passed through untouched.
+For example,
+encrypted draft files will be decrypted.
 .TP
 .BI \-i\~ include
 Specify an
@@ -215,7 +216,8 @@ then data is read from stdin.
 Specify a default mailbox
 .I type
 for newly created folders.
-Can be one of the following: mbox, MMDF, MH or Maildir.
+Can be one of the following:
+mbox, MMDF, MH or Maildir.
 See also
 .B $mbox_type
 in the manual.
@@ -230,7 +232,9 @@ Exit immediately if there are no postponed messages.
 .BI \-Q\~ variable
 Query a configuration
 .IR variable .
-The query is performed after all configuration files have been parsed, and any
+The query is performed
+after all configuration files have been parsed,
+and any
 .I commands
 given on the command line have been executed.
 .TP
@@ -264,15 +268,15 @@ Exit immediately with code 1 if
 .I mailbox
 specified by
 .B \-f
-does not
-contain any messages.
+does not contain any messages.
 .TP
 .B \-Z
 Open the first mailbox specified by the
 .I mailboxes
 configuration command
 which contains new mail.
-Exit immediately with code 1 if there is no new mail in any of them.
+Exit immediately with code 1
+if there is no new mail in any of them.
 .TP
 .B \-\-
 Treat remaining arguments as
@@ -289,8 +293,10 @@ can be a local or network mail address as well as mailto: URL.
 .TQ
 .I VISUAL
 Specifies the editor to use when composing messages.
-If both EDITOR and VISUAL are set, VISUAL takes precedence.
-If neither EDITOR nor VISUAL are set, the default is
+If both EDITOR and VISUAL are set,
+VISUAL takes precedence.
+If neither EDITOR nor VISUAL are set,
+the default is
 .BR vi (1).
 .TP
 .I EGDSOCKET
@@ -317,11 +323,13 @@ folder.
 Path to search for mailcap files.
 .TP
 .I MM_NOASK
-If this variable is set, mailcap are always used without prompting first.
+If this variable is set,
+mailcap are always used without prompting first.
 .TP
 .I PGPPATH
 Directory in which the user's PGP public keyring can be found.
-When used with the original PGP program, mutt and
+When used with the original PGP program,
+mutt and
 .BR mutt_pgpring (1)
 rely on this being set.
 .TP
@@ -329,12 +337,14 @@ rely on this being set.
 Default Reply\-To address.
 .TP
 .I TMPDIR
-Directory in which temporary files are created.  If unset,
+Directory in which temporary files are created.
+If unset,
 .I /tmp
-is used for $tmpdir, and
+is used for $tmpdir,
+and
 .I /var/tmp
-is used for $tmpdraftdir.  See
-also the $tmpdir and $tmpdraftdir configuration variables.
+is used for $tmpdraftdir.
+See also the $tmpdir and $tmpdraftdir configuration variables.
 .TP
 .I LC_ALL
 .TQ
@@ -345,7 +355,8 @@ Used to determine charset and locale to use.
 .TP
 .I TEXTDOMAINDIR
 Directory containing translation files.
-If set, this path overwrite the Mutt installation directory.
+If set,
+this path overwrite the Mutt installation directory.
 Used for testing translation changes.
 .SH FILES
 .TP
@@ -389,32 +400,40 @@ The privileged dotlocking program.
 .I @docdir@/manual.txt
 The Mutt manual.
 .SH BUGS
-None.  Mutts have fleas, not bugs.
+None.
+Mutts have fleas, not bugs.
 .SH FLEAS
-Suspend/resume while editing a file with an external editor does not work
-under SunOS 4.x if you use the curses lib in /usr/5lib.  It
+Suspend/resume while editing a file with an external editor
+does not work under SunOS 4.x
+if you use the curses lib in /usr/5lib.
+It
 .I does
 work
 with the S-Lang library, however.
 .PP
-Resizing the screen while using an external pager causes Mutt to go haywire
-on some systems.
+Resizing the screen while using an external pager
+causes Mutt to go haywire on some systems.
 .PP
 Suspend/resume does not work under Ultrix.
 .PP
-The help line for the index menu is not updated if you change the bindings
-for one of the functions listed while Mutt is running.
+The help line for the index menu is not updated
+if you change the bindings for one of the functions listed
+while Mutt is running.
 .PP
-For a more up-to-date list of bugs, errm, fleas, please visit the
-mutt project's bug tracking system under https://gitlab.com/muttmua/mutt/issues.
-NOTE: The bug tracking system is not meant for feature requests.
+For a more up-to-date list of bugs, errm, fleas,
+please visit the
+mutt project's bug tracking system under
+https://gitlab.com/muttmua/mutt/issues.
+NOTE:
+The bug tracking system is not meant for feature requests.
 These should go to the mutt\-dev mailing list,
 see section 1.2 Mailing Lists of the manual for details.
 .SH NO WARRANTIES
 This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
+but WITHOUT ANY WARRANTY;
+without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+See the GNU General Public License for more details.
 .SH SEE ALSO
 .BR mutt_dotlock (1),
 .BR mutt_pgpring (1),

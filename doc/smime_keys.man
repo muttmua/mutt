@@ -66,17 +66,18 @@ smime_keys \- Utility to add S/MIME certificate to the internal database used by
 .I \%cert-file
 .YS
 .SH "DESCRIPTION"
-The purpose of this tool is to manipulate the internal database of S/MIME certificates
-used by mutt to sign mail messages which will be sent or to verify mail messages received
-and signed with S/MIME.
+The purpose of this tool is
+to manipulate the internal database of S/MIME certificates used by mutt
+to sign mail messages which will be sent
+or to verify mail messages received and signed with S/MIME.
 .SH OPTIONS
 .TP
 .B init
 inits directory structure.
 .TP
 .B refresh
-refreshes index files, including
-trust flag/expiration.
+refreshes index files,
+including trust flag/expiration.
 .TP
 .B list
 lists the certificates stored in database.
@@ -88,9 +89,11 @@ changes/removes/adds label.
 .\" undocumented
 .TP
 .BI verify
-Verifies the certificate chain, and optionally whether
-this certificate is included in supplied CRL (PEM format).
-Note: to verify all certificates at the same time,
+Verifies the certificate chain,
+and optionally
+whether this certificate is included in supplied CRL (PEM format).
+Note:
+to verify all certificates at the same time,
 replace keyID with "all".
 .TP
 .B add_cert
@@ -108,12 +111,13 @@ Adds keypair to database.
 (file was converted from e.g. PKCS12).
 .TP
 .B add_root
-Adds PEM root certificate to the location
-specified within muttrc (smime_verify_* command).
+Adds PEM root certificate to the location specified within muttrc
+(smime_verify_* command).
 .SH NO WARRANTIES
 This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-GNU General Public License for more details.
+but WITHOUT ANY WARRANTY;
+without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+See the GNU General Public License for more details.
 .PP
 Mutt Home Page: http://www.mutt.org/

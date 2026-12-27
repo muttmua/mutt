@@ -28,9 +28,11 @@ mutt_pgpring \- Mutt key ring dumper
 .YS
 
 .SH DESCRIPTION
-mutt_pgpring is a key ring dumper.  It extracts information from PGP's
-binary key ring and emits it in an (almost) readable output format
-understood by mutt's key selection routines.  This output format
+mutt_pgpring is a key ring dumper.
+It extracts information from PGP's binary key ring
+and emits it in an (almost) readable output format
+understood by mutt's key selection routines.
+This output format
 mimics the one used by the GNU Privacy Guard (GPG).
 
 .SH OPTIONS
