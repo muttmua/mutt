@@ -136,8 +136,7 @@ privileges.
 .B mutt_dotlock
 tries to implement an NFS-safe dotlocking method which was
 borrowed from 
-.B lockfile
-(1).  
+.BR lockfile (1).
 .PP
 If the user can't open
 .I file
