@@ -1,16 +1,16 @@
 .\"     Copyright (C) 1996-8 Michael R. Elkins <me@cs.hmc.edu>
 .\"	Copyright (C) 1998-9 Thomas Roessler <roessler@does-not-exist.org>
-.\" 
+.\"
 .\"     This program is free software; you can redistribute it and/or modify
 .\"     it under the terms of the GNU General Public License as published by
 .\"     the Free Software Foundation; either version 2 of the License, or
 .\"     (at your option) any later version.
-.\" 
+.\"
 .\"     This program is distributed in the hope that it will be useful,
 .\"     but WITHOUT ANY WARRANTY; without even the implied warranty of
 .\"     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 .\"     GNU General Public License for more details.
-.\" 
+.\"
 .\"     You should have received a copy of the GNU General Public License
 .\"     along with this program; if not, write to the Free Software
 .\"     Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.
@@ -55,7 +55,7 @@ will break that lock by removing the lockfile.
 .TP
 .B \-u
 Unlock.
-.B mutt_dotlock 
+.B mutt_dotlock
 will remove
 .IR file .lock.
 .TP
@@ -70,28 +70,28 @@ and afterwards remove
 .TP
 .B \-p
 Use privileges.
-If given this option, 
+If given this option,
 .B mutt_dotlock
 will operate with group mail privileges
 when creating and deleting lock files.
 .TP
 .BI \-r\~ retries
-This command line option tells 
-.B mutt_dotlock 
+This command line option tells
+.B mutt_dotlock
 to try locking
 .I retries
 times before giving up or
-(if invoked with the 
+(if invoked with the
 .B \-f
 command line option)
 break a lock.
 The default value is 5.
 .B mutt_dotlock
-waits one second between successive locking attempts.  
+waits one second between successive locking attempts.
 .SH FILES
 .TP
 .IR file .lock
-The lock file 
+The lock file
 .B mutt_dotlock
 generates.
 .SH SEE ALSO
@@ -105,30 +105,30 @@ gives all diagnostics in its return values:
 .TP
 .B "0 \- DL_EX_OK"
 The program was successful.
-.TP 
+.TP
 .B "1 \- DL_EX_ERROR"
 An unspecified error
 such as bad command line parameters,
 lack of system memory
 and the like has occurred.
-.TP 
+.TP
 .B "3 \- DL_EX_EXIST"
 The user wants to lock a file
 which has been locked by another process already.
-If 
+If
 .B mutt_dotlock
 is invoked with the
 .B \-f
-command line option, 
+command line option,
 .B mutt_dotlock
 won't generate this error,
 but break other processes' locks.
-.TP 
+.TP
 .B "4 \- DL_EX_NEED_RPIVS"
-This return value only occurs if 
-.B mutt_dotlock 
+This return value only occurs if
+.B mutt_dotlock
 has been invoked
-with the 
+with the
 .B \-t
 command line option.
 It means that
@@ -143,20 +143,20 @@ has been invoked with the
 .B \-t
 command line option.
 It means that
-.B mutt_dotlock 
+.B mutt_dotlock
 is unable to lock
 .I file
 even with group mail privileges.
 .SH NOTES
 .B mutt_dotlock
 tries to implement an NFS-safe dotlocking method
-which was borrowed from 
+which was borrowed from
 .BR lockfile (1).
 .PP
 If the user can't open
 .I file
-for reading with his normal privileges, 
-.B mutt_dotlock 
+for reading with his normal privileges,
+.B mutt_dotlock
 will return the
 .B DL_EX_ERROR
 exit value
