@@ -36,24 +36,24 @@ is
 created. The program operates with group mail privileges
 if necessary.
 .SH OPTIONS
-.IP "-t"
+.IP \-t
 Just try.
 .B mutt_dotlock
 won't actually lock a file, but inform the invoking
 process if it's at all possible to lock
 .IR file .
-.IP "-f"
+.IP \-f
 Force the lock.  If another process holds a lock on
 .I file
 longer than a certain amount of time,
 .B mutt_dotlock
 will break that lock by removing the lockfile.
-.IP "-u"
+.IP \-u
 Unlock.
 .B mutt_dotlock 
 will remove
 .IR file .lock.
-.IP "-d"
+.IP \-d
 Delete.
 .B mutt_dotlock
 will lock
@@ -61,19 +61,19 @@ will lock
 remove it if it has length 0, and afterwards
 remove
 .IR file .lock.
-.IP "-p"
+.IP \-p
 Use privileges.  If given this option, 
 .B mutt_dotlock
 will operate with group mail privileges when creating and
 deleting lock files.
-.IP "-r \fIretries\fP"
+.IP "\-r \fIretries\fP"
 This command line option tells 
 .B mutt_dotlock 
 to try locking
 .I retries
 times before giving up or (if invoked with
 the 
-.B -f
+.B \-f
 command line option) break a lock.  The default value is 5.
 .B mutt_dotlock
 waits one second between successive locking attempts.  
@@ -104,7 +104,7 @@ user wants to lock a file which has been locked by
 another process already.  If 
 .B mutt_dotlock
 is invoked with the
-.B -f 
+.B \-f
 command line option, 
 .B mutt_dotlock
 won't generate this error, but break other processes'
@@ -115,7 +115,7 @@ This return value only occurs if
 .B mutt_dotlock 
 has been invoked
 with the 
-.B -t
+.B \-t
 command line option.  It means that
 .B mutt_dotlock
 will have to use its group mail privileges to lock
@@ -125,7 +125,7 @@ will have to use its group mail privileges to lock
 This return value only occurs if
 .B mutt_dotlock
 has been invoked with the
-.B -t
+.B \-t
 command line option.  It means that
 .B mutt_dotlock 
 is unable to lock
@@ -155,4 +155,4 @@ comments in dotlock.c.
 is part of the Mutt mail user agent package.  It has been
 created to avoid running mutt with group mail privileges.
 .SH AUTHOR
-Thomas Roessler <roessler@does-not-exist.org>
+Thomas Roessler <roessler@does\-not\-exist.org>

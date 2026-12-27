@@ -84,7 +84,7 @@ there is also
 .B MBOXCL
 which is
 .B MBOXO
-with a "Content-Length:"\-field with the
+with a "Content\-Length:"-field with the
 number of bytes in the message body; some MUAs (like
 .BR mutt (1))
 do automatically transform

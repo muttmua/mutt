@@ -138,10 +138,10 @@ If Mutt was compiled with
 log debugging output to
 .IR ~/.muttdebug0 .
 .I Level
-can range from -5 to 5 and affects verbosity. A value of
+can range from \-5 to 5 and affects verbosity. A value of
 zero disables debugging. A value less than zero disables automatic log
 file rotation; the log level is then its absolute value. A value of 2
-(-2) is recommended for most diagnosis.
+(\-2) is recommended for most diagnosis.
 .TP
 .B \-D
 Print the value of all configuration options to stdout.
@@ -155,7 +155,7 @@ or
 .I include
 file
 specified by
-.B -i
+.B \-i
 during message composition.
 .TP
 .BI \-e\~ command
@@ -323,7 +323,7 @@ When used with the original PGP program, mutt and
 rely on this being set.
 .TP
 .I REPLYTO
-Default Reply-To address.
+Default Reply\-To address.
 .TP
 .I TMPDIR
 Directory in which temporary files are created.  If unset,
@@ -405,7 +405,7 @@ for one of the functions listed while Mutt is running.
 For a more up-to-date list of bugs, errm, fleas, please visit the
 mutt project's bug tracking system under https://gitlab.com/muttmua/mutt/issues.
 NOTE: The bug tracking system is not meant for feature requests.
-These should go to the mutt-dev mailing list,
+These should go to the mutt\-dev mailing list,
 see section 1.2 Mailing Lists of the manual for details.
 .SH NO WARRANTIES
 This program is distributed in the hope that it will be useful,
@@ -435,4 +435,4 @@ RFC5322 \(em Internet Message Format: https://tools.ietf.org/rfcmarkup/5322
 (obsoletes RFC2822 and RFC822)
 .SH AUTHOR
 Michael Elkins, and others.
-Use <mutt-dev@mutt.org> to contact the developers.
+Use <mutt\-dev@mutt.org> to contact the developers.
