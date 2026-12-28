@@ -31,7 +31,7 @@ formatted according to
 followed by a postmark.
 The file format is line-oriented.
 Lines are separated by line feed characters (ASCII 10).
-A postmark line consists of the four characters "^A^A^A^A"
+A postmark line consists of the four characters "\[ha]A\[ha]A\[ha]A\[ha]A"
 (Control-A; ASCII 1).
 .PP
 Example of a
@@ -40,20 +40,20 @@ mailbox holding two mails:
 .PP
 .in +4n
 .EX
-^A^A^A^A
+\[ha]A\[ha]A\[ha]A\[ha]A
 From: example@example.com
 To: example@example.org
 Subject: test
 \&
 >From what I learned about the MMDF-format:
-^A^A^A^A
-^A^A^A^A
+\[ha]A\[ha]A\[ha]A\[ha]A
+\[ha]A\[ha]A\[ha]A\[ha]A
 From: example@example.com
 To: example@example.org
 Subject: test 2
 \&
 bar
-^A^A^A^A
+\[ha]A\[ha]A\[ha]A\[ha]A
 .EE
 .in
 .PP
