@@ -224,24 +224,24 @@ and in corrupted
 files.
 .\"
 .SH FILES
-.IR /var/spool/mail/$LOGNAME
+.IR /var/spool/mail/ $LOGNAME
 .RS
-.BR $LOGNAME 's
+.IR $LOGNAME 's
 incoming mail folder.
 .RE
 .PP
-.IR $HOME/mbox
+.RI $HOME /mbox
 .RS
 user's archived mail messages,
 in his
-.B $HOME
+.I $HOME
 directory.
 .RE
 .PP
-.IR $HOME/Mail/
+.RI $HOME /Mail/
 .RS
 A directory in user's
-.B $HOME
+.I $HOME
 directory which is commonly used to hold
 .B mbox
 format folders.

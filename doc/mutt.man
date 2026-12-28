@@ -219,7 +219,7 @@ for newly created folders.
 Can be one of the following:
 mbox, MMDF, MH or Maildir.
 See also
-.B $mbox_type
+.I $mbox_type
 in the manual.
 .TP
 .B \-n
@@ -340,11 +340,17 @@ Default Reply\-To address.
 Directory in which temporary files are created.
 If unset,
 .I /tmp
-is used for $tmpdir,
+is used for
+.IR $tmpdir ,
 and
 .I /var/tmp
-is used for $tmpdraftdir.
-See also the $tmpdir and $tmpdraftdir configuration variables.
+is used for
+.IR $tmpdraftdir .
+See also the
+.I $tmpdir
+and
+.I $tmpdraftdir
+configuration variables.
 .TP
 .I LC_ALL
 .TQ
@@ -364,7 +370,7 @@ Used for testing translation changes.
 .TQ
 .I ~/.mutt/muttrc
 .TQ
-.I $XDG_CONFIG_HOME/mutt/muttrc
+.RI $XDG_CONFIG_HOME /mutt/muttrc
 User configuration files.
 .TP
 .I @sysconfdir@/Muttrc or @pkgdatadir@/Muttrc
