@@ -43,6 +43,11 @@
 #include <string.h>
 #include <stdlib.h>
 
+/* To prevent an easy DOS attack via an email with thousands of continuation
+ *  parameters, this caps the number of continuations for a single attribute.
+ */
+#define MAX_CONTINUATION_PARAMETERS 500
+
 struct rfc2231_parameter
 {
   char *attribute;
@@ -117,7 +122,10 @@ static void rfc2231_continuation_insert(HASH *cont_hash,
     hash_insert(cont_hash, cont->attribute, cont);
   }
 
-  rfc2231_parameter_insert(cont, param);
+  if (cont->parameter_count < MAX_CONTINUATION_PARAMETERS)
+    rfc2231_parameter_insert(cont, param);
+  else
+    rfc2231_free_parameter(&param);
 }
 
 
