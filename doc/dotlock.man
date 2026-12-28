@@ -99,7 +99,7 @@ generates.
 .BR flock (2),
 .BR lockfile (1),
 .BR mutt (1)
-.SH DIAGNOSTICS
+.SH EXIT STATUS
 .B mutt_dotlock
 gives all diagnostics in its return values:
 .TP
