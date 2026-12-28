@@ -52,12 +52,21 @@ struct rfc2231_parameter
   struct rfc2231_parameter *next;
 };
 
+struct rfc2231_continuation
+{
+  char *attribute;
+  int parameter_count;
+  struct rfc2231_parameter *first_param;
+  struct rfc2231_parameter *last_param;
+};
+
 static char *rfc2231_get_charset(char *, char *, size_t);
 static struct rfc2231_parameter *rfc2231_new_parameter(void);
 static void rfc2231_decode_one(char *, char *);
 static void rfc2231_free_parameter(struct rfc2231_parameter **);
-static void rfc2231_join_continuations(PARAMETER **, struct rfc2231_parameter *);
-static void rfc2231_list_insert(struct rfc2231_parameter **, struct rfc2231_parameter *);
+static void rfc2231_join_continuations(PARAMETER **, HASH *);
+static void rfc2231_parameter_insert(struct rfc2231_continuation *cont,
+                                     struct rfc2231_parameter *par);
 
 static void purge_empty_parameters(PARAMETER **headp)
 {
@@ -77,6 +86,40 @@ static void purge_empty_parameters(PARAMETER **headp)
   }
 }
 
+static struct rfc2231_continuation *rfc2231_new_continuation(void)
+{
+  return safe_calloc(sizeof(struct rfc2231_continuation), 1);
+}
+
+/* Note this does not free the rfc2231_parameter list.
+ * Those are freed inside rfc2231_join_continuations as they are processed.
+ */
+static void rfc2231_free_hashed_continuation(void *p)
+{
+  struct rfc2231_continuation *cont = p;
+  if (!cont)
+    return;
+
+  FREE(&cont->attribute);
+  FREE(&cont);
+}
+
+static void rfc2231_continuation_insert(HASH *cont_hash,
+                                        struct rfc2231_parameter *param)
+{
+  struct rfc2231_continuation *cont;
+
+  cont = hash_find(cont_hash, param->attribute);
+  if (!cont)
+  {
+    cont = rfc2231_new_continuation();
+    cont->attribute = safe_strdup(param->attribute);
+    hash_insert(cont_hash, cont->attribute, cont);
+  }
+
+  rfc2231_parameter_insert(cont, param);
+}
+
 
 void rfc2231_decode_parameters(PARAMETER **headp)
 {
@@ -84,8 +127,8 @@ void rfc2231_decode_parameters(PARAMETER **headp)
   PARAMETER **last;
   PARAMETER *p, *q;
 
-  struct rfc2231_parameter *conthead = NULL;
-  struct rfc2231_parameter *conttmp;
+  HASH *cont_hash = NULL;
+  struct rfc2231_parameter *param;
 
   char *s, *t;
   char charset[STRING];
@@ -164,24 +207,27 @@ void rfc2231_decode_parameters(PARAMETER **headp)
       if (mutt_atoi(s, &index, 0) < 0)
         index = INT_MAX;
 
-      conttmp = rfc2231_new_parameter();
-      conttmp->attribute = p->attribute;
-      conttmp->value = p->value;
-      conttmp->encoded = encoded;
-      conttmp->index = index;
+      param = rfc2231_new_parameter();
+      param->attribute = p->attribute;
+      param->value = p->value;
+      param->encoded = encoded;
+      param->index = index;
 
       p->attribute = NULL;
       p->value = NULL;
       FREE(&p);
 
-      rfc2231_list_insert(&conthead, conttmp);
+      if (!cont_hash)
+        cont_hash = hash_create(101, 0);
+      rfc2231_continuation_insert(cont_hash, param);
     }
   }
 
-  if (conthead)
+  if (cont_hash)
   {
-    rfc2231_join_continuations(last, conthead);
+    rfc2231_join_continuations(last, cont_hash);
     dirty = 1;
+    hash_destroy(&cont_hash, rfc2231_free_hashed_continuation);
   }
 
   *headp = head;
@@ -244,41 +290,57 @@ static void rfc2231_decode_one(char *dest, char *src)
   *d = '\0';
 }
 
-/* insert parameter into an ordered list.
- *
- * Primary sorting key: attribute
- * Secondary sorting key: index
+/* Insert parameter into an ordered list for an attribute, cont.
+ * This function should be invoked by rfc2231_continuation_insert(),
+ * which finds or creates the rfc2231_continuation object.
  */
 
-static void rfc2231_list_insert(struct rfc2231_parameter **list,
-                                struct rfc2231_parameter *par)
+static void rfc2231_parameter_insert(struct rfc2231_continuation *cont,
+                                     struct rfc2231_parameter *par)
 {
-  struct rfc2231_parameter **last = list;
-  struct rfc2231_parameter *p = *list;
-  int c;
+  cont->parameter_count++;
 
-  while (p)
+  if (!cont->first_param)
   {
-    c = strcmp(par->attribute, p->attribute);
-    if ((c < 0) || (c == 0 && par->index <= p->index))
-      break;
-
-    last = &p->next;
-    p = p->next;
+    cont->first_param = cont->last_param = par;
   }
+  else if (par->index <= cont->first_param->index)
+  {
+    par->next = cont->first_param;
+    cont->first_param = par;
+  }
+  else if (par->index >= cont->last_param->index)
+  {
+    cont->last_param->next = par;
+    cont->last_param = par;
+  }
+  else
+  {
+    struct rfc2231_parameter **last = &cont->first_param;
+    struct rfc2231_parameter *p = cont->first_param;
 
-  par->next = p;
-  *last = par;
+    while (p)
+    {
+      if (par->index <= p->index)
+        break;
+
+      last = &p->next;
+      p = p->next;
+    }
+
+    par->next = p;
+    *last = par;
+  }
 }
 
 /* process continuation parameters */
 
-static void rfc2231_join_continuations(PARAMETER **head,
-                                       struct rfc2231_parameter *par)
+static void rfc2231_join_continuations(PARAMETER **head, HASH *cont_hash)
 {
-  struct rfc2231_parameter *q;
-
-  char attribute[STRING];
+  struct rfc2231_parameter *par, *q;
+  struct rfc2231_continuation *cont;
+  struct hash_walk_state cont_hash_walk_state = { 0 };
+  struct hash_elem *cont_hash_elem;
   char charset[STRING];
   char *value = NULL;
   char *valp;
@@ -286,11 +348,14 @@ static void rfc2231_join_continuations(PARAMETER **head,
 
   size_t l, vl;
 
-  while (par)
+  cont_hash_elem = hash_walk(cont_hash, &cont_hash_walk_state);
+
+  while (cont_hash_elem)
   {
     value = NULL; l = 0;
 
-    strfcpy(attribute, par->attribute, sizeof(attribute));
+    cont = cont_hash_elem->data;
+    par = cont->first_param;
 
     if ((encoded = par->encoded))
       valp = rfc2231_get_charset(par->value, charset, sizeof(charset));
@@ -312,7 +377,7 @@ static void rfc2231_join_continuations(PARAMETER **head,
       rfc2231_free_parameter(&par);
       if ((par = q))
         valp = par->value;
-    } while (par && !strcmp(par->attribute, attribute));
+    } while (par);
 
     if (value)
     {
@@ -322,10 +387,12 @@ static void rfc2231_join_continuations(PARAMETER **head,
         mutt_filter_unprintable(&value);
       }
       *head = mutt_new_parameter();
-      (*head)->attribute = safe_strdup(attribute);
+      (*head)->attribute = safe_strdup(cont->attribute);
       (*head)->value = value;
       head = &(*head)->next;
     }
+
+    cont_hash_elem = hash_walk(cont_hash, &cont_hash_walk_state);
   }
 }
 
