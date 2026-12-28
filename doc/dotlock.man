@@ -17,7 +17,7 @@
 .\"
 .TH dotlock 1 1999-08 Mutt
 .SH NAME
-mutt_dotlock \- Lock mail spool files.
+mutt_dotlock \- lock mail spool files.
 .SH SYNOPSIS
 .SY mutt_dotlock
 .RB [ \-t | \-f | \-u | \-d ]
