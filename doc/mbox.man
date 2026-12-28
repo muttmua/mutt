@@ -31,7 +31,8 @@ formatted according to
 The file format is line-oriented.
 Lines are separated by line feed characters (ASCII 10).
 .PP
-A postmark line consists of the four characters "From",
+A postmark line consists of the four characters
+.RB \[lq] From \[rq],
 followed by a space character,
 followed by the message's envelope sender address,
 followed by whitespace,
@@ -65,21 +66,31 @@ Example:
 .in
 .PP
 In order to avoid misinterpretation of lines in message bodies
-which begin with the four characters "From",
+which begin with the four characters
+.RB \[lq] From \[rq],
 followed by a space character,
 the mail delivery agent must quote
-any occurrence of "From " at the start of a body line.
+any occurrence of
+.RB \[lq] From\~ \[rq]
+at the start of a body line.
 .sp
 There are two different quoting schemes,
 the first
 .RB ( MBOXO )
-only quotes plain "From " lines in the body
+only quotes plain
+.RB \[lq] From\~ \[rq]
+lines in the body
 by prepending a '>' to the line;
 the second
 .RB ( MBOXRD )
-also quotes already quoted "From " lines
+also quotes already quoted
+.RB \[lq] From\~ \[rq]
+lines
 by prepending a '>'
-(i.e., ">From ", ">>From ", ...).
+(i.e.,
+.RB \[lq] >From\~ \[rq],
+.RB \[lq] >>From\~ \[rq],
+\&...).
 The later has the advantage that lines like
 .PP
 .in +4n
