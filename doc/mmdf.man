@@ -14,7 +14,7 @@ MMDF \- Multi\-channel Memorandum Distribution Facility mailbox format
 This document describes the
 .B MMDF
 mailbox format used by some MTAs and MUAs
-(i.e.
+(i.e.,
 .BR scomail (1))
 to store mail messages locally.
 .PP

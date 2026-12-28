@@ -79,7 +79,7 @@ the second
 .RB ( MBOXRD )
 also quotes already quoted "From " lines
 by prepending a '>'
-(i.e. ">From ", ">>From ", ...).
+(i.e., ">From ", ">>From ", ...).
 The later has the advantage that lines like
 .PP
 .in +4n
