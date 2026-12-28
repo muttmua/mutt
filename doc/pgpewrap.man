@@ -17,7 +17,6 @@
 .TH pgpewrap 1 2013-05 Mutt
 .SH NAME
 pgpewrap \- Mutt command line munging tool
-
 .SH SYNTAX
 .SY pgpewrap
 .RI \%[ flags ]
@@ -25,7 +24,6 @@ pgpewrap \- Mutt command line munging tool
 .I \%prefix
 .RI \%[ recipients ]
 .YS
-
 .SH DESCRIPTION
 This is a little C program which does some command line munging:
 The first argument is a command to be executed.
@@ -34,7 +32,6 @@ When
 encounters a "\-\-" (dash\-dash) argument,
 it will interpret the next argument as a prefix
 which is put in front of all following arguments.
-
 .SH EXAMPLE
 .in +4n
 .EX

@@ -17,7 +17,6 @@
 .TH mutt_pgpring 1 2013-05 Mutt
 .SH NAME
 mutt_pgpring \- Mutt key ring dumper
-
 .SH SYNTAX
 .SY mutt_pgpring
 .RB \%[ \-k\~\fIkeyring\fP ]
@@ -26,7 +25,6 @@ mutt_pgpring \- Mutt key ring dumper
 .RB [ \-S ]
 .RB [ \-f ]
 .YS
-
 .SH DESCRIPTION
 mutt_pgpring is a key ring dumper.
 It extracts information from PGP's binary key ring
@@ -34,7 +32,6 @@ and emits it in an (almost) readable output format
 understood by mutt's key selection routines.
 This output format
 mimics the one used by the GNU Privacy Guard (GPG).
-
 .SH OPTIONS
 .TP
 .BI \-k\~ keyring
@@ -54,7 +51,6 @@ Dump signatures.
 .TP
 .B \-f
 Dump fingerprints.
-
 .SH ENVIRONMENT
 .TP
 .I HOME
@@ -62,7 +58,5 @@ Full path of the user's home directory.
 .TP
 .I PGPPATH
 Directory in which the user's PGP public keyring can be found.
-
 .SH AUTHORS
 Thomas Roessler <roessler@does\-not\-exist.org>
-
