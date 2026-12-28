@@ -350,18 +350,17 @@ static void rfc2231_join_continuations(PARAMETER **head, HASH *cont_hash)
   struct hash_walk_state cont_hash_walk_state = { 0 };
   struct hash_elem *cont_hash_elem;
   char charset[STRING];
-  char *value = NULL;
+  char *value;
   char *valp;
+  BUFFER *value_buffer;
   int encoded;
 
-  size_t l, vl;
+  value_buffer = mutt_buffer_pool_get();
 
   cont_hash_elem = hash_walk(cont_hash, &cont_hash_walk_state);
 
   while (cont_hash_elem)
   {
-    value = NULL; l = 0;
-
     cont = cont_hash_elem->data;
     par = cont->first_param;
 
@@ -375,11 +374,7 @@ static void rfc2231_join_continuations(PARAMETER **head, HASH *cont_hash)
       if (encoded && par->encoded)
         rfc2231_decode_one(par->value, valp);
 
-      vl = strlen(par->value);
-
-      safe_realloc(&value, l + vl + 1);
-      strcpy(value + l, par->value);   /* __STRCPY_CHECKED__ */
-      l += vl;
+      mutt_buffer_addstr(value_buffer, par->value);
 
       q = par->next;
       rfc2231_free_parameter(&par);
@@ -387,8 +382,9 @@ static void rfc2231_join_continuations(PARAMETER **head, HASH *cont_hash)
         valp = par->value;
     } while (par);
 
-    if (value)
+    if (mutt_buffer_len(value_buffer))
     {
+      value = safe_strdup(mutt_b2s(value_buffer));
       if (encoded)
       {
         mutt_convert_string(&value, charset, Charset, MUTT_ICONV_HOOK_FROM);
@@ -400,8 +396,11 @@ static void rfc2231_join_continuations(PARAMETER **head, HASH *cont_hash)
       head = &(*head)->next;
     }
 
+    mutt_buffer_clear(value_buffer);
     cont_hash_elem = hash_walk(cont_hash, &cont_hash_walk_state);
   }
+
+  mutt_buffer_pool_release(&value_buffer);
 }
 
 PARAMETER *rfc2231_encode_string(const char *attribute, char *value)
