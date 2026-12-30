@@ -666,6 +666,7 @@ void rfc2047_encode_envelope(ENVELOPE *e)
   rfc2047_encode_adrlist(e->bcc, "Bcc");
   rfc2047_encode_adrlist(e->reply_to, "Reply-To");
   rfc2047_encode_adrlist(e->mail_followup_to, "Mail-Followup-To");
+  rfc2047_encode_adrlist(e->delivered_to, "Delivered-To");
   rfc2047_encode_adrlist(e->sender, "Sender");
   rfc2047_encode_string(&e->x_label);
   rfc2047_encode_string(&e->subject);
@@ -681,7 +682,7 @@ static int rfc2047_decode_word(BUFFER *d, const char *s, char **charset)
 
   pd = d0 = safe_malloc(strlen(s));
 
-  for (pp = s; (pp1 = strchr(pp, '?')); pp = pp1 + 1)
+  for (pp = s; (count < 4) && (pp1 = strchr(pp, '?')); pp = pp1 + 1)
   {
     count++;
 
@@ -1005,6 +1006,7 @@ void rfc2047_decode_envelope(ENVELOPE *e)
   rfc2047_decode_adrlist(e->bcc);
   rfc2047_decode_adrlist(e->reply_to);
   rfc2047_decode_adrlist(e->mail_followup_to);
+  rfc2047_decode_adrlist(e->delivered_to);
   rfc2047_decode_adrlist(e->return_path);
   rfc2047_decode_adrlist(e->sender);
   rfc2047_decode(&e->x_label);

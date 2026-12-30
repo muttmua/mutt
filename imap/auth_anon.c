@@ -37,7 +37,7 @@ imap_auth_res_t imap_auth_anon(IMAP_DATA *idata, const char *method)
   if (mutt_account_getuser(&idata->conn->account))
     return IMAP_AUTH_FAILURE;
 
-  if (idata->conn->account.user[0] != '\0')
+  if (idata->conn->account.user)
     return IMAP_AUTH_UNAVAIL;
 
   mutt_message _("Authenticating (anonymous)...");

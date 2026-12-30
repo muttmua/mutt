@@ -42,6 +42,8 @@ static int bcache_path(ACCOUNT *account, const char *mailbox, body_cache_t *bcac
   char host[STRING];
   BUFFER *path, *dst;
   ciss_url_t url;
+  int retval = -1;
+  size_t len;
 
   if (!account || !MessageCachedir || !bcache)
     return -1;
@@ -65,6 +67,14 @@ static int bcache_path(ACCOUNT *account, const char *mailbox, body_cache_t *bcac
   dst = mutt_buffer_pool_get();
   mutt_encode_path(path, NONULL(mailbox));
 
+  if (strstr(mutt_b2s(path), "/../") ||
+      (strcmp(mutt_b2s(path), "..") == 0) ||
+      (strncmp(mutt_b2s(path), "../", 3) == 0))
+    goto cleanup;
+  len = mutt_buffer_len(path);
+  if ((len > 2) && (strcmp(mutt_b2s(path) + len - 3, "/..") == 0))
+    goto cleanup;
+
   mutt_buffer_printf(dst, "%s/%s%s", MessageCachedir, host, mutt_b2s(path));
   if (*(dst->dptr - 1) != '/')
     mutt_buffer_addch(dst, '/');
@@ -72,9 +82,12 @@ static int bcache_path(ACCOUNT *account, const char *mailbox, body_cache_t *bcac
   muttdbg(3, "path: '%s'", mutt_b2s(dst));
   bcache->path = safe_strdup(mutt_b2s(dst));
 
+  retval = 0;
+
+cleanup:
   mutt_buffer_pool_release(&path);
   mutt_buffer_pool_release(&dst);
-  return 0;
+  return retval;
 }
 
 body_cache_t *mutt_bcache_open(ACCOUNT *account, const char *mailbox)

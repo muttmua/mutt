@@ -888,6 +888,7 @@ void mutt_free_envelope(ENVELOPE **p)
   rfc822_free_address(&(*p)->sender);
   rfc822_free_address(&(*p)->reply_to);
   rfc822_free_address(&(*p)->mail_followup_to);
+  rfc822_free_address(&(*p)->delivered_to);
 
   FREE(&(*p)->list_post);
 
@@ -928,6 +929,7 @@ void mutt_merge_envelopes(ENVELOPE *base, ENVELOPE **extra)
   MOVE_ELEM(sender);
   MOVE_ELEM(reply_to);
   MOVE_ELEM(mail_followup_to);
+  MOVE_ELEM(delivered_to);
   MOVE_ELEM(list_post);
   MOVE_ELEM(message_id);
   MOVE_ELEM(supersedes);
@@ -1773,6 +1775,8 @@ void mutt_FormatString(char *dest,             /* output buffer */
         int pl, pw;
         if ((pl = mutt_charlen(src, &pw)) <= 0)
           pl = pw = 1;
+        else if (pw <= 0)
+          pw = 1;
 
         /* see if there's room to add content, else ignore */
         if ((col < cols && wlen < destlen) || soft)
@@ -1847,6 +1851,8 @@ void mutt_FormatString(char *dest,             /* output buffer */
         int pl, pw, c;
         if ((pl = mutt_charlen(src, &pw)) <= 0)
           pl = pw = 1;
+        else if (pw <= 0)
+          pw = 1;
 
         /* see if there's room to add content, else ignore */
         if (col < cols && wlen < destlen)
@@ -1942,6 +1948,8 @@ void mutt_FormatString(char *dest,             /* output buffer */
       /* in case of error, simply copy byte */
       if ((tmp = mutt_charlen(src, &w)) < 0)
         tmp = w = 1;
+      else if (w < 0)
+        w = 1;
 
       if (!tmp || (wlen + tmp > destlen))
         break;

@@ -183,7 +183,7 @@ header_cache_t *imap_hcache_open(IMAP_DATA *idata, const char *path)
       (strncmp(mutt_b2s(mbox), "../", 3) == 0))
     goto cleanup;
   len = mutt_buffer_len(mbox);
-  if ((len > 3) && (strcmp(mutt_b2s(mbox) + len - 3, "/..") == 0))
+  if ((len > 2) && (strcmp(mutt_b2s(mbox) + len - 3, "/..") == 0))
     goto cleanup;
 
   /* force username in the url to ensure uniqueness */

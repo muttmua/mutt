@@ -55,7 +55,7 @@ static pop_auth_res_t pop_auth_sasl(POP_DATA *pop_data, const char *method)
   unsigned int len, olen, client_start;
 
   if (mutt_account_getpass(&pop_data->conn->account) ||
-      !pop_data->conn->account.pass[0])
+      !pop_data->conn->account.pass)
     return POP_A_FAILURE;
 
   if (mutt_sasl_client_new(pop_data->conn, &saslconn) < 0)
@@ -414,7 +414,7 @@ static pop_auth_res_t pop_auth_user(POP_DATA *pop_data, const char *method)
 
   if (ret == 0)
   {
-    snprintf(buf, sizeof(buf), "PASS %s\r\n", pop_data->conn->account.pass);
+    snprintf(buf, sizeof(buf), "PASS %s\r\n", NONULL(pop_data->conn->account.pass));
     ret = pop_query_d(pop_data, buf, sizeof(buf),
 #ifdef DEBUG
                       /* don't print the password unless we're at the ungodly debugging level */

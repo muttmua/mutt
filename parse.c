@@ -1319,6 +1319,11 @@ int mutt_parse_rfc822_line(ENVELOPE *e, HEADER *hdr, char *line, char *p, short 
           hdr->date_sent = mutt_parse_date(p, hdr);
         matched = 1;
       }
+      else if (ascii_strcasecmp(line+1, "elivered-to") == 0)
+      {
+        e->delivered_to = rfc822_parse_adrlist(e->delivered_to, p);
+        matched = 1;
+      }
       break;
 
     case 'e':
@@ -1510,6 +1515,11 @@ int mutt_parse_rfc822_line(ENVELOPE *e, HEADER *hdr, char *line, char *p, short 
       {
         FREE(&e->x_label);
         e->x_label = safe_strdup(p);
+        matched = 1;
+      }
+      else if (ascii_strcasecmp(line+1, "-delivered-to") == 0)
+      {
+        e->delivered_to = rfc822_parse_adrlist(e->delivered_to, p);
         matched = 1;
       }
 

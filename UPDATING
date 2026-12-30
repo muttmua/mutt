@@ -9,6 +9,35 @@ http://www.mutt.org/relnotes/
 The keys used are:
   !: modified feature, -: deleted feature, +: new feature
 
+2.5.0 (2026-12-19):
+
+  ! --with-bundled-regex configure option is deprecated.
+  ! --with-mixmaster configure option is deprecated.
+  - --without-wc-func configure option has been removed.
+  + --disable-dotlock configure option allows turning off dotlocking code.
+    Note that fcntl or flock must be enable if this is turned off.
+  + --with-gnutls-default-ca-certs-file can be used to set the default
+    value of $ssl_ca_certificates_file when compiling with GnuTLS.  If no
+    specific file is specified, configure will search a list of common
+    locations.
+  ! In the line editor keymap, the <delete> key is now bound by default
+    to <delete-char>.
+  ! The %F expando has been added to $message_id_format, adding the From:
+    address to the message id.  See the documentation for usage notes.
+  + Tkrzw header cache support has been added.  Use the --with-tkrzw
+    configure option to enable.
+  + $forward_references quadoption controls whether or not a References: header
+    is included in a forwarded email.  (Not strictly RFC compliant, but
+    useful to some for threading a forwarded email.)
+  + The contrib/mutt_oauth.py script now allows client_id and client_secret to
+    be stored in the token file.
+  ! Fixes for OpenSSL 4.1.  Versions less than 1.1.1 are no longer supported.
+  ! contrib/smime.rc was adjusted to set $smime_ca_location automatically to an
+    existing $HOME/.smime/ca-certificates.crt $HOME/.smime/ca-bundle.crt file.
+    Note that by default openssl will used a compiled in default.
+  ! $attach_format was changed slightly to use soft-padding ("%* ") rather
+    than right justification ("%> ").
+
 2.4.3 (2026-10-09):
 
   ! Bug fix release.

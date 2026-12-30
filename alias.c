@@ -704,6 +704,10 @@ ADDRESS *mutt_find_user_in_envelope(ENVELOPE *env)
     if (mutt_addr_is_user(tmp))
       return tmp;
 
+  for (tmp = env->delivered_to; tmp; tmp = tmp->next)
+    if (mutt_addr_is_user(tmp))
+      return tmp;
+
   if (mutt_addr_is_user(env->from))
     return env->from;
 

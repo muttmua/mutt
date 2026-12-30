@@ -68,7 +68,7 @@ imap_auth_res_t imap_auth_sasl(IMAP_DATA *idata, const char *method)
     }
 
     if (mutt_bit_isset(idata->capabilities, AUTH_ANON) &&
-        (!idata->conn->account.user[0] ||
+        (!idata->conn->account.user ||
          !ascii_strncmp(idata->conn->account.user, "anonymous", 9)))
       rc = sasl_client_start(saslconn, "AUTH=ANONYMOUS", NULL, &pc, &olen,
                              &mech);

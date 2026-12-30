@@ -465,7 +465,7 @@ static int tls_negotiate(CONNECTION * conn)
   /* set socket */
   gnutls_transport_set_ptr(data->state, (gnutls_transport_ptr_t)(long)conn->fd);
 
-  hostname = SslVerifyHostOverride ? SslVerifyHostOverride : conn->account.host;
+  hostname = SslVerifyHostOverride ? SslVerifyHostOverride : NONULL(conn->account.host);
   if (gnutls_server_name_set(data->state, GNUTLS_NAME_DNS, hostname,
                              mutt_strlen(hostname)))
   {
@@ -1202,7 +1202,7 @@ static int tls_check_certificate(CONNECTION *conn)
   int rcsettrust;
   char *hostname;
 
-  hostname = SslVerifyHostOverride ? SslVerifyHostOverride : conn->account.host;
+  hostname = SslVerifyHostOverride ? SslVerifyHostOverride : NONULL(conn->account.host);
 
   /* tls_verify_peers() calls gnutls_certificate_verify_peers2(),
    * which verifies the auth_type is GNUTLS_CRD_CERTIFICATE
