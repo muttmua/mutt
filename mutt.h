@@ -354,6 +354,7 @@ enum
 #define SENDGROUPCHATREPLY      (1<<13)
 #define SENDBACKGROUNDEDIT      (1<<14)  /* Allow background editing */
 #define SENDCHECKPOSTPONED      (1<<15)  /* Check for postponed messages */
+#define SENDCLICRYPTO           (1<<16)  /* Enable cryptographic operations in batch mode */
 
 /* flags for mutt_edit_headers() */
 #define MUTT_EDIT_HEADERS_BACKGROUND  1

@@ -27,7 +27,7 @@ mutt \- the Mutt Mail User Agent
 .YS
 .PP
 .SY mutt
-.RB [ \-Enx ]
+.RB [ \-CEnx ]
 .RB \%[ \-e\~\fIcommand\fP ]
 .RB \%[ \-F\~\fIrcfile\fP ]
 .RB \%[ \-H\~\fIdraft\fP ]
@@ -40,7 +40,7 @@ mutt \- the Mutt Mail User Agent
 .YS
 .PP
 .SY mutt
-.RB [ \-nx ]
+.RB [ \-Cnx ]
 .RB \%[ \-e\~\fIcommand\fP ]
 .RB \%[ \-F\~\fIrcfile\fP ]
 .RB \%[ \-b\~\fIbcc-addr\fP ]
@@ -130,6 +130,10 @@ option must be placed at the end of command line options.
 .TP
 .BI \-b\~ bcc-addr
 Specify a blind carbon copy (BCC) address.
+.TP
+.B \-C
+Enable cryptographic operations
+in batch mode.
 .TP
 .BI \-c\~ cc-addr
 Specify a carbon copy (CC) address.

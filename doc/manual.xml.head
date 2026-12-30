@@ -11363,6 +11363,7 @@ mailboxes and to send messages from the command line as well.
 <row><entry>-a</entry><entry>attach a file to a message</entry></row>
 <row><entry>-b</entry><entry>specify a blind carbon-copy (BCC) address</entry></row>
 <row><entry>-c</entry><entry>specify a carbon-copy (Cc) address</entry></row>
+<row><entry>-C</entry><entry>enable cryptographic operations in batch mode</entry></row>
 <row><entry>-d</entry><entry>log debugging output to ~/.muttdebug0 if
 mutt was compiled with +DEBUG; it can range from -5 to 5 and affects
 verbosity. A value of 0 disables debugging. A value less than zero

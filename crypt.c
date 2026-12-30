@@ -155,6 +155,7 @@ int mutt_protect(SEND_CONTEXT *sctx, char *keylist, int postpone)
 
   if (sign &&
       !(security & AUTOCRYPT) &&
+      !(sctx->flags & SENDBATCH) &&
       !crypt_valid_passphrase(security))
     return (-1);
 
@@ -951,7 +952,7 @@ int crypt_get_keys(HEADER *msg, char **keylist, int oppenc_mode)
     if ((WithCrypto & APPLICATION_PGP)
         && (msg->security & APPLICATION_PGP))
     {
-      if ((*keylist = crypt_pgp_findkeys(adrlist, oppenc_mode)) == NULL)
+      if ((*keylist = crypt_pgp_findkeys(adrlist, oppenc_mode || !isatty(STDIN_FILENO))) == NULL)
       {
         rfc822_free_address(&adrlist);
         return (-1);
@@ -963,7 +964,7 @@ int crypt_get_keys(HEADER *msg, char **keylist, int oppenc_mode)
     if ((WithCrypto & APPLICATION_SMIME)
         && (msg->security & APPLICATION_SMIME))
     {
-      if ((*keylist = crypt_smime_findkeys(adrlist, oppenc_mode)) == NULL)
+      if ((*keylist = crypt_smime_findkeys(adrlist, oppenc_mode || !isatty(STDIN_FILENO))) == NULL)
       {
         rfc822_free_address(&adrlist);
         return (-1);

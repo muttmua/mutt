@@ -150,6 +150,7 @@ options:\n\
   -a <file> [...] --\tattach file(s) to the message\n\
 \t\tthe list of files must be terminated with the \"--\" sequence\n\
   -b <address>\tspecify a blind carbon-copy (BCC) address\n\
+  -C\t\tEnable cryptographic operations in batch mode\n\
   -c <address>\tspecify a carbon-copy (CC) address\n\
   -D\t\tprint the value of all variables to stdout");
 #if DEBUG
@@ -728,7 +729,7 @@ int main(int argc, char **argv, char **environ)
         argv[nargc++] = argv[optind];
     }
 
-    if ((i = getopt(argc, argv, "+A:a:b:F:f:c:Dd:Ee:H:s:i:hm:npQ:RvxyzZ")) != EOF)
+    if ((i = getopt(argc, argv, "+A:a:b:F:f:Cc:Dd:Ee:H:s:i:hm:npQ:RvxyzZ")) != EOF)
       switch (i)
       {
         case 'A':
@@ -736,6 +737,10 @@ int main(int argc, char **argv, char **environ)
           break;
         case 'a':
           attach = mutt_add_list(attach, optarg);
+          break;
+
+        case 'C':
+          sendflags |= SENDCLICRYPTO;
           break;
 
         case 'F':
@@ -871,7 +876,7 @@ int main(int argc, char **argv, char **environ)
   if (!isatty(0) || queries || alias_queries || dump_variables)
   {
     set_option(OPTNOCURSES);
-    sendflags = SENDBATCH;
+    sendflags |= SENDBATCH;
   }
 
   /* Check to make sure stdout is available in curses mode. */

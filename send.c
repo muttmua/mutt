@@ -2256,11 +2256,14 @@ static int send_message_resume_first_edit(SEND_CONTEXT *sctx)
    * 4) we are recalling a postponed message (don't override the user's saved settings)
    * 5) we are in mailx mode
    * 6) we are in batch mode
+   * But 6 can be overridden with '-C' in the command line
    *
    * This is done after allowing the user to edit the message so that security
    * settings can be configured with send2-hook and $edit_headers.
    */
-  if (WithCrypto && (sctx->msg->security == 0) && !(sctx->flags & (SENDBATCH | SENDMAILX | SENDPOSTPONED | SENDRESEND)))
+  if (WithCrypto && (sctx->msg->security == 0) &&
+      (((sctx->flags & SENDCLICRYPTO) && (sctx->flags & SENDBATCH)) ||
+       !(sctx->flags & (SENDBATCH | SENDMAILX | SENDPOSTPONED | SENDRESEND))))
   {
     if (
 #ifdef USE_AUTOCRYPT
@@ -2527,6 +2530,11 @@ main_loop:
         sctx->msg->content = mutt_remove_multipart_alternative(sctx->msg->content);
         decode_descriptions(sctx->msg->content);
         mutt_unprepare_envelope(sctx->msg->env);
+        if (sctx->flags & SENDBATCH)
+        {
+          mutt_error(_("Missing encryption key; mail not sent"));
+          goto cleanup;
+        }
         goto main_loop;
       }
       mutt_encode_descriptions(sctx->msg->content, 0);
