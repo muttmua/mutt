@@ -1035,6 +1035,9 @@ static void cmd_parse_myrights(IMAP_DATA *idata, const char *s)
 {
   muttdbg(2, "Handling MYRIGHTS");
 
+  if (!idata->ctx)
+    return;
+
   s = imap_next_word((char*)s);
   s = imap_next_word((char*)s);
 
