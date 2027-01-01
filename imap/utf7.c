@@ -249,6 +249,11 @@ static char *utf8_to_utf7(const char *u8, size_t u8len, char **u7,
     }
     if (n > 1 && !(ch >> (n * 5 + 1)))
       goto bail;
+    /* This is the largest legal unicode code point.
+     * A surrogate pair also can't hold it and will overflow B64Chars.
+     */
+    if (ch > 0x10ffff)
+      goto bail;
     u8 += n, u8len -= n;
 
     if (ch < 0x20 || ch >= 0x7f)
@@ -332,16 +337,22 @@ bail:
 
 void imap_utf_encode(IMAP_DATA *idata, char **s)
 {
+  char *t, *encoded;
+
   if (Charset)
   {
-    char *t = safe_strdup(*s);
+    t = safe_strdup(*s);
     if (t && !mutt_convert_string(&t, Charset, "utf-8", 0))
     {
-      FREE(s);         /* __FREE_CHECKED__ */
       if (idata->unicode)
-        *s = safe_strdup(t);
+        encoded = safe_strdup(t);
       else
-        *s = utf8_to_utf7(t, strlen(t), NULL, 0);
+        encoded = utf8_to_utf7(t, strlen(t), NULL, 0);
+      if (encoded)
+      {
+        FREE(s);       /* __FREE_CHECKED__ */
+        *s = encoded;
+      }
     }
     FREE(&t);
   }

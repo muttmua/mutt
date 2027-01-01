@@ -511,6 +511,14 @@ static int read_headers_normal_eval_cache(IMAP_DATA *idata,
         continue;
       }
 
+      /* This protects against a malicious server sending EXPUNGEs
+       * during the FETCH and then reusing MSNs.  In that case, the
+       * msn_index will be cleared and the allocated ctx->hdrs won't
+       * be large enough.
+       */
+      if (idx >= ctx->hdrmax)
+        mx_alloc_memory(ctx);
+
       ctx->hdrs[idx] = imap_hcache_get(idata, h.data->uid);
       if (ctx->hdrs[idx])
       {
@@ -967,6 +975,14 @@ static int read_headers_fetch_new(IMAP_DATA *idata, unsigned int msn_begin,
                   "duplicate message %d", h.data->msn);
           continue;
         }
+
+        /* This protects against a malicious server sending EXPUNGEs
+         * during the FETCH and then reusing MSNs.  In that case, the
+         * msn_index will be cleared and the allocated ctx->hdrs won't
+         * be large enough.
+         */
+        if (idx >= ctx->hdrmax)
+          mx_alloc_memory(ctx);
 
         ctx->hdrs[idx] = mutt_new_header();
 

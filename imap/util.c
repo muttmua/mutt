@@ -693,12 +693,16 @@ time_t imap_parse_date(char *s)
   struct tm t;
   time_t tz;
 
+  if (mutt_strlen(s) < 26)
+    return 0;
+
   t.tm_mday = (s[0] == ' '? s[1] - '0' : (s[0] - '0') * 10 + (s[1] - '0'));
   s += 2;
   if (*s != '-')
     return 0;
   s++;
-  t.tm_mon = mutt_check_month(s);
+  if ((t.tm_mon = mutt_check_month(s)) < 0)
+    return 0;
   s += 3;
   if (*s != '-')
     return 0;

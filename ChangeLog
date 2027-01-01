@@ -1,3 +1,234 @@
+2027-01-01 12:36:20 +0800  Kevin J. McCarthy  <kevin@8t8.us> (0b313cbc)
+
+        * Update UPDATING file for 2.5.1 release.
+
+M	UPDATING
+
+2027-01-01 11:05:08 +0800  Kevin J. McCarthy  <kevin@8t8.us> (d716ee3d)
+
+        * Update copyright notices.
+        
+        Update general copyright to 2027.
+        
+        Update specific changes in files for 2026.
+
+M	COPYRIGHT
+M	curs_ti_lib.c
+M	doc/manual.xml.head
+M	doc/mutt.man
+M	main.c
+M	messageid.c
+M	mutt_sasl_gnu.c
+M	po/bg.po
+M	po/ca.po
+M	po/cs.po
+M	po/da.po
+M	po/de.po
+M	po/el.po
+M	po/eo.po
+M	po/es.po
+M	po/et.po
+M	po/eu.po
+M	po/fi.po
+M	po/fr.po
+M	po/ga.po
+M	po/gl.po
+M	po/hu.po
+M	po/id.po
+M	po/it.po
+M	po/ja.po
+M	po/ko.po
+M	po/lt.po
+M	po/nl.po
+M	po/pl.po
+M	po/pt_BR.po
+M	po/ru.po
+M	po/sk.po
+M	po/sv.po
+M	po/tr.po
+M	po/uk.po
+M	po/zh_CN.po
+M	po/zh_TW.po
+
+2026-12-31 18:18:59 +0800  Kevin J. McCarthy  <kevin@8t8.us> (5c8980f5)
+
+        * Fix mutt_rmtree() to use lstat() when checking for subdirectories.
+        
+        This will ensure a directory containing a symbolic link will remove
+        the symbolic link instead of the directory contents.
+        
+        As a note, this function is only used in one place in the Mutt code:
+        in GPGME's extract_keys function for a tmpdir it created.
+        Additionally, this was only done for gpg < 2.1.14.  So this is a very
+        minor bugfix.
+        
+        Thanks to Mads Martin Jørgensen for the excellent bug report and
+        patch, which this commit is based upon.
+
+M	muttlib.c
+
+2026-12-31 18:08:04 +0800  Kevin J. McCarthy  <kevin@8t8.us> (e9a8b5c9)
+
+        * Fix text/enriched display in a very narrow window.
+        
+        The text_enriched_handler() did not check if the index window columns
+        were greater than three when calculating wrap margin and allocating
+        its data structures.  A narrow window would cause a wrappped around
+        integer value to be passed to safe_calloc() causing mutt to exit.
+        
+        Thanks to Mads Martin Jørgensen for the excellent bug report and
+        patch, which this commit is based upon.
+
+M	handler.c
+
+2026-12-31 18:00:11 +0800  Kevin J. McCarthy  <kevin@8t8.us> (c8efe33a)
+
+        * Improve IMAP utf8 to utf7 conversion robustness.
+        
+        The largest valid unicode code point is 0x10ffff.  However, if a
+        folder name contained a code point above that value, utf8_to_utf7()
+        would end up indexing outside of the B64Chars array.
+        
+        Add a limit check to ensure that doesn't happen.
+        
+        Also, make the imap_utf_encode() function preseve the existing value
+        if encoding fails.
+        
+        Thanks to Mads Martin Jørgensen for the excellent bug report and
+        patch, which this commit is based upon.
+
+M	imap/utf7.c
+
+2026-12-31 17:37:35 +0800  Kevin J. McCarthy  <kevin@8t8.us> (c88fca0c)
+
+        * Make IMAP date-time parsing more robust.
+        
+        Check for the length of the string to make sure it matches the spec.
+        
+        Check for a bogus date-month value.
+        
+        Thanks to Mads Martin Jørgensen for the excellent bug report and
+        patch, which this commit is based upon.
+
+M	imap/util.c
+
+2026-12-31 17:24:55 +0800  Kevin J. McCarthy  <kevin@8t8.us> (be77817d)
+
+        * Protect against an unsolicited MYRIGHTS response.
+        
+        Mutt only sends a MYRIGHTS command after it sets idata->ctx, so this
+        shouldn't occur in a correctly functioning IMAP server.  But just in
+        case it happens, don't try to parse it and set bits in a NULL
+        idata->ctx->rights.
+        
+        Thanks to Mads Martin Jørgensen for the excellent bug report and
+        patch, which this commit is based upon.
+
+M	imap/command.c
+
+2026-12-31 13:06:53 +0800  Kevin J. McCarthy  <kevin@8t8.us> (7a3bb79b)
+
+        * Fix possible OOB heap write while fetching IMAP headers.
+        
+        Although it's forbidden by the RFC, a malicious IMAP server could
+        interleave EXPUNGE responses in between the FETCH responses.
+        
+        Mutt currently checks the MSN range, and for duplicate MSN responses,
+        but a EXPUNGE in the middle would clear out the entry in
+        idata->msn_index.  If the server then reused the MSN number,
+        ctx->hdrs[] would be written past the end of the allocated space.
+        
+        The server is then in control of how far the array is overwritten:
+        each EXPUNGE plus repeated MSN would write past the end one additional
+        pointer.  However, the server is not in control of the contents of the
+        overwrite (which is a pointer to a header structure allocated by
+        mutt).
+        
+        Thanks to Mads Martin Jørgensen for the excellent bug report and
+        patch, which this commit is based upon.
+
+M	imap/message.c
+
+2026-12-24 10:14:15 +0800  Kevin J. McCarthy  <kevin@8t8.us> (544536d4)
+
+        * Fix an off-by-one in the header cache dir escape check.
+        
+        While porting the header cache check to the body cache, I noticed the
+        "end of string" "/.." check wasn't quite correct.  It should be
+        checking if (len > 2), not (len > 3).
+        
+        In practice, the path is passed through imap_hcache_namer(), which
+        appends ".hcache" to the path, so there wasn't an actual exploitable
+        suffix for this case.
+
+M	imap/util.c
+
+2026-12-24 10:14:06 +0800  Kevin J. McCarthy  <kevin@8t8.us> (e7a68198)
+
+        * Add bcache mailbox path escape checks.
+        
+        These were applied to the header cache some years ago, but weren't
+        applied to the body cache.  Just as with the header cache, we refuse
+        to apply caching to mailboxes with path traversal "[/]..[/]" sequences
+        in them.
+        
+        The mailbox path is generally controlled by the user, so it would be
+        difficult for an arbitrary attacker to exploit this.  But it's still
+        important to make sure the body cache files don't escape
+        $message_cachedir.
+
+M	bcache.c
+
+2026-12-20 13:04:42 +0800  Kevin J. McCarthy  <kevin@8t8.us> (50ca370c)
+
+        * Fix rfc2047 word decoder to terminate after each word.
+        
+        The loop continued going if there were additional words (or '?'
+        characters) in the line after the word.  This just wasted time on a
+        useless strchr() scan, doing nothing inside the loop.
+        
+        Thanks to Zhaoyang Li and Xiang Li from AOSP Lab @NaNkai University
+        for the bug report.
+
+M	rfc2047.c
+
+2026-12-19 12:37:08 +0800  Kevin J. McCarthy  <kevin@8t8.us> (7c45efdf)
+
+        * automatic post-release commit for mutt-2.5.0
+
+M	ChangeLog
+M	VERSION
+M	po/bg.po
+M	po/ca.po
+M	po/cs.po
+M	po/da.po
+M	po/de.po
+M	po/el.po
+M	po/eo.po
+M	po/es.po
+M	po/et.po
+M	po/eu.po
+M	po/fi.po
+M	po/fr.po
+M	po/ga.po
+M	po/gl.po
+M	po/hu.po
+M	po/id.po
+M	po/it.po
+M	po/ja.po
+M	po/ko.po
+M	po/lt.po
+M	po/nl.po
+M	po/pl.po
+M	po/pt_BR.po
+M	po/ru.po
+M	po/sk.po
+M	po/sv.po
+M	po/tr.po
+M	po/uk.po
+M	po/zh_CN.po
+M	po/zh_TW.po
+
 2026-12-19 12:27:52 +0800  Kevin J. McCarthy  <kevin@8t8.us> (439a96cd)
 
         * Update UPDATING file for 2.5.0.

@@ -2569,7 +2569,7 @@ int mutt_rmtree(const char *path)
     mutt_buffer_printf(cur, "%s/%s", path, de->d_name);
     /* XXX make nonrecursive version */
 
-    if (stat(mutt_b2s(cur), &statbuf) == -1)
+    if (lstat(mutt_b2s(cur), &statbuf) == -1)
     {
       rc = 1;
       continue;
